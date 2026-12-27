@@ -1,0 +1,14 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: claims-mcp-server
+  ai:
+    mcp:
+      server:
+        name: claims-domain-server
+        version: 0.1.0
+        type: SYNC
+        protocol: STREAMABLE
+        capabilities:
+          tool: true

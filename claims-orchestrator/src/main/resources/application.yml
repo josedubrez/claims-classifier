@@ -1,0 +1,35 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: claims-orchestrator
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/claims}
+    username: ${DB_USER:claims}
+    password: ${DB_PASSWORD:claims}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: none
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY:not-set}
+      chat:
+        options:
+          model: ${OPENAI_MODEL:gpt-4o-mini}
+          temperature: 0.0
+    mcp:
+      client:
+        name: claims-orchestrator
+        request-timeout: 20s
+        streamable-http:
+          connections:
+            domain:
+              url: ${MCP_SERVER_URL:http://localhost:8081}
+              endpoint: /mcp
+
+claims:
+  # heuristic = keyword based, no API key needed (default for local dev); llm = Spring AI ChatClient
+  assessor: ${CLAIMS_ASSESSOR:heuristic}
+  mcp:
+    enabled: true
