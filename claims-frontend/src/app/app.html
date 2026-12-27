@@ -1,0 +1,87 @@
+<main>
+  <h1>Claims classifier</h1>
+
+  <form (submit)="submit($event)" novalidate>
+    <label>
+      Customer id
+      <input type="text" [formField]="claimForm.customerId" />
+    </label>
+
+    <label>
+      Customer tier
+      <select [formField]="claimForm.customerTier">
+        <option value="STANDARD">Standard</option>
+        <option value="PREMIUM">Premium</option>
+        <option value="ENTERPRISE">Enterprise</option>
+      </select>
+    </label>
+
+    <label>
+      Claim
+      <textarea rows="5" [formField]="claimForm.text"></textarea>
+    </label>
+
+    <label>
+      Metadata (one <code>key=value</code> per line, e.g. <code>invoiceId=F-9</code>)
+      <textarea rows="2" [formField]="claimForm.metadata"></textarea>
+    </label>
+
+    @if (claimForm().touched() && claimForm().invalid()) {
+      <p class="error" role="alert">Customer id and claim text are required.</p>
+    }
+
+    <button type="submit" [disabled]="loading()">
+      {{ loading() ? 'Classifying…' : 'Submit claim' }}
+    </button>
+  </form>
+
+  @if (error()) {
+    <p class="error" role="alert">{{ error() }}</p>
+  }
+
+  @if (result(); as claim) {
+    <section class="result" aria-live="polite">
+      <h2>
+        <span class="badge {{ claim.priority }}">{{ claim.priority ?? '—' }}</span>
+        {{ claim.status }}
+      </h2>
+      <dl>
+        <dt>Module</dt>
+        <dd>{{ claim.moduleCode ?? 'not detected' }}</dd>
+        <dt>Type</dt>
+        <dd>{{ claim.claimType }}</dd>
+        <dt>Justification</dt>
+        <dd>{{ claim.justification }}</dd>
+        <dt>Claim id</dt>
+        <dd>
+          <code>{{ claim.id }}</code>
+        </dd>
+      </dl>
+
+      @if (claim.activeIncidents.length) {
+        <h3>Active incidents</h3>
+        <ul>
+          @for (incident of claim.activeIncidents; track incident.id) {
+            <li>{{ incident.id }} · {{ incident.severity }} · {{ incident.title }}</li>
+          }
+        </ul>
+      }
+
+      <h3>Suggested actions <small>(suggestions only, nothing is executed)</small></h3>
+      @for (action of claim.availableActions; track action.actionCode) {
+        <article class="action">
+          <strong>{{ action.actionCode }}</strong>
+          @if (action.requiresApproval) {
+            <span class="tag">needs approval</span>
+          }
+          <p>{{ action.description }}</p>
+          @if (action.missingParams.length) {
+            <p class="missing">Missing: {{ action.missingParams.join(', ') }}</p>
+          }
+        </article>
+      } @empty {
+        <p>No actions available.</p>
+      }
+    </section>
+  }
+</main>
