@@ -80,7 +80,7 @@ import { UserMenuComponent } from '../shared/user-menu';
           <a routerLink="/claims" class="flex flex-1 select-none items-center gap-3 text-ink no-underline" (click)="closeMenu()">
             <app-brand-mark [size]="32" />
             <span class="flex flex-col leading-tight">
-              <span class="text-base font-semibold">JLD Claims</span>
+              <span class="text-base font-semibold">Claims</span>
               <span class="text-xs text-ink-faint">Classifier</span>
             </span>
           </a>
@@ -125,27 +125,26 @@ import { UserMenuComponent } from '../shared/user-menu';
         </nav>
 
         <p class="border-t border-rule px-4 py-3 text-xs text-ink-faint">Suggestions only. Nothing is executed automatically.</p>
+        <div class="border-t border-rule p-2">
+          <app-user-menu />
+        </div>
       </aside>
 
       <div class="flex min-w-0 flex-1 flex-col">
-        <header class="sticky top-0 z-10 flex h-14 items-center gap-2 border-b border-rule bg-card px-3 sm:px-4">
-          <div class="lg:hidden">
-            <button
-              mat-icon-button
-              type="button"
-              aria-label="Open menu"
-              aria-controls="app-sidebar"
-              [attr.aria-expanded]="menuOpen()"
-              (click)="menuOpen.set(true)"
-            >
-              <mat-icon aria-hidden="true">menu</mat-icon>
-            </button>
-          </div>
-          <a routerLink="/claims" class="flex select-none items-center gap-2 text-ink no-underline lg:hidden">
+        <header class="flex h-12 items-center gap-2 border-b border-rule bg-card px-2 lg:hidden">
+          <button
+            mat-icon-button
+            type="button"
+            aria-label="Open menu"
+            aria-controls="app-sidebar"
+            [attr.aria-expanded]="menuOpen()"
+            (click)="menuOpen.set(true)"
+          >
+            <mat-icon aria-hidden="true">menu</mat-icon>
+          </button>
+          <a routerLink="/claims" class="flex select-none items-center gap-2 text-ink no-underline">
             <app-brand-mark [size]="28" />
           </a>
-          <span class="flex-1"></span>
-          <app-user-menu />
         </header>
 
         <main class="mx-auto w-full max-w-[1400px] flex-1 p-4 sm:p-6">

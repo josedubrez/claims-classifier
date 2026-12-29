@@ -4,30 +4,57 @@ import { MatIconModule } from '@angular/material/icon';
 import { MatMenuModule } from '@angular/material/menu';
 import { AuthService } from '../core/auth/auth.service';
 import { ThemeService } from '../core/theme.service';
-import { StatusBadgeComponent } from './status-badge';
 
 @Component({
   selector: 'app-user-menu',
-  imports: [MatButtonModule, MatIconModule, MatMenuModule, StatusBadgeComponent],
+  imports: [MatButtonModule, MatIconModule, MatMenuModule],
   changeDetection: ChangeDetectionStrategy.OnPush,
+  styles: [`
+    .user-trigger {
+      display: flex;
+      width: 100%;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.5rem;
+      border: 0;
+      border-radius: var(--radius-control);
+      background: transparent;
+      color: inherit;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    .user-trigger:hover {
+      background-color: var(--field);
+    }
+
+    .user-trigger:focus-visible {
+      outline: 2px solid var(--brand);
+      outline-offset: -2px;
+    }
+  `],
   template: `
-    <button type="button" mat-button class="max-w-full" [matMenuTriggerFor]="menu" aria-label="User menu">
-      <span class="flex select-none items-center gap-3 text-left">
-        <span
-          class="flex h-8 w-8 flex-none items-center justify-center rounded-full bg-brand-soft text-sm font-semibold text-brand-strong"
-          aria-hidden="true"
-          >{{ initials() }}</span
-        >
-        <span class="flex min-w-0 max-w-[12rem] flex-col leading-tight">
-          <span class="truncate text-sm font-medium text-ink" data-testid="display-name">{{ displayName() }}</span>
-          <span class="truncate text-xs text-ink-faint">{{ username() }}</span>
-        </span>
-        <app-status-badge class="hidden sm:inline-block" [label]="role()" tone="brand" />
-        <mat-icon class="-mr-2" aria-hidden="true">arrow_drop_down</mat-icon>
+    <button
+      type="button"
+      class="user-trigger"
+      [matMenuTriggerFor]="menu"
+      aria-label="User menu"
+      data-testid="user-menu-trigger"
+    >
+      <span
+        class="flex h-9 w-9 flex-none items-center justify-center rounded-full bg-brand-soft text-sm font-semibold text-brand-strong"
+        aria-hidden="true"
+        >{{ initials() }}</span
+      >
+      <span class="flex min-w-0 flex-1 flex-col text-left leading-tight">
+        <span class="truncate text-sm font-semibold text-ink" data-testid="display-name">{{ displayName() }}</span>
+        <span class="truncate text-xs font-medium text-brand-strong" data-testid="user-role">{{ role() }}</span>
+        <span class="truncate text-xs text-ink-faint" data-testid="username">{{ username() }}</span>
       </span>
+      <mat-icon class="flex-none text-ink-faint" aria-hidden="true">unfold_more</mat-icon>
     </button>
 
-    <mat-menu #menu="matMenu">
+    <mat-menu #menu="matMenu" yPosition="above" xPosition="before">
       <button mat-menu-item type="button" (click)="theme.toggle()">
         <mat-icon aria-hidden="true">{{ isDark() ? 'light_mode' : 'dark_mode' }}</mat-icon>
         <span>{{ isDark() ? 'Switch to light mode' : 'Switch to dark mode' }}</span>

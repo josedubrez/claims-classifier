@@ -27,7 +27,7 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
         font-weight="800"
         letter-spacing="-1"
       >
-        <tspan fill="#ffffff">JL</tspan><tspan fill="url(#brand-mark-d)">D</tspan>
+        <tspan fill="#ffffff">C</tspan><tspan fill="url(#brand-mark-d)">C</tspan>
       </text>
     </svg>
   `,

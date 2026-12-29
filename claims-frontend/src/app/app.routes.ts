@@ -5,7 +5,7 @@ export const routes: Routes = [
   {
     path: 'login',
     canActivate: [guestGuard],
-    title: 'Sign in - JLD Claims',
+    title: 'Sign in - Claims Classifier',
     loadComponent: () => import('./features/login/login').then((m) => m.LoginComponent),
   },
   {
@@ -16,23 +16,23 @@ export const routes: Routes = [
       { path: '', pathMatch: 'full', redirectTo: 'claims' },
       {
         path: 'claims',
-        title: 'Claims - JLD Claims',
+        title: 'Claims - Claims Classifier',
         loadComponent: () => import('./features/claims/claims-list').then((m) => m.ClaimsListComponent),
       },
       {
         path: 'claims/new',
         canActivate: [roleGuard('ADMIN', 'ANALYST')],
-        title: 'New claim - JLD Claims',
+        title: 'New claim - Claims Classifier',
         loadComponent: () => import('./features/claims/claim-new').then((m) => m.ClaimNewComponent),
       },
       {
         path: 'claims/:id',
-        title: 'Claim details - JLD Claims',
+        title: 'Claim details - Claims Classifier',
         loadComponent: () => import('./features/claims/claim-detail').then((m) => m.ClaimDetailComponent),
       },
       {
         path: 'forbidden',
-        title: 'Access denied - JLD Claims',
+        title: 'Access denied - Claims Classifier',
         loadComponent: () => import('./features/forbidden/forbidden').then((m) => m.ForbiddenComponent),
       },
     ],

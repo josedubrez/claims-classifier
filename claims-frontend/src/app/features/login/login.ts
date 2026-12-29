@@ -36,7 +36,7 @@ import { StatusBadgeComponent } from '../../shared/status-badge';
         >
           <div class="flex select-none flex-col items-center gap-3">
             <app-brand-mark [size]="56" />
-            <p class="text-lg font-semibold tracking-tight text-ink">JLD Claims Classifier</p>
+            <p class="text-lg font-semibold tracking-tight text-ink">Claims Classifier</p>
           </div>
 
           <h1 class="mt-6 text-center text-xl font-semibold text-ink">Sign in to your account</h1>
