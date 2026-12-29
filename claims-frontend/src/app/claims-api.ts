@@ -1,9 +1,10 @@
-import { HttpClient } from '@angular/common/http';
+import { HttpClient, HttpParams } from '@angular/common/http';
 import { Injectable, inject } from '@angular/core';
 import { Observable } from 'rxjs';
 
 export type CustomerTier = 'STANDARD' | 'PREMIUM' | 'ENTERPRISE';
 export type Priority = 'P0' | 'P1' | 'P2' | 'P3';
+export type ClaimStatus = 'RECEIVED' | 'PROCESSING' | 'CLASSIFIED' | 'NEEDS_REVIEW' | 'FAILED';
 
 export interface CreateClaimRequest {
   customerId: string;
@@ -28,7 +29,7 @@ export interface Incident {
 
 export interface Claim {
   id: string;
-  status: 'RECEIVED' | 'PROCESSING' | 'CLASSIFIED' | 'NEEDS_REVIEW' | 'FAILED';
+  status: ClaimStatus;
   customerId: string;
   customerTier: CustomerTier;
   text: string;
@@ -38,9 +39,29 @@ export interface Claim {
   justification: string | null;
   activeIncidents: Incident[];
   availableActions: ActionSuggestion[];
+  createdAt: string;
+  createdBy: string | null;
 }
 
-/** Parses "key=value" lines into a metadata map; blank lines and lines without a key are ignored. */
+export interface ClaimSummary {
+  id: string;
+  status: ClaimStatus;
+  customerId: string;
+  customerTier: CustomerTier;
+  moduleCode: string | null;
+  claimType: string | null;
+  priority: Priority | null;
+  createdAt: string;
+  createdBy: string | null;
+}
+
+export interface ClaimPage {
+  items: ClaimSummary[];
+  page: number;
+  size: number;
+  total: number;
+}
+
 export function parseMetadata(raw: string): Record<string, string> {
   const result: Record<string, string> = {};
   for (const line of raw.split('\n')) {
@@ -59,5 +80,14 @@ export class ClaimsApi {
 
   submit(request: CreateClaimRequest): Observable<Claim> {
     return this.http.post<Claim>('/api/claims', request);
+  }
+
+  get(id: string): Observable<Claim> {
+    return this.http.get<Claim>(`/api/claims/${encodeURIComponent(id)}`);
+  }
+
+  list(page: number, size: number): Observable<ClaimPage> {
+    const params = new HttpParams().set('page', page).set('size', size);
+    return this.http.get<ClaimPage>('/api/claims', { params });
   }
 }

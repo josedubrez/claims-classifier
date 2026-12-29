@@ -1,0 +1,78 @@
+:root {
+  color-scheme: light;
+
+  --paper: #f3f6fb;
+  --card: #ffffff;
+  --field: #eef2f9;
+  --ink: #0b1220;
+  --ink-soft: #35425c;
+  --ink-faint: #56647f;
+  --rule: rgb(11 18 32 / 0.12);
+  --rule-strong: #7384a3;
+
+  --brand: #2563eb;
+  --brand-strong: #1e40af;
+  --brand-soft: #e3ecfd;
+  --on-brand: #ffffff;
+  --brand-ink: #1d4ed8;
+  --brand-mark-from: #38bdf8;
+  --brand-mark-to: #2563eb;
+  --brand-mark-tile: #0b0b14;
+  --brand-mark-glyph: #ffffff;
+
+  --verified: #166a45;
+  --verified-soft: #dff2e8;
+  --pending: #8a4b00;
+  --pending-soft: #fdecd2;
+  --stamp: #b3261e;
+  --stamp-soft: #fbe6e3;
+  --on-stamp: #ffffff;
+
+  --focus-ring: #1d4ed8;
+
+  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --font-brand: var(--font-sans);
+
+  --radius-control: 6px;
+  --radius-card: 10px;
+  --radius-dialog: 16px;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --duration-press: 120ms;
+  --duration-base: 180ms;
+  --duration-enter: 240ms;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --paper: #080d1a;
+  --card: #111a2e;
+  --field: #0c1424;
+  --ink: #e8eefb;
+  --ink-soft: #bcc8e0;
+  --ink-faint: #8d9bbb;
+  --rule: #223152;
+  --rule-strong: #5d7099;
+
+  --brand: #38bdf8;
+  --brand-strong: #7dd3fc;
+  --brand-soft: #12304a;
+  --on-brand: #04131f;
+  --brand-ink: #5ccbfb;
+  --brand-mark-from: #38bdf8;
+  --brand-mark-to: #2563eb;
+  --brand-mark-tile: #0b0b14;
+  --brand-mark-glyph: #ffffff;
+
+  --verified: #4ade80;
+  --verified-soft: #14322a;
+  --pending: #fbbf24;
+  --pending-soft: #3a2f14;
+  --stamp: #ff8a8a;
+  --stamp-soft: #3a1d2a;
+  --on-stamp: #1a0a0a;
+
+  --focus-ring: #7dd3fc;
+}

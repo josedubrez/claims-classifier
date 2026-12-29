@@ -1,0 +1,150 @@
+@use '@angular/material' as mat;
+
+:root {
+  @include mat.theme(
+    (
+      color: (
+        theme-type: light,
+        primary: mat.$azure-palette,
+        tertiary: mat.$cyan-palette,
+      ),
+      typography: (
+        plain-family: 'IBM Plex Sans',
+        brand-family: 'IBM Plex Sans',
+        bold-weight: 600,
+        medium-weight: 500,
+        regular-weight: 400,
+      ),
+      density: -2,
+    )
+  );
+}
+
+:root[data-theme='dark'] {
+  @include mat.theme(
+    (
+      color: (
+        theme-type: dark,
+        primary: mat.$cyan-palette,
+        tertiary: mat.$azure-palette,
+      ),
+    )
+  );
+}
+
+@mixin app-surfaces {
+  --mat-sys-primary: var(--brand);
+  --mat-sys-on-primary: var(--on-brand);
+  --mat-sys-primary-container: var(--brand-soft);
+  --mat-sys-on-primary-container: var(--brand-strong);
+  --mat-sys-surface: var(--card);
+  --mat-sys-on-surface: var(--ink);
+  --mat-sys-on-surface-variant: var(--ink-soft);
+  --mat-sys-background: var(--paper);
+  --mat-sys-on-background: var(--ink);
+  --mat-sys-surface-container: var(--card);
+  --mat-sys-surface-container-low: var(--card);
+  --mat-sys-surface-container-lowest: var(--card);
+  --mat-sys-surface-container-high: var(--card);
+  --mat-sys-surface-container-highest: var(--field);
+  --mat-sys-outline: var(--rule-strong);
+  --mat-sys-outline-variant: var(--rule);
+  --mat-sys-error: var(--stamp);
+  --mat-sys-on-error: var(--on-stamp);
+  --mat-sys-corner-extra-small: var(--radius-control);
+  --mat-sys-corner-small: var(--radius-control);
+  --mat-sys-corner-medium: var(--radius-card);
+  --mat-sys-corner-large: var(--radius-card);
+
+  --mat-app-background-color: var(--paper);
+  --mat-app-text-color: var(--ink);
+  --mat-table-background-color: var(--card);
+  --mat-table-header-container-height: 40px;
+  --mat-table-row-item-container-height: 52px;
+  --mat-table-header-headline-color: var(--ink-faint);
+  --mat-table-header-headline-size: 12px;
+  --mat-table-row-item-label-text-size: 14px;
+  --mat-table-row-item-outline-color: var(--rule);
+  --mat-paginator-container-background-color: var(--card);
+  --mat-menu-container-color: var(--card);
+  --mat-toolbar-container-background-color: var(--card);
+  --mat-button-filled-container-shape: var(--radius-control);
+  --mat-button-outlined-container-shape: var(--radius-control);
+  --mat-button-text-container-shape: var(--radius-control);
+  --mat-form-field-outlined-container-shape: var(--radius-control);
+  --mat-form-field-container-text-size: 15px;
+}
+
+:root {
+  @include app-surfaces;
+}
+
+:root[data-theme='dark'] {
+  @include app-surfaces;
+}
+
+@mixin notify-tone($accent) {
+  --mat-snack-bar-container-color: color-mix(in srgb, #{$accent} 16%, var(--card));
+  --mat-snack-bar-supporting-text-color: var(--ink);
+  --notify-accent: #{$accent};
+
+  .mdc-snackbar__surface,
+  .mat-mdc-snackbar-surface {
+    border: 1px solid color-mix(in srgb, #{$accent} 40%, transparent);
+    border-left: 4px solid #{$accent};
+    box-shadow: 0 8px 24px rgb(0 0 0 / 0.22);
+  }
+}
+
+.mat-mdc-snack-bar-container {
+  &.notify-success {
+    @include notify-tone(var(--verified));
+  }
+
+  &.notify-warning {
+    @include notify-tone(var(--pending));
+  }
+
+  &.notify-error {
+    @include notify-tone(var(--stamp));
+  }
+
+  .notify-body {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    width: 100%;
+    padding: 0.625rem 0.5rem 0.625rem 1rem;
+  }
+
+  .notify-icon {
+    flex: none;
+    color: var(--notify-accent);
+  }
+
+  .notify-message {
+    flex: 1 1 auto;
+    font-size: 0.9rem;
+    line-height: 1.35;
+    color: var(--ink);
+  }
+
+  .notify-close {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: 1.75rem;
+    height: 1.75rem;
+    padding: 0;
+    border: 0;
+    border-radius: var(--radius-control);
+    background: transparent;
+    color: var(--ink-soft);
+    cursor: pointer;
+
+    &:hover {
+      background: color-mix(in srgb, var(--ink) 10%, transparent);
+    }
+  }
+}

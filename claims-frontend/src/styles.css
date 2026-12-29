@@ -1,1 +1,108 @@
-/* You can add global styles to this file, and also import other style files */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:where(*:not([class*='mat-mdc-'] *, [class*='mdc-'] *)),
+:where(*:not([class*='mat-mdc-'] *, [class*='mdc-'] *))::before,
+:where(*:not([class*='mat-mdc-'] *, [class*='mdc-'] *))::after {
+  border-width: 0;
+  border-style: solid;
+  border-color: var(--rule);
+}
+
+html {
+  font-size: 93.75%;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  text-wrap: balance;
+}
+
+p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+a {
+  color: var(--brand-ink);
+}
+
+:focus-visible,
+.mat-mdc-button-base:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.mat-mdc-card {
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-card);
+}
+
+.mat-mdc-table .mat-mdc-header-row {
+  background: var(--field);
+}
+
+.mat-mdc-header-cell {
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.mat-mdc-row:hover .mat-mdc-cell {
+  background: var(--field);
+}
+
+.mat-mdc-button-base .mdc-button__label:has(> .mat-mdc-progress-spinner) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.mat-mdc-menu-panel,
+.mat-mdc-select-panel {
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  box-shadow: 0 16px 40px rgb(0 0 0 / 0.35);
+}
+
+.mat-mdc-menu-panel .mat-mdc-menu-item {
+  min-height: 40px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
