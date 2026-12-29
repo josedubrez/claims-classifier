@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "receiptId": "a29cc457-6f67-4da7-a664-f4f2c64a50df",
+  "receiptId": "cb0f0ba1-6ed3-4d7a-8315-c4abc7ebe610",
   "status": "current",
   "command": "deliver",
   "type": "architecture",
   "input": "C:\\repos\\claims-classifier\\docs\\diagrams\\component-architecture\\candidate.json",
   "output": "C:\\repos\\claims-classifier\\docs\\diagrams\\component-architecture\\component-architecture.html",
   "specification": {
-    "sha256": "bdcb3151d21924c2bb6f74230cf7748f1f071a305bd65491ee9dd7d2942f9094",
-    "bytes": 15449
+    "sha256": "ada55d55829780bbe8bb72c9ff6920630fbf6129905c28d0721c99572c78fc19",
+    "bytes": 2089
   },
   "artifact": {
-    "sha256": "4614ed993b1ecd999ca10840a58354394d47ad463cec4e240b207a1c45c6b60f",
-    "bytes": 1289251
+    "sha256": "db14c2d709704b7eca59dbc8771d04a42ffcd1d8e6287892ddefc7a8d012667e",
+    "bytes": 1220372
   }
 }

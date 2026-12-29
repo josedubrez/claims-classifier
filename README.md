@@ -115,7 +115,7 @@ Interactive versions (open the HTML files in a browser):
 
 ### Component architecture
 
-![Component architecture: Angular frontend (feature pages, route guards, AuthService, auth interceptor, ClaimsApi) to the orchestrator (SecurityConfig JWT filter chain, AuthController, DatabaseUserDetailsService, ClaimController, ClaimService, ClaimGraph, ports with MCP/heuristic/LLM adapters, repositories), the MCP server, the Spanish label maps (labels.es.ts, pipes, es locale, Spanish paginator), PostgreSQL with Flyway V1-V5 and the optional OpenAI call](docs/diagrams/component-architecture/component-architecture.svg)
+![Component architecture: the Angular web app calls the orchestrator REST API (JWT security, roles) over HTTP/JSON; the API calls the claim service, which stores data in PostgreSQL (Flyway V1-V5) over JDBC and runs the claim graph (LangGraph4j); the graph reaches the domain MCP server (catalog, incidents, actions) through the MCP client and uses the heuristic or LLM assessor, which optionally calls OpenAI over HTTPS](docs/diagrams/component-architecture/component-architecture.svg)
 
 ### Login and authorization
 

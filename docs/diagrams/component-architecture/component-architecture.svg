@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg data-layout-choice="%7B%22strategy%22%3A%22compact-banks%22%2C%22candidates%22%3A%5B%7B%22strategy%22%3A%22tiers-5-2%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22folded-tiers-0%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22compact-tiers-8%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22beside-frame-9%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22beside-frame-5%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22ranked%22%2C%22score%22%3A312.29%2C%22coverage%22%3A0.09%2C%22crossings%22%3A6%2C%22bends%22%3A19%2C%22length%22%3A8871.4%2C%22stretch%22%3A1.01%7D%2C%7B%22strategy%22%3A%22alternate-axis%22%2C%22rejected%22%3A%22composition%2Fdesktop-readability%22%7D%2C%7B%22strategy%22%3A%22median-ranks%22%2C%22score%22%3A188.8%2C%22coverage%22%3A0.1%2C%22crossings%22%3A1%2C%22bends%22%3A13%2C%22length%22%3A6851.45%2C%22stretch%22%3A1%7D%2C%7B%22strategy%22%3A%22compact-layers%22%2C%22rejected%22%3A%22composition%2Flabel-route-ownership%22%7D%2C%7B%22strategy%22%3A%22balanced-hub%22%2C%22score%22%3A235.29%2C%22coverage%22%3A0.1%2C%22crossings%22%3A3%2C%22bends%22%3A18%2C%22length%22%3A7450.49%2C%22stretch%22%3A1.01%7D%2C%7B%22strategy%22%3A%22packed-frames%22%2C%22score%22%3A263.26%2C%22coverage%22%3A0.1%2C%22crossings%22%3A4%2C%22bends%22%3A22%2C%22length%22%3A7477.75%2C%22stretch%22%3A1.04%7D%2C%7B%22strategy%22%3A%22paired-banks%22%2C%22score%22%3A584.28%2C%22coverage%22%3A0.11%2C%22crossings%22%3A12%2C%22bends%22%3A60%2C%22length%22%3A25798.5%2C%22stretch%22%3A1.57%7D%2C%7B%22strategy%22%3A%22ordered-banks%22%2C%22score%22%3A285.55%2C%22coverage%22%3A0.1%2C%22crossings%22%3A0%2C%22bends%22%3A59%2C%22length%22%3A23646%2C%22stretch%22%3A1.65%7D%2C%7B%22strategy%22%3A%22compact-banks%22%2C%22score%22%3A239.1%2C%22coverage%22%3A0.14%2C%22crossings%22%3A0%2C%22bends%22%3A57%2C%22length%22%3A19578%2C%22stretch%22%3A1.86%7D%2C%7B%22strategy%22%3A%22columns%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22columns-tight%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22entry-row%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22entry-row-tight%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22entry-row-clear%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22entry-row-clear-tight%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22entry-row-branch%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22entry-row-branch-tight%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22adjacent-frames%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22adjacent-frames-tight%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22flow-frames-4%22%2C%22rejected%22%3A%22unavailable%22%7D%2C%7B%22strategy%22%3A%22flow-frames-3%22%2C%22rejected%22%3A%22unavailable%22%7D%5D%7D" viewBox="0 0 1279 3209" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-node-ui="" data-reader-fit="intrinsic-height" data-reader-min-text="10" data-reader-primary-text="14" data-degradation-rung="1" style="--flow-cycle: 20.545s; width: 1279px; height: 3209px; min-width: 0px;" width="1279" height="3209" xmlns="http://www.w3.org/2000/svg"><style>
+<svg viewBox="0 0 1087 666" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-node-ui="" data-reader-fit="intrinsic-height" data-reader-min-text="10" data-reader-primary-text="14" style="--flow-cycle: 13.337s; width: 1087px; height: 666px; min-width: 0px;" width="1087" height="666" xmlns="http://www.w3.org/2000/svg"><style>
 /*
 JetBrains Mono variable WOFF2 subsets from Google Fonts service revision v24.
 These fixed bytes are shared by the viewer and its SVG/raster exports.
@@ -561,442 +561,149 @@ svg[data-preset="editorial"] { --flow-halo-peak: 0.07; --flow-glow-peak: 0.28; -
 }
 @keyframes archify-relay-ripple { 
   0% { r: 2px; opacity: var(--flow-peak, 0.6); }
-  6.637%, 100% { r: 20px; opacity: 0; }
+  10.225%, 100% { r: 20px; opacity: 0; }
 }
 @keyframes archify-relay-comet-0 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.636% { opacity: var(--flow-peak, 0.9); }
+  20.449% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  22.63%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-0 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  20.449% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  32.718%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-1 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.145% { opacity: var(--flow-peak, 0.9); }
+  5.726% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  7.907%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-1 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  5.726% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  17.995%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-2 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.636% { opacity: var(--flow-peak, 0.9); }
+  12.182% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  14.363%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-2 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  12.182% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  24.452%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-3 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.145% { opacity: var(--flow-peak, 0.9); }
+  5.726% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  7.907%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-3 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  5.726% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  17.995%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-4 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.145% { opacity: var(--flow-peak, 0.9); }
+  5.726% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  7.907%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-4 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  5.726% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  17.995%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-5 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.636% { opacity: var(--flow-peak, 0.9); }
+  19.109% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  21.29%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-5 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  19.109% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  31.378%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-6 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.636% { opacity: var(--flow-peak, 0.9); }
+  9.372% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  11.554%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-6 { 
-  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  0%, 2.812% { opacity: 0; }
+  9.372% { opacity: var(--flow-peak, 0.3); }
+  21.642%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-7 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  1.636% { opacity: var(--flow-peak, 0.9); }
+  10.41% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  12.591%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-7 { 
   0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-8 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-8 { 
-  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-9 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-9 { 
-  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-10 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-10 { 
-  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-11 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-11 { 
-  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-12 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-12 { 
-  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-13 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-13 { 
-  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-14 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-14 { 
-  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-15 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-15 { 
-  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-16 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  7.227% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  8.642%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-16 { 
-  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  7.227% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  15.191%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-17 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-17 { 
-  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-18 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-18 { 
-  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-19 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-19 { 
-  0%, 3.229% { opacity: 0; }
-  10.763% { opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-20 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-20 { 
-  0%, 3.229% { opacity: 0; }
-  10.763% { opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-21 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-21 { 
-  0%, 3.229% { opacity: 0; }
-  10.763% { opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-22 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-22 { 
-  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-23 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-23 { 
-  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-24 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-24 { 
-  0%, 3.229% { opacity: 0; }
-  10.763% { opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-25 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-25 { 
-  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-26 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  1.062% { opacity: var(--flow-peak, 0.9); }
-  10.763% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  12.179%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-26 { 
-  0% { stroke-dashoffset: var(--flow-len, 0px); opacity: var(--flow-peak, 0.3); animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  10.763% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
-  18.728%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  10.41% { stroke-dashoffset: 0px; opacity: var(--flow-peak, 0.3); }
+  22.679%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-node-0 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
   0% { filter: var(--ambient-node-base-filter, none); }
-  1.062%, 3.717% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  10.619% { filter: var(--ambient-node-base-filter, none); }
+  1.636%, 5.726% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  16.359% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-1 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  0% { filter: var(--ambient-node-base-filter, none); }
-  1.062%, 3.717% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  10.619% { filter: var(--ambient-node-base-filter, none); }
+  20.449% { filter: var(--ambient-node-base-filter, none); }
+  22.085%, 26.175% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  36.808% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-2 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  0% { filter: var(--ambient-node-base-filter, none); }
-  1.062%, 3.717% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  10.619% { filter: var(--ambient-node-base-filter, none); }
+  27.538% { filter: var(--ambient-node-base-filter, none); }
+  29.174%, 33.264% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  43.897% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-3 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  0% { filter: var(--ambient-node-base-filter, none); }
-  1.062%, 3.717% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  10.619% { filter: var(--ambient-node-base-filter, none); }
+  41.084% { filter: var(--ambient-node-base-filter, none); }
+  42.719%, 46.809% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  57.443% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-4 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  10.763% { filter: var(--ambient-node-base-filter, none); }
-  11.825%, 14.48% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  21.382% { filter: var(--ambient-node-base-filter, none); }
+  39.311% { filter: var(--ambient-node-base-filter, none); }
+  40.947%, 45.037% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  55.67% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-5 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  10.763% { filter: var(--ambient-node-base-filter, none); }
-  11.825%, 14.48% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  21.382% { filter: var(--ambient-node-base-filter, none); }
+  48.173% { filter: var(--ambient-node-base-filter, none); }
+  49.808%, 53.898% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  64.532% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-6 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  10.763% { filter: var(--ambient-node-base-filter, none); }
-  11.825%, 14.48% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  21.382% { filter: var(--ambient-node-base-filter, none); }
+  48.173% { filter: var(--ambient-node-base-filter, none); }
+  49.808%, 53.898% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  64.532% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-7 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  10.763% { filter: var(--ambient-node-base-filter, none); }
-  11.825%, 14.48% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  21.382% { filter: var(--ambient-node-base-filter, none); }
+  68.645% { filter: var(--ambient-node-base-filter, none); }
+  70.281%, 74.371% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  85.004% { filter: var(--ambient-node-base-filter, none); }
 }
 @keyframes archify-relay-node-8 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  10.763% { filter: var(--ambient-node-base-filter, none); }
-  11.825%, 14.48% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  21.382% { filter: var(--ambient-node-base-filter, none); }
-}
-@keyframes archify-relay-node-9 { 
-  0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  10.763% { filter: var(--ambient-node-base-filter, none); }
-  11.825%, 14.48% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  21.382% { filter: var(--ambient-node-base-filter, none); }
-}
-@keyframes archify-relay-node-10 { 
-  0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  10.763% { filter: var(--ambient-node-base-filter, none); }
-  11.825%, 14.48% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  21.382% { filter: var(--ambient-node-base-filter, none); }
-}
-@keyframes archify-relay-node-11 { 
-  0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  22.243% { filter: var(--ambient-node-base-filter, none); }
-  23.305%, 25.96% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  32.863% { filter: var(--ambient-node-base-filter, none); }
-}
-@keyframes archify-relay-node-12 { 
-  0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  22.243% { filter: var(--ambient-node-base-filter, none); }
-  23.305%, 25.96% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  32.863% { filter: var(--ambient-node-base-filter, none); }
-}
-@keyframes archify-relay-node-13 { 
-  0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  22.243% { filter: var(--ambient-node-base-filter, none); }
-  23.305%, 25.96% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  32.863% { filter: var(--ambient-node-base-filter, none); }
-}
-@keyframes archify-relay-node-14 { 
-  0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  22.243% { filter: var(--ambient-node-base-filter, none); }
-  23.305%, 25.96% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  32.863% { filter: var(--ambient-node-base-filter, none); }
-}
-@keyframes archify-relay-node-15 { 
-  0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  33.724% { filter: var(--ambient-node-base-filter, none); }
-  34.786%, 37.441% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  44.343% { filter: var(--ambient-node-base-filter, none); }
-}
-@keyframes archify-relay-node-16 { 
-  0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  33.724% { filter: var(--ambient-node-base-filter, none); }
-  34.786%, 37.441% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  44.343% { filter: var(--ambient-node-base-filter, none); }
-}
-@keyframes archify-relay-node-17 { 
-  0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  45.204% { filter: var(--ambient-node-base-filter, none); }
-  46.266%, 48.921% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  55.824% { filter: var(--ambient-node-base-filter, none); }
-}
-@keyframes archify-relay-node-18 { 
-  0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  45.204% { filter: var(--ambient-node-base-filter, none); }
-  46.266%, 48.921% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  55.824% { filter: var(--ambient-node-base-filter, none); }
-}
-@keyframes archify-relay-node-19 { 
-  0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  56.685% { filter: var(--ambient-node-base-filter, none); }
-  57.747%, 60.402% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  67.304% { filter: var(--ambient-node-base-filter, none); }
-}
-@keyframes archify-relay-node-20 { 
-  0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  53.149% { filter: var(--ambient-node-base-filter, none); }
-  54.211%, 56.865% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  63.768% { filter: var(--ambient-node-base-filter, none); }
-}
-@keyframes archify-relay-node-21 { 
-  0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  68.166% { filter: var(--ambient-node-base-filter, none); }
-  69.227%, 71.882% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  78.785% { filter: var(--ambient-node-base-filter, none); }
-}
-@keyframes archify-relay-node-22 { 
-  0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  79.646% { filter: var(--ambient-node-base-filter, none); }
-  80.708%, 83.363% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  90.265% { filter: var(--ambient-node-base-filter, none); }
+  58.908% { filter: var(--ambient-node-base-filter, none); }
+  60.544%, 64.634% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
+  75.267% { filter: var(--ambient-node-base-filter, none); }
 }
 svg[data-node-ui] [data-node-id] &gt; rect:not(.c-mask) { stroke-width: 1.25px; }
 :is([data-theme="dark"] svg[data-node-ui], svg[data-node-ui][data-theme="dark"]) [data-node-id] &gt; rect:not(.c-mask).c-frontend { fill: color-mix(in srgb, var(--frontend-stroke) 13%, var(--mask)); stroke: color-mix(in srgb, var(--frontend-stroke) 72%, var(--mask)); }
@@ -1017,14 +724,14 @@ svg[data-node-ui] .phase-chip { stroke: var(--lane-stroke); stroke-width: 0.75px
 svg[data-node-ui] g[data-edge-from] &gt; rect.c-mask:not(.c-pill) { rx: 7px; stroke: var(--lane-stroke); stroke-width: 0.75px; }
 svg[data-node-ui][data-preset="blueprint"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask:not(.c-pill), .phase-chip) { rx: 2px; }
 svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask:not(.c-pill), .phase-chip) { rx: 3px; }
-svg[data-node-ui] [data-legend] text { font-size: 11px; }
+svg[data-node-ui] [data-legend] text { font-size: 10px; }
 svg[data-node-ui] [data-legend] &gt; text { font-size: 12px; }
 :root, svg { --bg: #020617; --grid: #1e293b; --canvas-dot: rgba(148, 163, 184, 0.16); --text: #ffffff; --text-muted: #94a3b8; --text-dim: #475569; --text-faint: #7d8da1; --text-heading: color-mix(in srgb, #94a3b8 70%, #ffffff); --panel: rgba(15, 23, 42, 0.5); --panel-border: #1e293b; --lane-fill: rgba(15, 23, 42, 0.22); --lane-stroke: #334155; --arrow: #94a3b8; --arrow-emphasis: #34d399; --arrow-security: #e28295; --arrow-dashed: #9d8df1; --edge-label: #94a3b8; --mask: #0f172a; --sigil-fill-mix: 25%; --sigil-stroke-mix: 95%; --frontend-fill: rgba(8, 51, 68, 0.4); --frontend-stroke: #22d3ee; --backend-fill: rgba(6, 78, 59, 0.4); --backend-stroke: #34d399; --database-fill: rgba(76, 29, 149, 0.4); --database-stroke: #a78bfa; --cloud-fill: rgba(120, 53, 15, 0.3); --cloud-stroke: #fbbf24; --security-fill: rgba(136, 19, 55, 0.4); --security-stroke: #fb7185; --messagebus-fill: rgba(251, 146, 60, 0.3); --messagebus-stroke: #fb923c; --external-fill: rgba(30, 41, 59, 0.5); --external-stroke: #94a3b8; --frontend-card-fill: rgba(8, 51, 68, 0.4); --backend-card-fill: rgba(6, 78, 59, 0.4); --database-card-fill: rgba(76, 29, 149, 0.4); --cloud-card-fill: rgba(120, 53, 15, 0.3); --security-card-fill: rgba(136, 19, 55, 0.4); --messagebus-card-fill: rgba(251, 146, 60, 0.3); --external-card-fill: rgba(30, 41, 59, 0.5); --toolbar-bg: rgba(15, 23, 42, 0.8); --toolbar-border: #334155; --toolbar-text: #e2e8f0; --toolbar-hover: rgba(15, 23, 42, 0.95); --toolbar-menu-bg: #0f172a; --reader-accent: ; --sketch-region-fill: ; --sketch-region-stroke: ; --sketch-sg-fill: ; --sketch-sg-stroke: ; --sketch-hachure-opacity: ; --sketch-hachure-fill-opacity: ; --sketch-hachure-extra-display: ; --sketch-hachure-extra-fill-opacity: ; --sketch-edge-width: ; --sketch-soft-shadow-color: ; --sketch-soft-shadow-opacity: ; --sketch-shadow: ; --sketch-ink: ; --archify-active-label-clip: ; --archify-read-pill: ; --flow-cycle: ; --flow-halo-peak: ; --flow-glow-peak: ; --flow-tail-peak: ; --flow-head-peak: ; --flow-wake-peak: ; --flow-ripple-peak: ; --flow-peak: ; }
 @media (prefers-color-scheme: light) { :root, svg { --bg: #f4f5f7; --grid: #e9edf2; --canvas-dot: #e2e7ec; --text: #111827; --text-muted: #5b6474; --text-dim: #9aa3b2; --text-faint: #6b7280; --text-heading: color-mix(in srgb, #5b6474 70%, #111827); --panel: #ffffff; --panel-border: #e5e7eb; --lane-fill: rgba(248, 250, 252, 0.65); --lane-stroke: #cbd5e1; --arrow: #64748b; --arrow-emphasis: #059669; --arrow-security: #b43b57; --arrow-dashed: #6d4fc2; --edge-label: #5b6474; --mask: #ffffff; --sigil-fill-mix: 11%; --sigil-stroke-mix: 88%; --frontend-fill: rgba(34, 211, 238, 0.15); --frontend-stroke: #0891b2; --backend-fill: rgba(52, 211, 153, 0.18); --backend-stroke: #059669; --database-fill: rgba(167, 139, 250, 0.2); --database-stroke: #7c3aed; --cloud-fill: rgba(251, 191, 36, 0.18); --cloud-stroke: #d97706; --security-fill: rgba(251, 113, 133, 0.15); --security-stroke: #e11d48; --messagebus-fill: rgba(251, 146, 60, 0.15); --messagebus-stroke: #ea580c; --external-fill: rgba(148, 163, 184, 0.18); --external-stroke: #64748b; --frontend-card-fill: color-mix(in srgb, #0891b2 6%, #ffffff); --backend-card-fill: color-mix(in srgb, #059669 6%, #ffffff); --database-card-fill: color-mix(in srgb, #7c3aed 5%, #ffffff); --cloud-card-fill: color-mix(in srgb, #d97706 5%, #ffffff); --security-card-fill: color-mix(in srgb, #e11d48 5%, #ffffff); --messagebus-card-fill: color-mix(in srgb, #ea580c 6%, #ffffff); --external-card-fill: color-mix(in srgb, #64748b 6%, #ffffff); --toolbar-bg: rgba(255, 255, 255, 0.92); --toolbar-border: #cbd5e1; --toolbar-text: #334155; --toolbar-hover: #ffffff; --toolbar-menu-bg: #ffffff; --reader-accent: #077f9c; --sketch-region-fill: ; --sketch-region-stroke: ; --sketch-sg-fill: ; --sketch-sg-stroke: ; --sketch-hachure-opacity: ; --sketch-hachure-fill-opacity: ; --sketch-hachure-extra-display: ; --sketch-hachure-extra-fill-opacity: ; --sketch-edge-width: ; --sketch-soft-shadow-color: ; --sketch-soft-shadow-opacity: ; --sketch-shadow: ; --sketch-ink: ; --archify-active-label-clip: ; --archify-read-pill: ; --flow-cycle: ; --flow-halo-peak: ; --flow-glow-peak: ; --flow-tail-peak: ; --flow-head-peak: ; --flow-wake-peak: ; --flow-ripple-peak: ; --flow-peak: ; } }
 svg[data-theme="light"] { --bg: #f4f5f7; --grid: #e9edf2; --canvas-dot: #e2e7ec; --text: #111827; --text-muted: #5b6474; --text-dim: #9aa3b2; --text-faint: #6b7280; --text-heading: color-mix(in srgb, #5b6474 70%, #111827); --panel: #ffffff; --panel-border: #e5e7eb; --lane-fill: rgba(248, 250, 252, 0.65); --lane-stroke: #cbd5e1; --arrow: #64748b; --arrow-emphasis: #059669; --arrow-security: #b43b57; --arrow-dashed: #6d4fc2; --edge-label: #5b6474; --mask: #ffffff; --sigil-fill-mix: 11%; --sigil-stroke-mix: 88%; --frontend-fill: rgba(34, 211, 238, 0.15); --frontend-stroke: #0891b2; --backend-fill: rgba(52, 211, 153, 0.18); --backend-stroke: #059669; --database-fill: rgba(167, 139, 250, 0.2); --database-stroke: #7c3aed; --cloud-fill: rgba(251, 191, 36, 0.18); --cloud-stroke: #d97706; --security-fill: rgba(251, 113, 133, 0.15); --security-stroke: #e11d48; --messagebus-fill: rgba(251, 146, 60, 0.15); --messagebus-stroke: #ea580c; --external-fill: rgba(148, 163, 184, 0.18); --external-stroke: #64748b; --frontend-card-fill: color-mix(in srgb, #0891b2 6%, #ffffff); --backend-card-fill: color-mix(in srgb, #059669 6%, #ffffff); --database-card-fill: color-mix(in srgb, #7c3aed 5%, #ffffff); --cloud-card-fill: color-mix(in srgb, #d97706 5%, #ffffff); --security-card-fill: color-mix(in srgb, #e11d48 5%, #ffffff); --messagebus-card-fill: color-mix(in srgb, #ea580c 6%, #ffffff); --external-card-fill: color-mix(in srgb, #64748b 6%, #ffffff); --toolbar-bg: rgba(255, 255, 255, 0.92); --toolbar-border: #cbd5e1; --toolbar-text: #334155; --toolbar-hover: #ffffff; --toolbar-menu-bg: #ffffff; --reader-accent: #077f9c; --sketch-region-fill: ; --sketch-region-stroke: ; --sketch-sg-fill: ; --sketch-sg-stroke: ; --sketch-hachure-opacity: ; --sketch-hachure-fill-opacity: ; --sketch-hachure-extra-display: ; --sketch-hachure-extra-fill-opacity: ; --sketch-edge-width: ; --sketch-soft-shadow-color: ; --sketch-soft-shadow-opacity: ; --sketch-shadow: ; --sketch-ink: ; --archify-active-label-clip: ; --archify-read-pill: ; --flow-cycle: ; --flow-halo-peak: ; --flow-glow-peak: ; --flow-tail-peak: ; --flow-head-peak: ; --flow-wake-peak: ; --flow-ripple-peak: ; --flow-peak: ; }
 svg[data-theme="dark"] { --bg: #020617; --grid: #1e293b; --canvas-dot: rgba(148, 163, 184, 0.16); --text: #ffffff; --text-muted: #94a3b8; --text-dim: #475569; --text-faint: #7d8da1; --text-heading: color-mix(in srgb, #94a3b8 70%, #ffffff); --panel: rgba(15, 23, 42, 0.5); --panel-border: #1e293b; --lane-fill: rgba(15, 23, 42, 0.22); --lane-stroke: #334155; --arrow: #94a3b8; --arrow-emphasis: #34d399; --arrow-security: #e28295; --arrow-dashed: #9d8df1; --edge-label: #94a3b8; --mask: #0f172a; --sigil-fill-mix: 25%; --sigil-stroke-mix: 95%; --frontend-fill: rgba(8, 51, 68, 0.4); --frontend-stroke: #22d3ee; --backend-fill: rgba(6, 78, 59, 0.4); --backend-stroke: #34d399; --database-fill: rgba(76, 29, 149, 0.4); --database-stroke: #a78bfa; --cloud-fill: rgba(120, 53, 15, 0.3); --cloud-stroke: #fbbf24; --security-fill: rgba(136, 19, 55, 0.4); --security-stroke: #fb7185; --messagebus-fill: rgba(251, 146, 60, 0.3); --messagebus-stroke: #fb923c; --external-fill: rgba(30, 41, 59, 0.5); --external-stroke: #94a3b8; --frontend-card-fill: rgba(8, 51, 68, 0.4); --backend-card-fill: rgba(6, 78, 59, 0.4); --database-card-fill: rgba(76, 29, 149, 0.4); --cloud-card-fill: rgba(120, 53, 15, 0.3); --security-card-fill: rgba(136, 19, 55, 0.4); --messagebus-card-fill: rgba(251, 146, 60, 0.3); --external-card-fill: rgba(30, 41, 59, 0.5); --toolbar-bg: rgba(15, 23, 42, 0.8); --toolbar-border: #334155; --toolbar-text: #e2e8f0; --toolbar-hover: rgba(15, 23, 42, 0.95); --toolbar-menu-bg: #0f172a; --reader-accent: ; --sketch-region-fill: ; --sketch-region-stroke: ; --sketch-sg-fill: ; --sketch-sg-stroke: ; --sketch-hachure-opacity: ; --sketch-hachure-fill-opacity: ; --sketch-hachure-extra-display: ; --sketch-hachure-extra-fill-opacity: ; --sketch-edge-width: ; --sketch-soft-shadow-color: ; --sketch-soft-shadow-opacity: ; --sketch-shadow: ; --sketch-ink: ; --archify-active-label-clip: ; --archify-read-pill: ; --flow-cycle: ; --flow-halo-peak: ; --flow-glow-peak: ; --flow-tail-peak: ; --flow-head-peak: ; --flow-wake-peak: ; --flow-ripple-peak: ; --flow-peak: ; }
 rect.c-bg-rect { fill: var(--bg); }
-</style><rect x="0" y="0" width="1279" height="3209" class="c-bg-rect"/><metadata id="archify-software-notices">NOTICE
+</style><rect x="0" y="0" width="1087" height="666" class="c-bg-rect"/><metadata id="archify-software-notices">NOTICE
 Archify
 Copyright (c) 2026 tt-a1i (Archify)
 Copyright (c) 2025 Cocoon AI
@@ -1403,30 +1110,7 @@ License. It is embedded in the analysis page and runs only when Atlas 3D is
 opened. The complete license is preserved in
 `modules/code-analysis/overlay/vendor/THREE-LICENSE.txt` in the packaged Skill.</metadata>
         <title id="archify-diagram-title">Component architecture</title>
-        <desc id="archify-diagram-description">An architecture diagram generated by Archify.
-ui · Feature pages — claims-frontend/src/app/features: login, claims list (dashboard), claim-new (Signal Forms), claim-detail, forbidden; shell/app-shell with the user menu. The whole UI is in Spanish (e.g. 'Reclamos', 'Nuevo reclamo', 'Iniciar sesión', 'Acceso denegado'). Role-aware: the 'Nuevo reclamo' button and menu entry are hidden unless AuthService.canCreateClaims(). Styled with Tailwind utility classes and Angular Material components, dark/light theme.
-labels · Spanish labels — core/labels.es.ts keeps every Spanish display string that depends on API codes: ROLE_LABELS (Administrador, Analista, Visor), STATUS_LABELS (Recibido, Procesando, Clasificado, Requiere revisión, Fallido), claim type, tier (Estándar, Premium, Empresarial), priority (Crítica, Alta, Media, Baja) and severity labels, page titles and the ERRORS messages. core/labels.pipes.ts exposes them to templates; unknown codes fall back to the raw value, so the API contract stays English. core/http-error.ts maps HTTP failures to those messages. app.config.ts provides LOCALE_ID 'es' (dates such as '29 dic 2026, 18:46') and SpanishPaginatorIntl (core/paginator-intl.es.ts: 'Elementos por página:').
-guards · Route guards — claims-frontend/src/app/core/auth/auth.guard.ts wired in app.routes.ts: authenticatedGuard (to /login?returnUrl=), guestGuard (login only when signed out), roleGuard(ADMIN, ANALYST) on /claims/new (else /forbidden).
-auth · AuthService — core/auth/auth.service.ts: login() posts /api/auth/login, stores {token, expiresAt, user} under sessionStorage key claims.session (signals: token, user, isAuthenticated, canCreateClaims); logout() and expire() clear it.
-intc · authInterceptor — core/auth/auth.interceptor.ts: adds Authorization: Bearer &lt;token&gt; to /api/ requests except /api/auth/login; on a 401 it calls AuthService.expire() which clears the session and redirects to /login?sessionExpired=1, where the login page shows 'Tu sesión expiró. Inicia sesión de nuevo.'.
-api · ClaimsApi — claims-frontend/src/app/claims-api.ts: submit(), list(page,size) and get(id) against /api/claims. The dev server proxies /api to API_URL (default http://localhost:8080) via claims-frontend/proxy.conf.js.
-ctrl · ClaimController — claims-orchestrator/.../api/ClaimController.java: POST /api/claims (201, createdBy = authenticated username), GET /api/claims (paged, newest first) and GET /api/claims/{id}. ClaimProcessingException maps to HTTP 502 (the UI replaces the API error body with its own Spanish message: 'El reclamo se guardó pero no pudo procesarse (servicio de dominio no disponible).').
-svc · ClaimService — claims-orchestrator/.../ClaimService.java: saves the claim, sets PROCESSING, runs ClaimGraph, saves the classification, ends CLASSIFIED / NEEDS_REVIEW, or FAILED on error. Deliberately not transactional as a whole.
-graph · ClaimGraph — claims-orchestrator/.../graph/ClaimGraph.java and ClaimState.java (LangGraph4j). Depends only on the ports and PriorityPolicy, never on concrete adapters.
-policy · PriorityPolicy — claims-orchestrator/.../assess/PriorityPolicy.java: pure rule component that turns base priority, customer tier and active incidents into the final priority. Applied rules are returned as Spanish text, e.g. 'cliente ENTERPRISE: escalado un nivel', 'cliente PREMIUM: nunca por debajo de P2'.
-ports · Ports — claims-orchestrator/.../port/DomainCatalog.java and ClaimAssessor.java: interfaces owned by the core. Adapters implement them; arrows point at the port (dependency inversion).
-mcpcat · McpDomainCatalog — claims-orchestrator/.../mcp/McpDomainCatalog.java implements DomainCatalog with McpSyncClient; active when claims.mcp.enabled=true (default). Connection 'domain' to MCP_SERVER_URL, endpoint /mcp, 20s timeout.
-heur · HeuristicClaimAssessor — claims-orchestrator/.../assess/HeuristicClaimAssessor.java implements ClaimAssessor; selected when claims.assessor=heuristic or unset. No API key needed. Its justification is Spanish: 'Evaluación heurística: tipo ..., prioridad base ...'.
-llm · LlmClaimAssessor — claims-orchestrator/.../assess/LlmClaimAssessor.java implements ClaimAssessor via Spring AI ChatClient; selected only when claims.assessor=llm. The prompt asks for a Spanish justification (not verified against a real model).
-sec · SecurityConfig — claims-orchestrator/.../security/SecurityConfig.java: stateless, CSRF off. /api/auth/login public; POST /api/claims needs ADMIN or ANALYST; GET /api/claims[/{id}] needs ADMIN, ANALYST or VIEWER; everything else authenticated. oauth2ResourceServer JWT (Nimbus decoder, HS256, secret from JWT_SECRET). 401 -&gt; {error:Unauthorized}, 403 -&gt; {error:Forbidden}.
-authctl · AuthController — security/AuthController.java: login authenticates through AuthenticationManager and issues a JWT (sub = username, roles, displayName, 8h expiry); bad credentials -&gt; 401 {error:Invalid credentials} (API body stays English; the login form shows 'Usuario o contraseña incorrectos.'). displayName comes from the seeded user, e.g. 'Usuario Analista'. /me echoes the token claims.
-uds · DatabaseUserDetailsService — security/DatabaseUserDetailsService.java loads a user and ROLE_* authorities from the users and user_roles tables through UserRepository; passwords are verified with BCryptPasswordEncoder.
-repos · Repositories — ClaimRepository, ClassificationRepository (domain/) and UserRepository (security/), Spring Data JPA. Schema is owned by Flyway db/migration V1 to V5 (ddl-auto: none).
-tools · DomainTools — claims-mcp-server/.../DomainTools.java: @Tool methods getModulesCatalog, findActiveIncidentsByModule, listAvailableActions. Spring AI MCP server, protocol STREAMABLE, type SYNC, port 8081. Module and action descriptions are Spanish.
-data · DomainData — claims-mcp-server/.../DomainData.java: Spring component holding the sample modules, incidents and actions, with Spanish names and descriptions (e.g. 'Facturación y cobros', 'Autenticación y acceso', 'Reportes', 'API pública'; incident 'Proveedor SSO degradado'). Codes such as BILLING or REFUND_REQUEST stay English. No external store.
-contract · claims-contract — claims-contract: ModuleInfo, IncidentInfo, ActionInfo, ClaimType, Priority, Severity. Maven dependency of both claims-orchestrator and claims-mcp-server.
-pg · PostgreSQL — docker-compose.yml: postgres:16 on ${POSTGRES_PORT:-5432}, database claims. Flyway: V1__init (claims, claim_classifications), V2__auth_users_and_roles (users, user_roles), V3__seed_test_users (admin, analyst, viewer; BCrypt hashes), V4__claims_created_by (claims.created_by), V5__localize_seed_display_names (UPDATEs the seeded display names to 'Usuario Administrador', 'Usuario Analista', 'Usuario Visor').
-openai · OpenAI — Reached only when claims.assessor=llm (model from OPENAI_MODEL, default gpt-4o-mini, key from OPENAI_API_KEY). Not used in the default heuristic mode.</desc>
+        <desc id="archify-diagram-description">An architecture diagram generated by Archify.</desc>
         <!-- Definitions -->
         <defs>
           <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
@@ -1478,552 +1162,217 @@ openai · OpenAI — Reached only when claims.assessor=llm (model from OPENAI_MO
           svg[data-node-ui][data-preset="blueprint"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask:not(.c-pill), .phase-chip) { rx: 2px; }
           svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask:not(.c-pill), .phase-chip) { rx: 3px; }
         </style>
-        <style>svg[data-node-ui] [data-legend] text { font-size: 11px } svg[data-node-ui] [data-legend] &gt; text { font-size: 12px }</style>
+        <style>svg[data-node-ui] [data-legend] text { font-size: 10px } svg[data-node-ui] [data-legend] &gt; text { font-size: 12px }</style>
 
         <!-- Background Grid -->
         <rect width="100%" height="100%" fill="url(#grid)"/>
 
         <!-- Boundaries (behind everything) -->
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="0" data-composition-frame-label="claims-frontend (Angular + Material + Tailwind)" x="753" y="178" width="276" height="945" rx="12" class="c-region" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="0" data-composition-frame-label="Frontend" x="40" y="232" width="182" height="110" rx="12" class="c-region" stroke-width="1"/>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="1" data-composition-frame-label="claims-orchestrator :8080" x="255" y="178" width="276" height="1699" rx="12" class="c-region" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="1" data-composition-frame-label="Orchestrator" x="314" y="40" width="402" height="494" rx="12" class="c-region" stroke-width="1"/>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="2" data-composition-frame-label="claims-mcp-server :8081" x="753" y="1179" width="276" height="218.5" rx="12" class="c-region" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="2" data-composition-frame-label="Domain MCP server" x="808" y="488" width="239" height="110" rx="12" class="c-region" stroke-width="1"/>
 
         <!-- Connection paths (before components for correct z-order) -->
         <g data-graph-role="automatic-crossover" style="--step:0">
-          <path data-graph-role="automatic-crossover-underlay" d="M 999 658.5 L 1200 658.5 Q 1212 658.5 1212 646.5 L 1212 267.5 Q 1212 255.5 1200 255.5 L 999 255.5" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="ui" data-edge-to="api" data-edge-label="submit / list / get" data-edge-key="0" data-edge-id="c1" data-composition-points="999,658.5;1212,658.5;1212,255.5;999,255.5" data-composition-crossover="halo" data-composition-independent="true" d="M 999 658.5 L 1200 658.5 Q 1212 658.5 1212 646.5 L 1212 267.5 Q 1212 255.5 1200 255.5 L 999 255.5" class="a-emphasis" data-animate="edge" style="--step: 0;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 176 262 L 176 126 Q 176 114 188 114 L 551 114" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="ui" data-edge-to="api" data-edge-label="HTTP/JSON" data-edge-key="0" data-edge-id="c1" data-composition-points="176,262;176,114;551,114" data-composition-crossover="halo" data-composition-independent="true" d="M 176 262 L 176 126 Q 176 114 188 114 L 551 114" class="a-emphasis" data-animate="edge" style="--step: 0;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:1">
-          <path data-graph-role="automatic-crossover-underlay" d="M 977 644 L 977 616 Q 977 604 989 604 L 1182 604 Q 1194 604 1194 592 L 1194 502.5 Q 1194 490.5 1182 490.5 L 999 490.5" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="ui" data-edge-to="labels" data-edge-label="pipes: role, status, tier, priority" data-edge-key="1" data-edge-id="l1" data-composition-points="977,644;977,604;1194,604;1194,490.5;999,490.5" data-composition-crossover="halo" data-composition-independent="true" d="M 977 644 L 977 616 Q 977 604 989 604 L 1182 604 Q 1194 604 1194 592 L 1194 502.5 Q 1194 490.5 1182 490.5 L 999 490.5" class="a-default" data-animate="edge" style="--step: 1;" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 615 130 L 615 198" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="api" data-edge-to="svc" data-edge-key="1" data-edge-id="c2" data-composition-points="615,130;615,198" data-composition-crossover="halo" data-composition-independent="true" d="M 615 130 L 615 198" class="a-emphasis" data-animate="edge" style="--step: 1;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:2">
-          <path data-graph-role="automatic-crossover-underlay" d="M 977 274 L 977 302 Q 977 314 989 314 L 1191 314 Q 1203 314 1203 326 L 1203 380 Q 1203 392 1191 392 L 989 392 Q 977 392 977 404 L 977 432" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="api" data-edge-to="labels" data-edge-label="http-error: Spanish messages" data-edge-key="2" data-edge-id="l2" data-composition-points="977,274;977,314;1203,314;1203,392;977,392;977,432" data-composition-crossover="halo" data-composition-independent="true" d="M 977 274 L 977 302 Q 977 314 989 314 L 1191 314 Q 1203 314 1203 326 L 1203 380 Q 1203 392 1191 392 L 989 392 Q 977 392 977 404 L 977 432" class="a-default" data-animate="edge" style="--step: 2;" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 544 242 L 539.216 242 Q 534.8 242 534.8 246.41600000000003 L 534.8 465.95 Q 534.8 470 538.8499999999999 470 L 551 470" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="svc" data-edge-to="graph" data-edge-key="2" data-edge-id="c3" data-composition-points="544,242;534.8,242;534.8,470;551,470" data-composition-crossover="halo" data-composition-independent="true" d="M 544 242 L 539.216 242 Q 534.8 242 534.8 246.41600000000003 L 534.8 465.95 Q 534.8 470 538.8499999999999 470 L 551 470" class="a-emphasis" data-animate="edge" style="--step: 2;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:3">
-          <path data-graph-role="automatic-crossover-underlay" d="M 977 717 L 977 745 Q 977 757 989 757 L 1191 757 Q 1203 757 1203 769 L 1203 809 Q 1203 821 1191 821 L 999 821" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="ui" data-edge-to="guards" data-edge-label="route canActivate" data-edge-key="3" data-edge-id="a1" data-composition-points="977,717;977,757;1203,757;1203,821;999,821" data-composition-crossover="halo" data-composition-independent="true" d="M 977 717 L 977 745 Q 977 757 989 757 L 1191 757 Q 1203 757 1203 769 L 1203 809 Q 1203 821 1191 821 L 999 821" class="a-default" data-animate="edge" style="--step: 3;" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 551 485.05 L 491 485.05" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="graph" data-edge-to="mcpc" data-edge-key="3" data-edge-id="c4" data-composition-points="551,485.05;491,485.05" data-composition-crossover="halo" data-composition-independent="true" d="M 551 485.05 L 491 485.05" class="a-default" data-animate="edge" style="--step: 3;" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:4">
-          <path data-graph-role="automatic-crossover-underlay" d="M 999 857 L 1200 857 Q 1212 857 1212 869 L 1212 927 Q 1212 939 1200 939 L 999 939" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="guards" data-edge-to="auth" data-edge-label="roles / session" data-edge-key="4" data-edge-id="a2" data-composition-points="999,857;1212,857;1212,939;999,939" data-composition-crossover="halo" data-composition-independent="true" d="M 999 857 L 1200 857 Q 1212 857 1212 869 L 1212 927 Q 1212 939 1200 939 L 999 939" class="a-default" data-animate="edge" style="--step: 4;" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 623.05 454 L 623.05 386" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="graph" data-edge-to="assess" data-edge-key="4" data-edge-id="c5" data-composition-points="623.05,454;623.05,386" data-composition-crossover="halo" data-composition-independent="true" d="M 623.05 454 L 623.05 386" class="a-default" data-animate="edge" style="--step: 4;" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:5">
-          <path data-graph-role="automatic-crossover-underlay" d="M 999 688 L 1218 688 Q 1230 688 1230 700 L 1230 942 Q 1230 954 1218 954 L 999 954" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="ui" data-edge-to="auth" data-edge-label="login(), logout()" data-edge-key="5" data-edge-id="a3" data-composition-points="999,688;1230,688;1230,954;999,954" data-composition-crossover="halo" data-composition-independent="true" d="M 999 688 L 1218 688 Q 1230 688 1230 700 L 1230 942 Q 1230 954 1218 954 L 999 954" class="a-default" data-animate="edge" style="--step: 5;" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 475 514 L 475 536 Q 475 548 487 548 L 838 548" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="mcpc" data-edge-to="mcps" data-edge-label="MCP" data-edge-key="5" data-edge-id="c6" data-composition-points="475,514;475,548;838,548" data-composition-crossover="halo" data-composition-independent="true" d="M 475 514 L 475 536 Q 475 548 487 548 L 838 548" class="a-default" data-animate="edge" style="--step: 5;" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:6">
-          <path data-graph-role="automatic-crossover-underlay" d="M 977 208 L 977 180 Q 977 168 989 168 L 1227 168 Q 1239 168 1239 180 L 1239 1076.5 Q 1239 1088.5 1227 1088.5 L 999 1088.5" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="api" data-edge-to="intc" data-edge-label="HttpClient request" data-edge-key="6" data-edge-id="a4" data-composition-points="977,208;977,168;1239,168;1239,1088.5;999,1088.5" data-composition-crossover="halo" data-composition-independent="true" d="M 977 208 L 977 180 Q 977 168 989 168 L 1227 168 Q 1239 168 1239 180 L 1239 1076.5 Q 1239 1088.5 1227 1088.5 L 999 1088.5" class="a-emphasis" data-animate="edge" style="--step: 6;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 675 356 L 867.5 356" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="assess" data-edge-to="openai" data-edge-label="HTTPS" data-edge-key="6" data-edge-id="c7" data-composition-points="675,356;867.5,356" data-composition-crossover="halo" data-composition-independent="true" d="M 675 356 L 867.5 356" class="a-dashed" data-animate="edge" style="--step: 6;" stroke-width="1.5" marker-start="url(#edge-port-dashed)" marker-end="url(#arrowhead-dashed)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:7">
-          <path data-graph-role="automatic-crossover-underlay" d="M 999 1059 L 1209 1059 Q 1221 1059 1221 1047 L 1221 981 Q 1221 969 1209 969 L 999 969" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="intc" data-edge-to="auth" data-edge-label="token(), expire() on 401" data-edge-key="7" data-edge-id="a5" data-composition-points="999,1059;1221,1059;1221,969;999,969" data-composition-crossover="halo" data-composition-independent="true" d="M 999 1059 L 1209 1059 Q 1221 1059 1221 1047 L 1221 981 Q 1221 969 1209 969 L 999 969" class="a-default" data-animate="edge" style="--step: 7;" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
-        </g>
-        <g data-graph-role="automatic-crossover" style="--step:8">
-          <path data-graph-role="automatic-crossover-underlay" d="M 783 1066.5 L 582 1066.5 Q 570 1066.5 570 1054.5 L 570 692.5 Q 570 680.5 558 680.5 L 501 680.5" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="intc" data-edge-to="sec" data-edge-label="HTTP/JSON + Bearer JWT" data-edge-key="8" data-edge-id="c2" data-composition-points="783,1066.5;570,1066.5;570,680.5;501,680.5" data-composition-crossover="halo" data-composition-independent="true" d="M 783 1066.5 L 582 1066.5 Q 570 1066.5 570 1054.5 L 570 692.5 Q 570 680.5 558 680.5 L 501 680.5" class="a-emphasis" data-animate="edge" style="--step: 8;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        </g>
-        <g data-graph-role="automatic-crossover" style="--step:9">
-          <path data-graph-role="automatic-crossover-underlay" d="M 783 954 L 591 954 Q 579 954 579 942 L 579 253 Q 579 241 567 241 L 501 241" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="auth" data-edge-to="authctl" data-edge-label="POST /api/auth/login (public)" data-edge-key="9" data-edge-id="a6" data-composition-points="783,954;579,954;579,241;501,241" data-composition-crossover="halo" data-composition-independent="true" d="M 783 954 L 591 954 Q 579 954 579 942 L 579 253 Q 579 241 567 241 L 501 241" class="a-emphasis" data-animate="edge" style="--step: 9;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        </g>
-        <g data-graph-role="automatic-crossover" style="--step:10">
-          <path data-graph-role="automatic-crossover-underlay" d="M 285 680.5 L 102 680.5 Q 90 680.5 90 668.5 L 90 502.5 Q 90 490.5 102 490.5 L 285 490.5" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="sec" data-edge-to="ctrl" data-edge-label="role check, then ClaimController" data-edge-key="10" data-edge-id="a7" data-composition-points="285,680.5;90,680.5;90,490.5;285,490.5" data-composition-crossover="halo" data-composition-independent="true" d="M 285 680.5 L 102 680.5 Q 90 680.5 90 668.5 L 90 502.5 Q 90 490.5 102 490.5 L 285 490.5" class="a-emphasis" data-animate="edge" style="--step: 10;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        </g>
-        <g data-graph-role="automatic-crossover" style="--step:11">
-          <path data-graph-role="automatic-crossover-underlay" d="M 285 241 L 48 241 Q 36 241 36 253 L 36 1812 Q 36 1824 48 1824 L 285 1824" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="authctl" data-edge-to="uds" data-edge-label="AuthenticationManager" data-edge-key="11" data-edge-id="a8" data-composition-points="285,241;36,241;36,1824;285,1824" data-composition-crossover="halo" data-composition-independent="true" d="M 285 241 L 48 241 Q 36 241 36 253 L 36 1812 Q 36 1824 48 1824 L 285 1824" class="a-default" data-animate="edge" style="--step: 11;" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
-        </g>
-        <g data-graph-role="automatic-crossover" style="--step:12">
-          <path data-graph-role="automatic-crossover-underlay" d="M 285 1802.5 L 102 1802.5 Q 90 1802.5 90 1790.5 L 90 1718 Q 90 1706 102 1706 L 285 1706" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="uds" data-edge-to="repos" data-edge-label="users + roles" data-edge-key="12" data-edge-id="a9" data-composition-points="285,1802.5;90,1802.5;90,1706;285,1706" data-composition-crossover="halo" data-composition-independent="true" d="M 285 1802.5 L 102 1802.5 Q 90 1802.5 90 1790.5 L 90 1718 Q 90 1706 102 1706 L 285 1706" class="a-default" data-animate="edge" style="--step: 12;" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
-        </g>
-        <g data-graph-role="automatic-crossover" style="--step:13">
-          <path data-graph-role="automatic-crossover-underlay" d="M 285 461 L 57 461 Q 45 461 45 473 L 45 1578.5 Q 45 1590.5 57 1590.5 L 285 1590.5" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="ctrl" data-edge-to="svc" data-edge-label="submit(request, username)" data-edge-key="13" data-edge-id="c3" data-composition-points="285,461;45,461;45,1590.5;285,1590.5" data-composition-crossover="halo" data-composition-independent="true" d="M 285 461 L 57 461 Q 45 461 45 473 L 45 1578.5 Q 45 1590.5 57 1590.5 L 285 1590.5" class="a-emphasis" data-animate="edge" style="--step: 12;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        </g>
-        <g data-graph-role="automatic-crossover" style="--step:14">
-          <path data-graph-role="automatic-crossover-underlay" d="M 285 1569 L 102 1569 Q 90 1569 90 1557 L 90 1515.5 Q 90 1503.5 102 1503.5 L 285 1503.5" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="svc" data-edge-to="graph" data-edge-label="run graph" data-edge-key="14" data-edge-id="c4" data-composition-points="285,1569;90,1569;90,1503.5;285,1503.5" data-composition-crossover="halo" data-composition-independent="true" d="M 285 1569 L 102 1569 Q 90 1569 90 1557 L 90 1515.5 Q 90 1503.5 102 1503.5 L 285 1503.5" class="a-emphasis" data-animate="edge" style="--step: 12;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        </g>
-        <g data-graph-role="automatic-crossover" style="--step:15">
-          <path data-graph-role="automatic-crossover-underlay" d="M 285 1612 L 93 1612 Q 81 1612 81 1624 L 81 1679 Q 81 1691 93 1691 L 285 1691" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="svc" data-edge-to="repos" data-edge-label="save / load" data-edge-key="15" data-edge-id="c5" data-composition-points="285,1612;81,1612;81,1691;285,1691" data-composition-crossover="halo" data-composition-independent="true" d="M 285 1612 L 93 1612 Q 81 1612 81 1624 L 81 1679 Q 81 1691 93 1691 L 285 1691" class="a-default" data-animate="edge" style="--step: 12;" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
-        </g>
-        <g data-graph-role="automatic-crossover" style="--step:16">
-          <path data-graph-role="automatic-crossover-underlay" d="M 501 1698.5 L 783 1698.5" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="repos" data-edge-to="pg" data-edge-label="JDBC + Flyway V1-V5" data-edge-key="16" data-edge-id="c6" data-composition-points="501,1698.5;783,1698.5" data-composition-crossover="halo" data-composition-independent="true" d="M 501 1698.5 L 783 1698.5" class="a-default" data-animate="edge" style="--step: 12;" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
-        </g>
-        <g data-graph-role="automatic-crossover" style="--step:17">
-          <path data-graph-role="automatic-crossover-underlay" d="M 285 1467 L 84 1467 Q 72 1467 72 1455 L 72 1261.5 Q 72 1249.5 84 1249.5 L 285 1249.5" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="graph" data-edge-to="ports" data-edge-label="calls" data-edge-key="17" data-edge-id="c7" data-composition-points="285,1467;72,1467;72,1249.5;285,1249.5" data-composition-crossover="halo" data-composition-independent="true" d="M 285 1467 L 84 1467 Q 72 1467 72 1455 L 72 1261.5 Q 72 1249.5 84 1249.5 L 285 1249.5" class="a-default" data-animate="edge" style="--step: 12;" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
-        </g>
-        <g data-graph-role="automatic-crossover" style="--step:18">
-          <path data-graph-role="automatic-crossover-underlay" d="M 285 1488.5 L 66 1488.5 Q 54 1488.5 54 1476.5 L 54 847 Q 54 835 66 835 L 285 835" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="graph" data-edge-to="policy" data-edge-label="final priority" data-edge-key="18" data-edge-id="c8" data-composition-points="285,1488.5;54,1488.5;54,835;285,835" data-composition-crossover="halo" data-composition-independent="true" d="M 285 1488.5 L 66 1488.5 Q 54 1488.5 54 1476.5 L 54 847 Q 54 835 66 835 L 285 835" class="a-default" data-animate="edge" style="--step: 12;" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
-        </g>
-        <g data-graph-role="automatic-crossover" style="--step:19">
-          <path data-graph-role="automatic-crossover-underlay" d="M 285 1066.5 L 102 1066.5 Q 90 1066.5 90 1078.5 L 90 1207.5 Q 90 1219.5 102 1219.5 L 285 1219.5" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="mcpcat" data-edge-to="ports" data-edge-label="implements" data-edge-key="19" data-edge-id="c9" data-composition-points="285,1066.5;90,1066.5;90,1219.5;285,1219.5" data-composition-crossover="halo" data-composition-independent="true" d="M 285 1066.5 L 102 1066.5 Q 90 1066.5 90 1078.5 L 90 1207.5 Q 90 1219.5 102 1219.5 L 285 1219.5" class="a-dashed" data-animate="edge" style="--step: 12;" stroke-width="1.5" marker-start="url(#edge-port-dashed)" marker-end="url(#arrowhead-dashed)"/>
-        </g>
-        <g data-graph-role="automatic-crossover" style="--step:20">
-          <path data-graph-role="automatic-crossover-underlay" d="M 285 954 L 75 954 Q 63 954 63 966 L 63 1222.5 Q 63 1234.5 75 1234.5 L 285 1234.5" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="heur" data-edge-to="ports" data-edge-label="implements (default)" data-edge-key="20" data-edge-id="c10" data-composition-points="285,954;63,954;63,1234.5;285,1234.5" data-composition-crossover="halo" data-composition-independent="true" d="M 285 954 L 75 954 Q 63 954 63 966 L 63 1222.5 Q 63 1234.5 75 1234.5 L 285 1234.5" class="a-dashed" data-animate="edge" style="--step: 12;" stroke-width="1.5" marker-start="url(#edge-port-dashed)" marker-end="url(#arrowhead-dashed)"/>
-        </g>
-        <g data-graph-role="automatic-crossover" style="--step:21">
-          <path data-graph-role="automatic-crossover-underlay" d="M 285 1344.5 L 93 1344.5 Q 81 1344.5 81 1332.5 L 81 1276.5 Q 81 1264.5 93 1264.5 L 285 1264.5" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="llm" data-edge-to="ports" data-edge-label="implements (llm)" data-edge-key="21" data-edge-id="c11" data-composition-points="285,1344.5;81,1344.5;81,1264.5;285,1264.5" data-composition-crossover="halo" data-composition-independent="true" d="M 285 1344.5 L 93 1344.5 Q 81 1344.5 81 1332.5 L 81 1276.5 Q 81 1264.5 93 1264.5 L 285 1264.5" class="a-dashed" data-animate="edge" style="--step: 12;" stroke-width="1.5" marker-start="url(#edge-port-dashed)" marker-end="url(#arrowhead-dashed)"/>
-        </g>
-        <g data-graph-role="automatic-crossover" style="--step:22">
-          <path data-graph-role="automatic-crossover-underlay" d="M 501 1066.5 L 549 1066.5 Q 561 1066.5 561 1078.5 L 561 1230 Q 561 1242 573 1242 L 783 1242" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="mcpcat" data-edge-to="tools" data-edge-label="MCP streamable-http /mcp" data-edge-key="22" data-edge-id="c12" data-composition-points="501,1066.5;561,1066.5;561,1242;783,1242" data-composition-crossover="halo" data-composition-independent="true" d="M 501 1066.5 L 549 1066.5 Q 561 1066.5 561 1078.5 L 561 1230 Q 561 1242 573 1242 L 783 1242" class="a-emphasis" data-animate="edge" style="--step: 12;" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
-        </g>
-        <g data-graph-role="automatic-crossover" style="--step:23">
-          <path data-graph-role="automatic-crossover-underlay" d="M 999 1249.5 L 1182 1249.5 Q 1194 1249.5 1194 1261.5 L 1194 1332.5 Q 1194 1344.5 1182 1344.5 L 999 1344.5" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="tools" data-edge-to="data" data-edge-label="read" data-edge-key="23" data-edge-id="c13" data-composition-points="999,1249.5;1194,1249.5;1194,1344.5;999,1344.5" data-composition-crossover="halo" data-composition-independent="true" d="M 999 1249.5 L 1182 1249.5 Q 1194 1249.5 1194 1261.5 L 1194 1332.5 Q 1194 1344.5 1182 1344.5 L 999 1344.5" class="a-default" data-animate="edge" style="--step: 12;" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
-        </g>
-        <g data-graph-role="automatic-crossover" style="--step:24">
-          <path data-graph-role="automatic-crossover-underlay" d="M 501 1344.5 L 531 1344.5 Q 543 1344.5 543 1356.5 L 543 1578.5 Q 543 1590.5 555 1590.5 L 783 1590.5" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="llm" data-edge-to="openai" data-edge-label="HTTPS (optional)" data-edge-key="24" data-edge-id="c14" data-composition-points="501,1344.5;543,1344.5;543,1590.5;783,1590.5" data-composition-crossover="halo" data-composition-independent="true" d="M 501 1344.5 L 531 1344.5 Q 543 1344.5 543 1356.5 L 543 1578.5 Q 543 1590.5 555 1590.5 L 783 1590.5" class="a-dashed" data-animate="edge" style="--step: 12;" stroke-width="1.5" marker-start="url(#edge-port-dashed)" marker-end="url(#arrowhead-dashed)"/>
-        </g>
-        <g data-graph-role="automatic-crossover" style="--step:25">
-          <path data-graph-role="automatic-crossover-underlay" d="M 501 1242 L 540 1242 Q 552 1242 552 1254 L 552 1470 Q 552 1482 564 1482 L 783 1482" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="ports" data-edge-to="contract" data-edge-label="DTOs" data-edge-key="25" data-edge-id="c15" data-composition-points="501,1242;552,1242;552,1482;783,1482" data-composition-crossover="halo" data-composition-independent="true" d="M 501 1242 L 540 1242 Q 552 1242 552 1254 L 552 1470 Q 552 1482 564 1482 L 783 1482" class="a-default" data-animate="edge" style="--step: 12;" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
-        </g>
-        <g data-graph-role="automatic-crossover" style="--step:26">
-          <path data-graph-role="automatic-crossover-underlay" d="M 999 1234.5 L 1191 1234.5 Q 1203 1234.5 1203 1246.5 L 1203 1470 Q 1203 1482 1191 1482 L 999 1482" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="tools" data-edge-to="contract" data-edge-label="DTOs" data-edge-key="26" data-edge-id="c16" data-composition-points="999,1234.5;1203,1234.5;1203,1482;999,1482" data-composition-crossover="halo" data-composition-independent="true" d="M 999 1234.5 L 1191 1234.5 Q 1203 1234.5 1203 1246.5 L 1203 1470 Q 1203 1482 1191 1482 L 999 1482" class="a-default" data-animate="edge" style="--step: 12;" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 686 214 L 879 214 Q 883.5 214 883.5 218.5 L 883.5 232" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="svc" data-edge-to="pg" data-edge-label="JDBC" data-edge-key="7" data-edge-id="c8" data-composition-points="686,214;883.5,214;883.5,232" data-composition-crossover="halo" data-composition-independent="true" d="M 686 214 L 879 214 Q 883.5 214 883.5 218.5 L 883.5 232" class="a-default" data-animate="edge" style="--step: 7;" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         </g>
 
         <!-- Components -->
-        <g id="node-ui" data-node-id="ui" data-node-detail="claims-frontend/src/app/features: login, claims list (dashboard), claim-new (Signal Forms), claim-detail, forbidden; shell/app-shell with the user menu. The whole UI is in Spanish (e.g. 'Reclamos', 'Nuevo reclamo', 'Iniciar sesión', 'Acceso denegado'). Role-aware: the 'Nuevo reclamo' button and menu entry are hidden unless AuthService.canCreateClaims(). Styled with Tailwind utility classes and Angular Material components, dark/light theme." data-node-label="Feature pages" tabindex="0" role="button" aria-label="Focus Feature pages, Angular Material + Tailwind, claims-frontend (Angular + Material + Tailwind)" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="Angular Material + Tailwind" data-node-context="claims-frontend (Angular + Material + Tailwind)" data-node-card="" aria-description="claims-frontend/src/app/features: login, claims list (dashboard), claim-new (Signal Forms), claim-detail, forbidden; shell/app-shell with the user menu. The whole UI is in Spanish (e.g. 'Reclamos', 'Nuevo reclamo', 'Iniciar sesión', 'Acceso denegado'). Role-aware: the 'Nuevo reclamo' button and menu entry are hidden unless AuthService.canCreateClaims(). Styled with Tailwind utility classes and Angular Material components, dark/light theme.">
-          <title>Feature pages · Angular Material + Tailwind · claims-frontend (Angular + Material + Tailwind)</title>
-          <rect x="783" y="644" width="216" height="73" rx="8" class="c-mask"/>
-          <rect x="783" y="644" width="216" height="73" rx="8" class="c-frontend" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-0;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(795 672.5) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-ui" data-node-id="ui" data-node-label="Web app" tabindex="0" role="button" aria-label="Focus Web app, Angular + Material, Frontend" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="Angular + Material" data-node-context="Frontend" data-node-card="">
+          <title>Web app · Angular + Material · Frontend</title>
+          <rect x="70" y="262" width="122" height="60" rx="8" class="c-mask"/>
+          <rect x="70" y="262" width="122" height="60" rx="8" class="c-frontend" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-0;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(79 271) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <rect x="2" y="3" width="12" height="10" rx="2"/>
             <path d="M2 6.5h12"/>
             <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
             <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
-          </g>
-          <text data-node-label="" x="821" y="673" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">Feature pages</text>
-          <text x="821" y="697" class="t-muted" font-size="11" text-anchor="start" data-card-width="172"><tspan x="821" dy="-8">Angular Material </tspan><tspan x="821" dy="16">+ Tailwind</tspan></text>
+          </g></g>
+          <text data-node-label="" x="99" y="281" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="87">Web app</text>
+          <text x="76" y="304" class="t-muted" font-size="10.5" text-anchor="start" data-card-width="110"><tspan x="76" dy="-6.5">Angular + </tspan><tspan x="76" dy="13">Material</tspan></text>
         </g>
 
-        <g id="node-labels" data-node-id="labels" data-node-detail="core/labels.es.ts keeps every Spanish display string that depends on API codes: ROLE_LABELS (Administrador, Analista, Visor), STATUS_LABELS (Recibido, Procesando, Clasificado, Requiere revisión, Fallido), claim type, tier (Estándar, Premium, Empresarial), priority (Crítica, Alta, Media, Baja) and severity labels, page titles and the ERRORS messages. core/labels.pipes.ts exposes them to templates; unknown codes fall back to the raw value, so the API contract stays English. core/http-error.ts maps HTTP failures to those messages. app.config.ts provides LOCALE_ID 'es' (dates such as '29 dic 2026, 18:46') and SpanishPaginatorIntl (core/paginator-intl.es.ts: 'Elementos por página:')." data-node-label="Spanish labels" tabindex="0" role="button" aria-label="Focus Spanish labels, labels.es.ts, pipes, es locale, claims-frontend (Angular + Material + Tailwind)" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="labels.es.ts, pipes, es locale" data-node-context="claims-frontend (Angular + Material + Tailwind)" data-emphasis="" data-node-card="" aria-description="core/labels.es.ts keeps every Spanish display string that depends on API codes: ROLE_LABELS (Administrador, Analista, Visor), STATUS_LABELS (Recibido, Procesando, Clasificado, Requiere revisión, Fallido), claim type, tier (Estándar, Premium, Empresarial), priority (Crítica, Alta, Media, Baja) and severity labels, page titles and the ERRORS messages. core/labels.pipes.ts exposes them to templates; unknown codes fall back to the raw value, so the API contract stays English. core/http-error.ts maps HTTP failures to those messages. app.config.ts provides LOCALE_ID 'es' (dates such as '29 dic 2026, 18:46') and SpanishPaginatorIntl (core/paginator-intl.es.ts: 'Elementos por página:').">
-          <title>Spanish labels · labels.es.ts, pipes, es locale · claims-frontend (Angular + Material + Tailwind)</title>
-          <rect x="783" y="432" width="216" height="73" rx="8" class="c-mask"/>
-          <rect x="783" y="432" width="216" height="73" rx="8" class="c-frontend" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(795 460.5) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <rect x="2" y="3" width="12" height="10" rx="2"/>
-            <path d="M2 6.5h12"/>
-            <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
-            <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
-          </g>
-          <text data-node-label="" x="821" y="461" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">Spanish labels</text>
-          <text x="821" y="485" class="t-muted" font-size="11" text-anchor="start" data-card-width="172"><tspan x="821" dy="-8">labels.es.ts, </tspan><tspan x="821" dy="16">pipes, es locale</tspan></text>
-        </g>
-
-        <g id="node-guards" data-node-id="guards" data-node-detail="claims-frontend/src/app/core/auth/auth.guard.ts wired in app.routes.ts: authenticatedGuard (to /login?returnUrl=), guestGuard (login only when signed out), roleGuard(ADMIN, ANALYST) on /claims/new (else /forbidden)." data-node-label="Route guards" tabindex="0" role="button" aria-label="Focus Route guards, authenticated / guest / role, claims-frontend (Angular + Material + Tailwind)" aria-pressed="false" data-node-kind="security" data-node-sublabel="authenticated / guest / role" data-node-context="claims-frontend (Angular + Material + Tailwind)" data-node-card="" aria-description="claims-frontend/src/app/core/auth/auth.guard.ts wired in app.routes.ts: authenticatedGuard (to /login?returnUrl=), guestGuard (login only when signed out), roleGuard(ADMIN, ANALYST) on /claims/new (else /forbidden).">
-          <title>Route guards · authenticated / guest / role · claims-frontend (Angular + Material + Tailwind)</title>
-          <rect x="783" y="798.5" width="216" height="73" rx="8" class="c-mask"/>
-          <rect x="783" y="798.5" width="216" height="73" rx="8" class="c-security" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-6;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(795 827) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-api" data-node-id="api" data-node-label="REST API" tabindex="0" role="button" aria-label="Focus REST API, JWT security, roles, Orchestrator" aria-pressed="false" data-node-kind="security" data-node-sublabel="JWT security, roles" data-node-context="Orchestrator" data-node-card="">
+          <title>REST API · JWT security, roles · Orchestrator</title>
+          <rect x="551" y="70" width="128" height="60" rx="8" class="c-mask"/>
+          <rect x="551" y="70" width="128" height="60" rx="8" class="c-security" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-1;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(560 79) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
-          </g>
-          <text data-node-label="" x="821" y="827.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">Route guards</text>
-          <text x="821" y="851.5" class="t-muted" font-size="11" text-anchor="start" data-card-width="172"><tspan x="821" dy="-8">authenticated / </tspan><tspan x="821" dy="16">guest / role</tspan></text>
+          </g></g>
+          <text data-node-label="" x="580" y="89" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="93">REST API</text>
+          <text x="557" y="112" class="t-muted" font-size="10.5" text-anchor="start" data-card-width="116"><tspan x="557" dy="-6.5">JWT security, </tspan><tspan x="557" dy="13">roles</tspan></text>
         </g>
 
-        <g id="node-auth" data-node-id="auth" data-node-detail="core/auth/auth.service.ts: login() posts /api/auth/login, stores {token, expiresAt, user} under sessionStorage key claims.session (signals: token, user, isAuthenticated, canCreateClaims); logout() and expire() clear it." data-node-label="AuthService" tabindex="0" role="button" aria-label="Focus AuthService, session in sessionStorage, claims-frontend (Angular + Material + Tailwind)" aria-pressed="false" data-node-kind="security" data-node-sublabel="session in sessionStorage" data-node-context="claims-frontend (Angular + Material + Tailwind)" data-node-card="" aria-description="core/auth/auth.service.ts: login() posts /api/auth/login, stores {token, expiresAt, user} under sessionStorage key claims.session (signals: token, user, isAuthenticated, canCreateClaims); logout() and expire() clear it.">
-          <title>AuthService · session in sessionStorage · claims-frontend (Angular + Material + Tailwind)</title>
-          <rect x="783" y="921" width="216" height="66" rx="8" class="c-mask"/>
-          <rect x="783" y="921" width="216" height="66" rx="8" class="c-security" data-animate="node" style="--step: 5; --flow-node-name: archify-relay-node-7;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(795 946) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
-            <path d="m5.8 8 1.5 1.5 3-3"/>
-          </g>
-          <text data-node-label="" x="821" y="954.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">AuthService</text>
-          <text x="821" y="970.5" class="t-muted" font-size="11" text-anchor="start" data-card-width="172">session in sessionStorage</text>
-        </g>
-
-        <g id="node-intc" data-node-id="intc" data-node-detail="core/auth/auth.interceptor.ts: adds Authorization: Bearer &lt;token&gt; to /api/ requests except /api/auth/login; on a 401 it calls AuthService.expire() which clears the session and redirects to /login?sessionExpired=1, where the login page shows 'Tu sesión expiró. Inicia sesión de nuevo.'." data-node-label="authInterceptor" tabindex="0" role="button" aria-label="Focus authInterceptor, Bearer header, 401 handling, claims-frontend (Angular + Material + Tailwind)" aria-pressed="false" data-node-kind="security" data-node-sublabel="Bearer header, 401 handling" data-node-context="claims-frontend (Angular + Material + Tailwind)" data-node-card="" aria-description="core/auth/auth.interceptor.ts: adds Authorization: Bearer &lt;token&gt; to /api/ requests except /api/auth/login; on a 401 it calls AuthService.expire() which clears the session and redirects to /login?sessionExpired=1, where the login page shows 'Tu sesión expiró. Inicia sesión de nuevo.'.">
-          <title>authInterceptor · Bearer header, 401 handling · claims-frontend (Angular + Material + Tailwind)</title>
-          <rect x="783" y="1030" width="216" height="73" rx="8" class="c-mask"/>
-          <rect x="783" y="1030" width="216" height="73" rx="8" class="c-security" data-animate="node" style="--step: 7; --flow-node-name: archify-relay-node-11;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(795 1058.5) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
-            <path d="m5.8 8 1.5 1.5 3-3"/>
-          </g>
-          <text data-node-label="" x="821" y="1059" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">authInterceptor</text>
-          <text x="821" y="1083" class="t-muted" font-size="11" text-anchor="start" data-card-width="172"><tspan x="821" dy="-8">Bearer header, </tspan><tspan x="821" dy="16">401 handling</tspan></text>
-        </g>
-
-        <g id="node-api" data-node-id="api" data-node-detail="claims-frontend/src/app/claims-api.ts: submit(), list(page,size) and get(id) against /api/claims. The dev server proxies /api to API_URL (default http://localhost:8080) via claims-frontend/proxy.conf.js." data-node-label="ClaimsApi" tabindex="0" role="button" aria-label="Focus ClaimsApi, HttpClient service, claims-frontend (Angular + Material + Tailwind)" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="HttpClient service" data-node-context="claims-frontend (Angular + Material + Tailwind)" data-node-card="" aria-description="claims-frontend/src/app/claims-api.ts: submit(), list(page,size) and get(id) against /api/claims. The dev server proxies /api to API_URL (default http://localhost:8080) via claims-frontend/proxy.conf.js.">
-          <title>ClaimsApi · HttpClient service · claims-frontend (Angular + Material + Tailwind)</title>
-          <rect x="783" y="208" width="216" height="66" rx="8" class="c-mask"/>
-          <rect x="783" y="208" width="216" height="66" rx="8" class="c-frontend" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(795 233) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <rect x="2" y="3" width="12" height="10" rx="2"/>
-            <path d="M2 6.5h12"/>
-            <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
-            <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
-          </g>
-          <text data-node-label="" x="821" y="241.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">ClaimsApi</text>
-          <text x="821" y="257.5" class="t-muted" font-size="11" text-anchor="start" data-card-width="172">HttpClient service</text>
-        </g>
-
-        <g id="node-ctrl" data-node-id="ctrl" data-node-detail="claims-orchestrator/.../api/ClaimController.java: POST /api/claims (201, createdBy = authenticated username), GET /api/claims (paged, newest first) and GET /api/claims/{id}. ClaimProcessingException maps to HTTP 502 (the UI replaces the API error body with its own Spanish message: 'El reclamo se guardó pero no pudo procesarse (servicio de dominio no disponible).')." data-node-label="ClaimController" tabindex="0" role="button" aria-label="Focus ClaimController, api: REST + DTOs, claims-orchestrator :8080" aria-pressed="false" data-node-kind="backend" data-node-sublabel="api: REST + DTOs" data-node-context="claims-orchestrator :8080" data-node-card="" aria-description="claims-orchestrator/.../api/ClaimController.java: POST /api/claims (201, createdBy = authenticated username), GET /api/claims (paged, newest first) and GET /api/claims/{id}. ClaimProcessingException maps to HTTP 502 (the UI replaces the API error body with its own Spanish message: 'El reclamo se guardó pero no pudo procesarse (servicio de dominio no disponible).').">
-          <title>ClaimController · api: REST + DTOs · claims-orchestrator :8080</title>
-          <rect x="285" y="435.5" width="216" height="66" rx="8" class="c-mask"/>
-          <rect x="285" y="435.5" width="216" height="66" rx="8" class="c-backend" data-animate="node" style="--step: 11; --flow-node-name: archify-relay-node-17;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(297 460.5) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-svc" data-node-id="svc" data-node-label="Claim service" tabindex="0" role="button" aria-label="Focus Claim service, Orchestrator" aria-pressed="false" data-node-kind="backend" data-node-context="Orchestrator" data-node-card="">
+          <title>Claim service · Orchestrator</title>
+          <rect x="544" y="198" width="142" height="60" rx="8" class="c-mask"/>
+          <rect x="544" y="198" width="142" height="60" rx="8" class="c-backend" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-2;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(556 220) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" x="323" y="469" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">ClaimController</text>
-          <text x="323" y="485" class="t-muted" font-size="11" text-anchor="start" data-card-width="172">api: REST + DTOs</text>
+          <text data-node-label="" x="582" y="232" class="t-primary" font-size="12.3" font-weight="600" text-anchor="start" data-card-width="98">Claim service</text>
         </g>
 
-        <g id="node-svc" data-node-id="svc" data-node-detail="claims-orchestrator/.../ClaimService.java: saves the claim, sets PROCESSING, runs ClaimGraph, saves the classification, ends CLASSIFIED / NEEDS_REVIEW, or FAILED on error. Deliberately not transactional as a whole." data-node-label="ClaimService" tabindex="0" role="button" aria-label="Focus ClaimService, stores, runs, stores, claims-orchestrator :8080" aria-pressed="false" data-node-kind="backend" data-node-sublabel="stores, runs, stores" data-node-context="claims-orchestrator :8080" data-node-card="" aria-description="claims-orchestrator/.../ClaimService.java: saves the claim, sets PROCESSING, runs ClaimGraph, saves the classification, ends CLASSIFIED / NEEDS_REVIEW, or FAILED on error. Deliberately not transactional as a whole.">
-          <title>ClaimService · stores, runs, stores · claims-orchestrator :8080</title>
-          <rect x="285" y="1557.5" width="216" height="66" rx="8" class="c-mask"/>
-          <rect x="285" y="1557.5" width="216" height="66" rx="8" class="c-backend" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-19;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(297 1582.5) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-graph" data-node-id="graph" data-node-label="Claim graph" tabindex="0" role="button" aria-label="Focus Claim graph, LangGraph4j + ports, Orchestrator" aria-pressed="false" data-node-kind="backend" data-node-sublabel="LangGraph4j + ports" data-node-context="Orchestrator" data-node-card="">
+          <title>Claim graph · LangGraph4j + ports · Orchestrator</title>
+          <rect x="551" y="454" width="128" height="60" rx="8" class="c-mask"/>
+          <rect x="551" y="454" width="128" height="60" rx="8" class="c-backend" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-3;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(560 463) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
-          </g>
-          <text data-node-label="" x="323" y="1591" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">ClaimService</text>
-          <text x="323" y="1607" class="t-muted" font-size="11" text-anchor="start" data-card-width="172">stores, runs, stores</text>
+          </g></g>
+          <text data-node-label="" x="580" y="473" class="t-primary" font-size="13.8" font-weight="600" text-anchor="start" data-card-width="93">Claim graph</text>
+          <text x="557" y="496" class="t-muted" font-size="10.5" text-anchor="start" data-card-width="116"><tspan x="557" dy="-6.5">LangGraph4j </tspan><tspan x="557" dy="13">+ ports</tspan></text>
         </g>
 
-        <g id="node-graph" data-node-id="graph" data-node-detail="claims-orchestrator/.../graph/ClaimGraph.java and ClaimState.java (LangGraph4j). Depends only on the ports and PriorityPolicy, never on concrete adapters." data-node-label="ClaimGraph" tabindex="0" role="button" aria-label="Focus ClaimGraph, StateGraph + ClaimState, claims-orchestrator :8080" aria-pressed="false" data-node-kind="backend" data-node-sublabel="StateGraph + ClaimState" data-node-context="claims-orchestrator :8080" data-node-card="" aria-description="claims-orchestrator/.../graph/ClaimGraph.java and ClaimState.java (LangGraph4j). Depends only on the ports and PriorityPolicy, never on concrete adapters.">
-          <title>ClaimGraph · StateGraph + ClaimState · claims-orchestrator :8080</title>
-          <rect x="285" y="1449" width="216" height="66" rx="8" class="c-mask"/>
-          <rect x="285" y="1449" width="216" height="66" rx="8" class="c-backend" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-21;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(297 1474) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-mcpc" data-node-id="mcpc" data-node-label="MCP client" tabindex="0" role="button" aria-label="Focus MCP client, Domain catalog adapter, Orchestrator" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Domain catalog adapter" data-node-context="Orchestrator" data-node-card="">
+          <title>MCP client · Domain catalog adapter · Orchestrator</title>
+          <rect x="344" y="454" width="147" height="60" rx="8" class="c-mask"/>
+          <rect x="344" y="454" width="147" height="60" rx="8" class="c-backend" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(353 463) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
-          </g>
-          <text data-node-label="" x="323" y="1482.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">ClaimGraph</text>
-          <text x="323" y="1498.5" class="t-muted" font-size="11" text-anchor="start" data-card-width="172">StateGraph + ClaimState</text>
+          </g></g>
+          <text data-node-label="" x="373" y="473" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="112">MCP client</text>
+          <text x="350" y="496" class="t-muted" font-size="10.5" text-anchor="start" data-card-width="135"><tspan x="350" dy="-6.5">Domain catalog </tspan><tspan x="350" dy="13">adapter</tspan></text>
         </g>
 
-        <g id="node-policy" data-node-id="policy" data-node-detail="claims-orchestrator/.../assess/PriorityPolicy.java: pure rule component that turns base priority, customer tier and active incidents into the final priority. Applied rules are returned as Spanish text, e.g. 'cliente ENTERPRISE: escalado un nivel', 'cliente PREMIUM: nunca por debajo de P2'." data-node-label="PriorityPolicy" tabindex="0" role="button" aria-label="Focus PriorityPolicy, tier / incident rules, claims-orchestrator :8080" aria-pressed="false" data-node-kind="backend" data-node-sublabel="tier / incident rules" data-node-context="claims-orchestrator :8080" data-node-card="" aria-description="claims-orchestrator/.../assess/PriorityPolicy.java: pure rule component that turns base priority, customer tier and active incidents into the final priority. Applied rules are returned as Spanish text, e.g. 'cliente ENTERPRISE: escalado un nivel', 'cliente PREMIUM: nunca por debajo de P2'.">
-          <title>PriorityPolicy · tier / incident rules · claims-orchestrator :8080</title>
-          <rect x="285" y="802" width="216" height="66" rx="8" class="c-mask"/>
-          <rect x="285" y="802" width="216" height="66" rx="8" class="c-backend" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-22;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(297 827) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-assess" data-node-id="assess" data-node-label="Assessor" tabindex="0" role="button" aria-label="Focus Assessor, Heuristic or LLM, Orchestrator" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Heuristic or LLM" data-node-context="Orchestrator" data-node-card="">
+          <title>Assessor · Heuristic or LLM · Orchestrator</title>
+          <rect x="555" y="326" width="120" height="60" rx="8" class="c-mask"/>
+          <rect x="555" y="326" width="120" height="60" rx="8" class="c-backend" data-animate="node" style="--step: 5; --flow-node-name: archify-relay-node-6;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(564 341.5) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
-          </g>
-          <text data-node-label="" x="323" y="835.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">PriorityPolicy</text>
-          <text x="323" y="851.5" class="t-muted" font-size="11" text-anchor="start" data-card-width="172">tier / incident rules</text>
+          </g></g>
+          <text data-node-label="" x="584" y="351.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="85">Assessor</text>
+          <text x="561" y="368" class="t-muted" font-size="10.5" text-anchor="start" data-card-width="108">Heuristic or LLM</text>
         </g>
 
-        <g id="node-ports" data-node-id="ports" data-node-detail="claims-orchestrator/.../port/DomainCatalog.java and ClaimAssessor.java: interfaces owned by the core. Adapters implement them; arrows point at the port (dependency inversion)." data-node-label="Ports" tabindex="0" role="button" aria-label="Focus Ports, DomainCatalog, ClaimAssessor, claims-orchestrator :8080" aria-pressed="false" data-node-kind="security" data-node-sublabel="DomainCatalog, ClaimAssessor" data-node-context="claims-orchestrator :8080" data-emphasis="" data-node-card="" aria-description="claims-orchestrator/.../port/DomainCatalog.java and ClaimAssessor.java: interfaces owned by the core. Adapters implement them; arrows point at the port (dependency inversion).">
-          <title>Ports · DomainCatalog, ClaimAssessor · claims-orchestrator :8080</title>
-          <rect x="285" y="1205.5" width="216" height="73" rx="8" class="c-mask"/>
-          <rect x="285" y="1205.5" width="216" height="73" rx="8" class="c-security" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-8;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(297 1234) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
-            <path d="m5.8 8 1.5 1.5 3-3"/>
-          </g>
-          <text data-node-label="" x="323" y="1234.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">Ports</text>
-          <text x="323" y="1258.5" class="t-muted" font-size="11" text-anchor="start" data-card-width="172"><tspan x="323" dy="-8">DomainCatalog, </tspan><tspan x="323" dy="16">ClaimAssessor</tspan></text>
-        </g>
-
-        <g id="node-mcpcat" data-node-id="mcpcat" data-node-detail="claims-orchestrator/.../mcp/McpDomainCatalog.java implements DomainCatalog with McpSyncClient; active when claims.mcp.enabled=true (default). Connection 'domain' to MCP_SERVER_URL, endpoint /mcp, 20s timeout." data-node-label="McpDomainCatalog" tabindex="0" role="button" aria-label="Focus McpDomainCatalog, adapter: Spring AI MCP client, claims-orchestrator :8080" aria-pressed="false" data-node-kind="backend" data-node-sublabel="adapter: Spring AI MCP client" data-node-context="claims-orchestrator :8080" data-node-card="" aria-description="claims-orchestrator/.../mcp/McpDomainCatalog.java implements DomainCatalog with McpSyncClient; active when claims.mcp.enabled=true (default). Connection 'domain' to MCP_SERVER_URL, endpoint /mcp, 20s timeout.">
-          <title>McpDomainCatalog · adapter: Spring AI MCP client · claims-orchestrator :8080</title>
-          <rect x="285" y="1030" width="216" height="73" rx="8" class="c-mask"/>
-          <rect x="285" y="1030" width="216" height="73" rx="8" class="c-backend" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-1;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(297 1058.5) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-mcps" data-node-id="mcps" data-node-label="MCP server" tabindex="0" role="button" aria-label="Focus MCP server, Catalog, incidents, actions, Domain MCP server" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Catalog, incidents, actions" data-node-context="Domain MCP server" data-node-card="">
+          <title>MCP server · Catalog, incidents, actions · Domain MCP server</title>
+          <rect x="838" y="518" width="179" height="60" rx="8" class="c-mask"/>
+          <rect x="838" y="518" width="179" height="60" rx="8" class="c-backend" data-animate="node" style="--step: 6; --flow-node-name: archify-relay-node-7;" stroke-width="1.5"/>
+          <g data-sigil-anchor=""><g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(847 527) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
-          </g>
-          <text data-node-label="" x="323" y="1059" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">McpDomainCatalog</text>
-          <text x="323" y="1083" class="t-muted" font-size="11" text-anchor="start" data-card-width="172"><tspan x="323" dy="-8">adapter: Spring </tspan><tspan x="323" dy="16">AI MCP client</tspan></text>
+          </g></g>
+          <text data-node-label="" x="867" y="537" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="144">MCP server</text>
+          <text x="844" y="560" class="t-muted" font-size="10.5" text-anchor="start" data-card-width="167"><tspan x="844" dy="-6.5">Catalog, </tspan><tspan x="844" dy="13">incidents, actions</tspan></text>
         </g>
 
-        <g id="node-heur" data-node-id="heur" data-node-detail="claims-orchestrator/.../assess/HeuristicClaimAssessor.java implements ClaimAssessor; selected when claims.assessor=heuristic or unset. No API key needed. Its justification is Spanish: 'Evaluación heurística: tipo ..., prioridad base ...'." data-node-label="HeuristicClaimAssessor" tabindex="0" role="button" aria-label="Focus HeuristicClaimAssessor, adapter: default, keywords, claims-orchestrator :8080" aria-pressed="false" data-node-kind="backend" data-node-sublabel="adapter: default, keywords" data-node-context="claims-orchestrator :8080" data-node-card="" aria-description="claims-orchestrator/.../assess/HeuristicClaimAssessor.java implements ClaimAssessor; selected when claims.assessor=heuristic or unset. No API key needed. Its justification is Spanish: 'Evaluación heurística: tipo ..., prioridad base ...'.">
-          <title>HeuristicClaimAssessor · adapter: default, keywords · claims-orchestrator :8080</title>
-          <rect x="285" y="907" width="216" height="94" rx="8" class="c-mask"/>
-          <rect x="285" y="907" width="216" height="94" rx="8" class="c-backend" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-2;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(297 946) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
-          </g>
-          <text data-node-label="" x="323" y="946.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172"><tspan x="323" dy="-10.5">HeuristicClai</tspan><tspan x="323" dy="21">mAssessor</tspan></text>
-          <text x="323" y="981" class="t-muted" font-size="11" text-anchor="start" data-card-width="172"><tspan x="323" dy="-8">adapter: default, </tspan><tspan x="323" dy="16">keywords</tspan></text>
-        </g>
-
-        <g id="node-llm" data-node-id="llm" data-node-detail="claims-orchestrator/.../assess/LlmClaimAssessor.java implements ClaimAssessor via Spring AI ChatClient; selected only when claims.assessor=llm. The prompt asks for a Spanish justification (not verified against a real model)." data-node-label="LlmClaimAssessor" tabindex="0" role="button" aria-label="Focus LlmClaimAssessor, adapter: ChatClient (optional), claims-orchestrator :8080" aria-pressed="false" data-node-kind="backend" data-node-sublabel="adapter: ChatClient (optional)" data-node-context="claims-orchestrator :8080" data-node-card="" aria-description="claims-orchestrator/.../assess/LlmClaimAssessor.java implements ClaimAssessor via Spring AI ChatClient; selected only when claims.assessor=llm. The prompt asks for a Spanish justification (not verified against a real model).">
-          <title>LlmClaimAssessor · adapter: ChatClient (optional) · claims-orchestrator :8080</title>
-          <rect x="285" y="1308" width="216" height="73" rx="8" class="c-mask"/>
-          <rect x="285" y="1308" width="216" height="73" rx="8" class="c-backend" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-3;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(297 1336.5) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
-          </g>
-          <text data-node-label="" x="323" y="1337" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">LlmClaimAssessor</text>
-          <text x="323" y="1361" class="t-muted" font-size="11" text-anchor="start" data-card-width="172"><tspan x="323" dy="-8">adapter: ChatClient </tspan><tspan x="323" dy="16">(optional)</tspan></text>
-        </g>
-
-        <g id="node-sec" data-node-id="sec" data-node-detail="claims-orchestrator/.../security/SecurityConfig.java: stateless, CSRF off. /api/auth/login public; POST /api/claims needs ADMIN or ANALYST; GET /api/claims[/{id}] needs ADMIN, ANALYST or VIEWER; everything else authenticated. oauth2ResourceServer JWT (Nimbus decoder, HS256, secret from JWT_SECRET). 401 -&gt; {error:Unauthorized}, 403 -&gt; {error:Forbidden}." data-node-label="SecurityConfig" tabindex="0" role="button" aria-label="Focus SecurityConfig, JWT filter chain (HS256), claims-orchestrator :8080" aria-pressed="false" data-node-kind="security" data-node-sublabel="JWT filter chain (HS256)" data-node-context="claims-orchestrator :8080" data-emphasis="" data-node-card="" aria-description="claims-orchestrator/.../security/SecurityConfig.java: stateless, CSRF off. /api/auth/login public; POST /api/claims needs ADMIN or ANALYST; GET /api/claims[/{id}] needs ADMIN, ANALYST or VIEWER; everything else authenticated. oauth2ResourceServer JWT (Nimbus decoder, HS256, secret from JWT_SECRET). 401 -&gt; {error:Unauthorized}, 403 -&gt; {error:Forbidden}.">
-          <title>SecurityConfig · JWT filter chain (HS256) · claims-orchestrator :8080</title>
-          <rect x="285" y="647.5" width="216" height="66" rx="8" class="c-mask"/>
-          <rect x="285" y="647.5" width="216" height="66" rx="8" class="c-security" data-animate="node" style="--step: 9; --flow-node-name: archify-relay-node-15;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(297 672.5) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
-            <path d="m5.8 8 1.5 1.5 3-3"/>
-          </g>
-          <text data-node-label="" x="323" y="681" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">SecurityConfig</text>
-          <text x="323" y="697" class="t-muted" font-size="11" text-anchor="start" data-card-width="172">JWT filter chain (HS256)</text>
-        </g>
-
-        <g id="node-authctl" data-node-id="authctl" data-node-detail="security/AuthController.java: login authenticates through AuthenticationManager and issues a JWT (sub = username, roles, displayName, 8h expiry); bad credentials -&gt; 401 {error:Invalid credentials} (API body stays English; the login form shows 'Usuario o contraseña incorrectos.'). displayName comes from the seeded user, e.g. 'Usuario Analista'. /me echoes the token claims." data-node-label="AuthController" tabindex="0" role="button" aria-label="Focus AuthController, POST /login, GET /me, claims-orchestrator :8080" aria-pressed="false" data-node-kind="backend" data-node-sublabel="POST /login, GET /me" data-node-context="claims-orchestrator :8080" data-node-card="" aria-description="security/AuthController.java: login authenticates through AuthenticationManager and issues a JWT (sub = username, roles, displayName, 8h expiry); bad credentials -&gt; 401 {error:Invalid credentials} (API body stays English; the login form shows 'Usuario o contraseña incorrectos.'). displayName comes from the seeded user, e.g. 'Usuario Analista'. /me echoes the token claims.">
-          <title>AuthController · POST /login, GET /me · claims-orchestrator :8080</title>
-          <rect x="285" y="208" width="216" height="66" rx="8" class="c-mask"/>
-          <rect x="285" y="208" width="216" height="66" rx="8" class="c-backend" data-animate="node" style="--step: 10; --flow-node-name: archify-relay-node-12;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(297 233) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
-          </g>
-          <text data-node-label="" x="323" y="241.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">AuthController</text>
-          <text x="323" y="257.5" class="t-muted" font-size="11" text-anchor="start" data-card-width="172">POST /login, GET /me</text>
-        </g>
-
-        <g id="node-uds" data-node-id="uds" data-node-detail="security/DatabaseUserDetailsService.java loads a user and ROLE_* authorities from the users and user_roles tables through UserRepository; passwords are verified with BCryptPasswordEncoder." data-node-label="DatabaseUserDetailsService" tabindex="0" role="button" aria-label="Focus DatabaseUserDetailsService, BCrypt via DaoAuthenticationProvider, claims-orchestrator :8080" aria-pressed="false" data-node-kind="security" data-node-sublabel="BCrypt via DaoAuthenticationProvider" data-node-context="claims-orchestrator :8080" data-node-card="" aria-description="security/DatabaseUserDetailsService.java loads a user and ROLE_* authorities from the users and user_roles tables through UserRepository; passwords are verified with BCryptPasswordEncoder.">
-          <title>DatabaseUserDetailsService · BCrypt via DaoAuthenticationProvider · claims-orchestrator :8080</title>
-          <rect x="285" y="1763" width="216" height="94" rx="8" class="c-mask"/>
-          <rect x="285" y="1763" width="216" height="94" rx="8" class="c-security" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-16;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(297 1802) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
-            <path d="m5.8 8 1.5 1.5 3-3"/>
-          </g>
-          <text data-node-label="" x="323" y="1802.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172"><tspan x="323" dy="-10.5">DatabaseUserD</tspan><tspan x="323" dy="21">etailsService</tspan></text>
-          <text x="323" y="1837" class="t-muted" font-size="11" text-anchor="start" data-card-width="172"><tspan x="323" dy="-8">BCrypt via </tspan><tspan x="323" dy="16">DaoAuthenticationProvider</tspan></text>
-        </g>
-
-        <g id="node-repos" data-node-id="repos" data-node-detail="ClaimRepository, ClassificationRepository (domain/) and UserRepository (security/), Spring Data JPA. Schema is owned by Flyway db/migration V1 to V5 (ddl-auto: none)." data-node-label="Repositories" tabindex="0" role="button" aria-label="Focus Repositories, Claim, Classification, User, claims-orchestrator :8080" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Claim, Classification, User" data-node-context="claims-orchestrator :8080" data-node-card="" aria-description="ClaimRepository, ClassificationRepository (domain/) and UserRepository (security/), Spring Data JPA. Schema is owned by Flyway db/migration V1 to V5 (ddl-auto: none).">
-          <title>Repositories · Claim, Classification, User · claims-orchestrator :8080</title>
-          <rect x="285" y="1662" width="216" height="73" rx="8" class="c-mask"/>
-          <rect x="285" y="1662" width="216" height="73" rx="8" class="c-backend" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-18;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(297 1690.5) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
-          </g>
-          <text data-node-label="" x="323" y="1691" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">Repositories</text>
-          <text x="323" y="1715" class="t-muted" font-size="11" text-anchor="start" data-card-width="172"><tspan x="323" dy="-8">Claim, </tspan><tspan x="323" dy="16">Classification, User</tspan></text>
-        </g>
-
-        <g id="node-tools" data-node-id="tools" data-node-detail="claims-mcp-server/.../DomainTools.java: @Tool methods getModulesCatalog, findActiveIncidentsByModule, listAvailableActions. Spring AI MCP server, protocol STREAMABLE, type SYNC, port 8081. Module and action descriptions are Spanish." data-node-label="DomainTools" tabindex="0" role="button" aria-label="Focus DomainTools, 3 MCP tools at /mcp, claims-mcp-server :8081" aria-pressed="false" data-node-kind="backend" data-node-sublabel="3 MCP tools at /mcp" data-node-context="claims-mcp-server :8081" data-node-card="" aria-description="claims-mcp-server/.../DomainTools.java: @Tool methods getModulesCatalog, findActiveIncidentsByModule, listAvailableActions. Spring AI MCP server, protocol STREAMABLE, type SYNC, port 8081. Module and action descriptions are Spanish.">
-          <title>DomainTools · 3 MCP tools at /mcp · claims-mcp-server :8081</title>
-          <rect x="783" y="1209" width="216" height="66" rx="8" class="c-mask"/>
-          <rect x="783" y="1209" width="216" height="66" rx="8" class="c-backend" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-9;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(795 1234) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
-          </g>
-          <text data-node-label="" x="821" y="1242.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">DomainTools</text>
-          <text x="821" y="1258.5" class="t-muted" font-size="11" text-anchor="start" data-card-width="172">3 MCP tools at /mcp</text>
-        </g>
-
-        <g id="node-data" data-node-id="data" data-node-detail="claims-mcp-server/.../DomainData.java: Spring component holding the sample modules, incidents and actions, with Spanish names and descriptions (e.g. 'Facturación y cobros', 'Autenticación y acceso', 'Reportes', 'API pública'; incident 'Proveedor SSO degradado'). Codes such as BILLING or REFUND_REQUEST stay English. No external store." data-node-label="DomainData" tabindex="0" role="button" aria-label="Focus DomainData, in-memory sample data, claims-mcp-server :8081" aria-pressed="false" data-node-kind="database" data-node-sublabel="in-memory sample data" data-node-context="claims-mcp-server :8081" data-node-card="" aria-description="claims-mcp-server/.../DomainData.java: Spring component holding the sample modules, incidents and actions, with Spanish names and descriptions (e.g. 'Facturación y cobros', 'Autenticación y acceso', 'Reportes', 'API pública'; incident 'Proveedor SSO degradado'). Codes such as BILLING or REFUND_REQUEST stay English. No external store.">
-          <title>DomainData · in-memory sample data · claims-mcp-server :8081</title>
-          <rect x="783" y="1311.5" width="216" height="66" rx="8" class="c-mask"/>
-          <rect x="783" y="1311.5" width="216" height="66" rx="8" class="c-database" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-14;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(795 1336.5) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-pg" data-node-id="pg" data-node-label="PostgreSQL" tabindex="0" role="button" aria-label="Focus PostgreSQL, Flyway V1-V5, Architecture component" aria-pressed="false" data-node-kind="database" data-node-sublabel="Flyway V1-V5" data-node-context="Architecture component" data-node-card="">
+          <title>PostgreSQL · Flyway V1-V5 · Architecture component</title>
+          <rect x="867.5" y="232" width="120" height="60" rx="8" class="c-mask"/>
+          <rect x="867.5" y="232" width="120" height="60" rx="8" class="c-database" data-animate="node" style="--step: 8; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(876.5 256) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <ellipse cx="8" cy="4" rx="5" ry="2"/>
             <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
           </g>
-          <text data-node-label="" x="821" y="1345" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">DomainData</text>
-          <text x="821" y="1361" class="t-muted" font-size="11" text-anchor="start" data-card-width="172">in-memory sample data</text>
+          <text data-node-label="" x="896.5" y="257.5" class="t-primary" font-size="12.7" font-weight="600" text-anchor="start" data-card-width="85">PostgreSQL</text>
+          <text x="896.5" y="274" class="t-muted" font-size="10.5" text-anchor="start" data-card-width="85">Flyway V1-V5</text>
         </g>
 
-        <g id="node-contract" data-node-id="contract" data-node-detail="claims-contract: ModuleInfo, IncidentInfo, ActionInfo, ClaimType, Priority, Severity. Maven dependency of both claims-orchestrator and claims-mcp-server." data-node-label="claims-contract" tabindex="0" role="button" aria-label="Focus claims-contract, shared DTOs (Java), Architecture component" aria-pressed="false" data-node-kind="cloud" data-node-sublabel="shared DTOs (Java)" data-node-context="Architecture component" data-node-card="" aria-description="claims-contract: ModuleInfo, IncidentInfo, ActionInfo, ClaimType, Priority, Severity. Maven dependency of both claims-orchestrator and claims-mcp-server.">
-          <title>claims-contract · shared DTOs (Java) · Architecture component</title>
-          <rect x="783" y="1449" width="216" height="66" rx="8" class="c-mask"/>
-          <rect x="783" y="1449" width="216" height="66" rx="8" class="c-cloud" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-13;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="cloud" class="semantic-sigil s-cloud" transform="translate(795 1474) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <path d="M4.3 12.5h7.3a2.4 2.4 0 0 0 .2-4.8 4 4 0 0 0-7.5-1.3A3.1 3.1 0 0 0 4.3 12.5Z"/>
-          </g>
-          <text data-node-label="" x="821" y="1482.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">claims-contract</text>
-          <text x="821" y="1498.5" class="t-muted" font-size="11" text-anchor="start" data-card-width="172">shared DTOs (Java)</text>
-        </g>
-
-        <g id="node-pg" data-node-id="pg" data-node-detail="docker-compose.yml: postgres:16 on ${POSTGRES_PORT:-5432}, database claims. Flyway: V1__init (claims, claim_classifications), V2__auth_users_and_roles (users, user_roles), V3__seed_test_users (admin, analyst, viewer; BCrypt hashes), V4__claims_created_by (claims.created_by), V5__localize_seed_display_names (UPDATEs the seeded display names to 'Usuario Administrador', 'Usuario Analista', 'Usuario Visor')." data-node-label="PostgreSQL" tabindex="0" role="button" aria-label="Focus PostgreSQL, claims, classifications, users, user_roles, Architecture component" aria-pressed="false" data-node-kind="database" data-node-sublabel="claims, classifications, users, user_roles" data-node-context="Architecture component" data-node-card="" aria-description="docker-compose.yml: postgres:16 on ${POSTGRES_PORT:-5432}, database claims. Flyway: V1__init (claims, claim_classifications), V2__auth_users_and_roles (users, user_roles), V3__seed_test_users (admin, analyst, viewer; BCrypt hashes), V4__claims_created_by (claims.created_by), V5__localize_seed_display_names (UPDATEs the seeded display names to 'Usuario Administrador', 'Usuario Analista', 'Usuario Visor').">
-          <title>PostgreSQL · claims, classifications, users, user_roles · Architecture component</title>
-          <rect x="783" y="1662" width="216" height="73" rx="8" class="c-mask"/>
-          <rect x="783" y="1662" width="216" height="73" rx="8" class="c-database" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-20;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(795 1690.5) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
-            <ellipse cx="8" cy="4" rx="5" ry="2"/>
-            <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
-          </g>
-          <text data-node-label="" x="821" y="1691" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">PostgreSQL</text>
-          <text x="821" y="1715" class="t-muted" font-size="11" text-anchor="start" data-card-width="172"><tspan x="821" dy="-8">claims, classifications, </tspan><tspan x="821" dy="16">users, user_roles</tspan></text>
-        </g>
-
-        <g id="node-openai" data-node-id="openai" data-node-detail="Reached only when claims.assessor=llm (model from OPENAI_MODEL, default gpt-4o-mini, key from OPENAI_API_KEY). Not used in the default heuristic mode." data-node-label="OpenAI" tabindex="0" role="button" aria-label="Focus OpenAI, optional: claims.assessor=llm, Architecture component" aria-pressed="false" data-node-kind="external" data-node-sublabel="optional: claims.assessor=llm" data-node-context="Architecture component" data-node-card="" aria-description="Reached only when claims.assessor=llm (model from OPENAI_MODEL, default gpt-4o-mini, key from OPENAI_API_KEY). Not used in the default heuristic mode.">
-          <title>OpenAI · optional: claims.assessor=llm · Architecture component</title>
-          <rect x="783" y="1554" width="216" height="73" rx="8" class="c-mask"/>
-          <rect x="783" y="1554" width="216" height="73" rx="8" class="c-external" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-10;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(795 1582.5) scale(1)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+        <g id="node-openai" data-node-id="openai" data-node-label="OpenAI" tabindex="0" role="button" aria-label="Focus OpenAI, Optional, Architecture component" aria-pressed="false" data-node-kind="external" data-node-sublabel="Optional" data-node-context="Architecture component" data-node-card="">
+          <title>OpenAI · Optional · Architecture component</title>
+          <rect x="867.5" y="332" width="120" height="60" rx="8" class="c-mask"/>
+          <rect x="867.5" y="332" width="120" height="60" rx="8" class="c-external" data-animate="node" style="--step: 7; --flow-node-name: archify-relay-node-8;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(876.5 356) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
             <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
           </g>
-          <text data-node-label="" x="821" y="1583" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">OpenAI</text>
-          <text x="821" y="1607" class="t-muted" font-size="11" text-anchor="start" data-card-width="172"><tspan x="821" dy="-8">optional: </tspan><tspan x="821" dy="16">claims.assessor=llm</tspan></text>
+          <text data-node-label="" x="896.5" y="357.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="85">OpenAI</text>
+          <text x="896.5" y="374" class="t-muted" font-size="10.5" text-anchor="start" data-card-width="85">Optional</text>
         </g>
 
         <!-- Connection labels -->
-        <g data-edge-from="ui" data-edge-to="api" data-edge-label="submit / list / get" data-edge-key="0" data-edge-id="c1">
-          <rect x="1055" y="236.5" width="112" height="38" rx="11" class="c-mask c-pill c-pill-emphasis" data-pill-multiline=""/>
-          <text x="1111" y="258.5" class="t-edge-emphasis" font-size="11" font-weight="500" text-anchor="middle"><tspan x="1111" dy="-8">submit / </tspan><tspan x="1111" dy="16">list / get</tspan></text>
+        <g data-edge-from="ui" data-edge-to="api" data-edge-label="HTTP/JSON" data-edge-key="0" data-edge-id="c1">
+          <rect x="336.9" y="94" width="53.199999999999996" height="14" rx="7" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="363.5" y="104" class="t-edge-emphasis" font-size="10" font-weight="500" textLength="49.199999999999996" lengthAdjust="spacingAndGlyphs" text-anchor="middle">HTTP/JSON</text>
         </g>
-        <g data-edge-from="ui" data-edge-to="labels" data-edge-label="pipes: role, status, tier, priority" data-edge-key="1" data-edge-id="l1">
-          <rect x="1055" y="463.5" width="114" height="54" rx="11" class="c-mask c-pill c-pill-default" data-pill-multiline=""/>
-          <text x="1112" y="493.5" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="1112" dy="-16">pipes: role, </tspan><tspan x="1112" dy="16">status, tier, </tspan><tspan x="1112" dy="16">priority</tspan></text>
+
+
+
+
+        <g data-edge-from="mcpc" data-edge-to="mcps" data-edge-label="MCP" data-edge-key="5" data-edge-id="c6">
+          <rect x="624.5" y="549" width="30" height="14" rx="7" class="c-mask c-pill c-pill-default"/>
+          <text x="639.5" y="559" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">MCP</text>
         </g>
-        <g data-edge-from="api" data-edge-to="labels" data-edge-label="http-error: Spanish messages" data-edge-key="2" data-edge-id="l2">
-          <rect x="1055" y="373" width="127" height="38" rx="11" class="c-mask c-pill c-pill-default" data-pill-multiline=""/>
-          <text x="1118.5" y="395" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="1118.5" dy="-8">http-error: </tspan><tspan x="1118.5" dy="16">Spanish messages</tspan></text>
+        <g data-edge-from="assess" data-edge-to="openai" data-edge-label="HTTPS" data-edge-key="6" data-edge-id="c7">
+          <rect x="754.25" y="336" width="34" height="14" rx="7" class="c-mask c-pill c-pill-dashed"/>
+          <text x="771.25" y="346" class="t-edge-dashed" font-size="10" font-weight="500" text-anchor="middle">HTTPS</text>
         </g>
-        <g data-edge-from="ui" data-edge-to="guards" data-edge-label="route canActivate" data-edge-key="3" data-edge-id="a1">
-          <rect x="1055" y="802" width="112" height="38" rx="11" class="c-mask c-pill c-pill-default" data-pill-multiline=""/>
-          <text x="1111" y="824" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="1111" dy="-8">route </tspan><tspan x="1111" dy="16">canActivate</tspan></text>
-        </g>
-        <g data-edge-from="guards" data-edge-to="auth" data-edge-label="roles / session" data-edge-key="4" data-edge-id="a2">
-          <rect x="1055" y="846" width="120" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
-          <text x="1115" y="860" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="1115" dy="0">roles / session</tspan></text>
-        </g>
-        <g data-edge-from="ui" data-edge-to="auth" data-edge-label="login(), logout()" data-edge-key="5" data-edge-id="a3">
-          <rect x="1055" y="669" width="112" height="38" rx="11" class="c-mask c-pill c-pill-default" data-pill-multiline=""/>
-          <text x="1111" y="691" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="1111" dy="-8">login(), </tspan><tspan x="1111" dy="16">logout()</tspan></text>
-        </g>
-        <g data-edge-from="api" data-edge-to="intc" data-edge-label="HttpClient request" data-edge-key="6" data-edge-id="a4">
-          <rect x="1055" y="149" width="112" height="38" rx="11" class="c-mask c-pill c-pill-emphasis" data-pill-multiline=""/>
-          <text x="1111" y="171" class="t-edge-emphasis" font-size="11" font-weight="500" text-anchor="middle"><tspan x="1111" dy="-8">HttpClient </tspan><tspan x="1111" dy="16">request</tspan></text>
-        </g>
-        <g data-edge-from="intc" data-edge-to="auth" data-edge-label="token(), expire() on 401" data-edge-key="7" data-edge-id="a5">
-          <rect x="1055" y="1040" width="120" height="38" rx="11" class="c-mask c-pill c-pill-default" data-pill-multiline=""/>
-          <text x="1115" y="1062" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="1115" dy="-8">token(), expire</tspan><tspan x="1115" dy="16">() on 401</tspan></text>
-        </g>
-        <g data-edge-from="intc" data-edge-to="sec" data-edge-label="HTTP/JSON + Bearer JWT" data-edge-key="8" data-edge-id="c2">
-          <rect x="615" y="1047.5" width="112" height="38" rx="11" class="c-mask c-pill c-pill-emphasis" data-pill-multiline=""/>
-          <text x="671" y="1069.5" class="t-edge-emphasis" font-size="11" font-weight="500" text-anchor="middle"><tspan x="671" dy="-8">HTTP/JSON + </tspan><tspan x="671" dy="16">Bearer JWT</tspan></text>
-        </g>
-        <g data-edge-from="auth" data-edge-to="authctl" data-edge-label="POST /api/auth/login (public)" data-edge-key="9" data-edge-id="a6">
-          <rect x="607" y="927" width="120" height="54" rx="11" class="c-mask c-pill c-pill-emphasis" data-pill-multiline=""/>
-          <text x="667" y="957" class="t-edge-emphasis" font-size="11" font-weight="500" text-anchor="middle"><tspan x="667" dy="-16">POST /</tspan><tspan x="667" dy="16">api/auth/login </tspan><tspan x="667" dy="16">(public)</tspan></text>
-        </g>
-        <g data-edge-from="sec" data-edge-to="ctrl" data-edge-label="role check, then ClaimController" data-edge-key="10" data-edge-id="a7">
-          <rect x="102" y="661.5" width="127" height="38" rx="11" class="c-mask c-pill c-pill-emphasis" data-pill-multiline=""/>
-          <text x="165.5" y="683.5" class="t-edge-emphasis" font-size="11" font-weight="500" text-anchor="middle"><tspan x="165.5" dy="-8">role check, then</tspan><tspan x="165.5" dy="16"> ClaimController</tspan></text>
-        </g>
-        <g data-edge-from="authctl" data-edge-to="uds" data-edge-label="AuthenticationManager" data-edge-key="11" data-edge-id="a8">
-          <rect x="117" y="222" width="112" height="38" rx="11" class="c-mask c-pill c-pill-default" data-pill-multiline=""/>
-          <text x="173" y="244" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="173" dy="-8">Authenticat</tspan><tspan x="173" dy="16">ionManager</tspan></text>
-        </g>
-        <g data-edge-from="uds" data-edge-to="repos" data-edge-label="users + roles" data-edge-key="12" data-edge-id="a9">
-          <rect x="122" y="1791.5" width="107" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
-          <text x="175.5" y="1805.5" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="175.5" dy="0">users + roles</tspan></text>
-        </g>
-        <g data-edge-from="ctrl" data-edge-to="svc" data-edge-label="submit(request, username)" data-edge-key="13" data-edge-id="c3">
-          <rect x="102" y="442" width="127" height="38" rx="11" class="c-mask c-pill c-pill-emphasis" data-pill-multiline=""/>
-          <text x="165.5" y="464" class="t-edge-emphasis" font-size="11" font-weight="500" text-anchor="middle"><tspan x="165.5" dy="-8">submit(request, </tspan><tspan x="165.5" dy="16">username)</tspan></text>
-        </g>
-        <g data-edge-from="svc" data-edge-to="graph" data-edge-label="run graph" data-edge-key="14" data-edge-id="c4">
-          <rect x="150" y="1558" width="79" height="22" rx="11" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="189.5" y="1572" class="t-edge-emphasis" font-size="11" font-weight="500" text-anchor="middle"><tspan x="189.5" dy="0">run graph</tspan></text>
-        </g>
-        <g data-edge-from="svc" data-edge-to="repos" data-edge-label="save / load" data-edge-key="15" data-edge-id="c5">
-          <rect x="136" y="1601" width="93" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
-          <text x="182.5" y="1615" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="182.5" dy="0">save / load</tspan></text>
-        </g>
-        <g data-edge-from="repos" data-edge-to="pg" data-edge-label="JDBC + Flyway V1-V5" data-edge-key="16" data-edge-id="c6">
-          <rect x="615" y="1679.5" width="112" height="38" rx="11" class="c-mask c-pill c-pill-default" data-pill-multiline=""/>
-          <text x="671" y="1701.5" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="671" dy="-8">JDBC + </tspan><tspan x="671" dy="16">Flyway V1-V5</tspan></text>
-        </g>
-        <g data-edge-from="graph" data-edge-to="ports" data-edge-label="calls" data-edge-key="17" data-edge-id="c7">
-          <rect x="178" y="1456" width="51" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
-          <text x="203.5" y="1470" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="203.5" dy="0">calls</tspan></text>
-        </g>
-        <g data-edge-from="graph" data-edge-to="policy" data-edge-label="final priority" data-edge-key="18" data-edge-id="c8">
-          <rect x="115" y="824" width="114" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
-          <text x="172" y="838" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="172" dy="0">final priority</tspan></text>
-        </g>
-        <g data-edge-from="mcpcat" data-edge-to="ports" data-edge-label="implements" data-edge-key="19" data-edge-id="c9">
-          <rect x="143" y="1055.5" width="86" height="22" rx="11" class="c-mask c-pill c-pill-dashed"/>
-          <text x="186" y="1069.5" class="t-edge-dashed" font-size="11" font-weight="500" text-anchor="middle"><tspan x="186" dy="0">implements</tspan></text>
-        </g>
-        <g data-edge-from="heur" data-edge-to="ports" data-edge-label="implements (default)" data-edge-key="20" data-edge-id="c10">
-          <rect x="117" y="935" width="112" height="38" rx="11" class="c-mask c-pill c-pill-dashed" data-pill-multiline=""/>
-          <text x="173" y="957" class="t-edge-dashed" font-size="11" font-weight="500" text-anchor="middle"><tspan x="173" dy="-8">implements </tspan><tspan x="173" dy="16">(default)</tspan></text>
-        </g>
-        <g data-edge-from="llm" data-edge-to="ports" data-edge-label="implements (llm)" data-edge-key="21" data-edge-id="c11">
-          <rect x="102" y="1333.5" width="127" height="22" rx="11" class="c-mask c-pill c-pill-dashed"/>
-          <text x="165.5" y="1347.5" class="t-edge-dashed" font-size="11" font-weight="500" text-anchor="middle"><tspan x="165.5" dy="0">implements (llm)</tspan></text>
-        </g>
-        <g data-edge-from="mcpcat" data-edge-to="tools" data-edge-label="MCP streamable-http /mcp" data-edge-key="22" data-edge-id="c12">
-          <rect x="607" y="1215" width="120" height="54" rx="11" class="c-mask c-pill c-pill-emphasis" data-pill-multiline=""/>
-          <text x="667" y="1245" class="t-edge-emphasis" font-size="11" font-weight="500" text-anchor="middle"><tspan x="667" dy="-16">MCP </tspan><tspan x="667" dy="16">streamable-http</tspan><tspan x="667" dy="16"> /mcp</tspan></text>
-        </g>
-        <g data-edge-from="tools" data-edge-to="data" data-edge-label="read" data-edge-key="23" data-edge-id="c13">
-          <rect x="1055" y="1333.5" width="44" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
-          <text x="1077" y="1347.5" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="1077" dy="0">read</tspan></text>
-        </g>
-        <g data-edge-from="llm" data-edge-to="openai" data-edge-label="HTTPS (optional)" data-edge-key="24" data-edge-id="c14">
-          <rect x="600" y="1579.5" width="127" height="22" rx="11" class="c-mask c-pill c-pill-dashed"/>
-          <text x="663.5" y="1593.5" class="t-edge-dashed" font-size="11" font-weight="500" text-anchor="middle"><tspan x="663.5" dy="0">HTTPS (optional)</tspan></text>
-        </g>
-        <g data-edge-from="ports" data-edge-to="contract" data-edge-label="DTOs" data-edge-key="25" data-edge-id="c15">
-          <rect x="683" y="1471" width="44" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
-          <text x="705" y="1485" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="705" dy="0">DTOs</tspan></text>
-        </g>
-        <g data-edge-from="tools" data-edge-to="contract" data-edge-label="DTOs" data-edge-key="26" data-edge-id="c16">
-          <rect x="1055" y="1471" width="44" height="22" rx="11" class="c-mask c-pill c-pill-default"/>
-          <text x="1077" y="1485" class="t-edge-default" font-size="11" font-weight="500" text-anchor="middle"><tspan x="1077" dy="0">DTOs</tspan></text>
+        <g data-edge-from="svc" data-edge-to="pg" data-edge-label="JDBC" data-edge-key="7" data-edge-id="c8">
+          <rect x="778.75" y="199" width="30" height="14" rx="7" class="c-mask c-pill c-pill-default"/>
+          <text x="793.75" y="209" class="t-edge-default" font-size="10" font-weight="500" text-anchor="middle">JDBC</text>
         </g>
 
         <!-- Boundary labels (foreground masks keep routes out of titles) -->
-        <g data-graph-role="structural-frame-label" data-composition-frame-id="0" data-composition-frame-kind="region" data-composition-frame-label="claims-frontend (Angular + Material + Tailwind)">
-          <rect data-graph-role="structural-frame-label-mask" x="757" y="1105" width="263.79999999999995" height="16" rx="3" class="c-mask"/>
-          <text data-boundary-label="" x="761" y="1116.78" class="t-cloud" font-size="10.8" textLength="255.79999999999995" lengthAdjust="spacingAndGlyphs" font-weight="600">claims-frontend (Angular + Material + Tailwind)</text>
+        <g data-graph-role="structural-frame-label" data-composition-frame-id="0" data-composition-frame-kind="region" data-composition-frame-label="Frontend">
+          <rect data-graph-role="structural-frame-label-mask" x="44" y="236" width="53.199999999999996" height="16" rx="3" class="c-mask"/>
+          <text data-boundary-label="" x="48" y="247.15" class="t-cloud" font-size="9" font-weight="600">Frontend</text>
         </g>
 
-        <g data-graph-role="structural-frame-label" data-composition-frame-id="1" data-composition-frame-kind="region" data-composition-frame-label="claims-orchestrator :8080">
-          <rect data-graph-role="structural-frame-label-mask" x="259" y="182" width="145" height="16" rx="3" class="c-mask"/>
-          <text data-boundary-label="" x="263" y="193.78" class="t-cloud" font-size="10.8" textLength="137" lengthAdjust="spacingAndGlyphs" font-weight="600">claims-orchestrator :8080</text>
+        <g data-graph-role="structural-frame-label" data-composition-frame-id="1" data-composition-frame-kind="region" data-composition-frame-label="Orchestrator">
+          <rect data-graph-role="structural-frame-label-mask" x="318" y="44" width="74.8" height="16" rx="3" class="c-mask"/>
+          <text data-boundary-label="" x="322" y="55.15" class="t-cloud" font-size="9" font-weight="600">Orchestrator</text>
         </g>
 
-        <g data-graph-role="structural-frame-label" data-composition-frame-id="2" data-composition-frame-kind="region" data-composition-frame-label="claims-mcp-server :8081">
-          <rect data-graph-role="structural-frame-label-mask" x="757" y="1183" width="134.2" height="16" rx="3" class="c-mask"/>
-          <text data-boundary-label="" x="761" y="1194.78" class="t-cloud" font-size="10.8" textLength="126.19999999999999" lengthAdjust="spacingAndGlyphs" font-weight="600">claims-mcp-server :8081</text>
+        <g data-graph-role="structural-frame-label" data-composition-frame-id="2" data-composition-frame-kind="region" data-composition-frame-label="Domain MCP server">
+          <rect data-graph-role="structural-frame-label-mask" x="812" y="492" width="101.8" height="16" rx="3" class="c-mask"/>
+          <text data-boundary-label="" x="816" y="503.15" class="t-cloud" font-size="9" font-weight="600">Domain MCP server</text>
         </g>
 
         <!-- Legend -->
         <g data-legend="">
-          <text x="40" y="1909" class="t-primary" font-size="12" font-weight="650">Legend</text>
-          <g data-legend-semantic-kind="frontend" data-legend-x="40" data-legend-baseline="1929" data-legend-width="93">
-            <rect x="40" y="1920" width="16" height="10" rx="2.5" class="c-frontend" stroke-width="1"/>
-            <text x="62" y="1929" class="t-muted" font-size="10" font-weight="500">Frontend</text>
+          <text x="40" y="630" class="t-primary" font-size="12" font-weight="650">Legend</text>
+          <g data-legend-semantic-kind="frontend" data-legend-x="40" data-legend-baseline="650" data-legend-width="93">
+            <rect x="40" y="641" width="16" height="10" rx="2.5" class="c-frontend" stroke-width="1"/>
+            <text x="62" y="650" class="t-muted" font-size="10" font-weight="500">Frontend</text>
           </g>
-          <g data-legend-semantic-kind="backend" data-legend-x="155" data-legend-baseline="1929" data-legend-width="87">
-            <rect x="155" y="1920" width="16" height="10" rx="2.5" class="c-backend" stroke-width="1"/>
-            <text x="177" y="1929" class="t-muted" font-size="10" font-weight="500">Backend</text>
+          <g data-legend-semantic-kind="backend" data-legend-x="155" data-legend-baseline="650" data-legend-width="87">
+            <rect x="155" y="641" width="16" height="10" rx="2.5" class="c-backend" stroke-width="1"/>
+            <text x="177" y="650" class="t-muted" font-size="10" font-weight="500">Backend</text>
           </g>
-          <g data-legend-semantic-kind="database" data-legend-x="264" data-legend-baseline="1929" data-legend-width="93">
-            <rect x="264" y="1920" width="16" height="10" rx="2.5" class="c-database" stroke-width="1"/>
-            <text x="286" y="1929" class="t-muted" font-size="10" font-weight="500">Database</text>
+          <g data-legend-semantic-kind="database" data-legend-x="264" data-legend-baseline="650" data-legend-width="93">
+            <rect x="264" y="641" width="16" height="10" rx="2.5" class="c-database" stroke-width="1"/>
+            <text x="286" y="650" class="t-muted" font-size="10" font-weight="500">Database</text>
           </g>
-          <g data-legend-semantic-kind="cloud" data-legend-x="379" data-legend-baseline="1929" data-legend-width="74">
-            <rect x="379" y="1920" width="16" height="10" rx="2.5" class="c-cloud" stroke-width="1"/>
-            <text x="401" y="1929" class="t-muted" font-size="10" font-weight="500">Cloud</text>
+          <g data-legend-semantic-kind="security" data-legend-x="379" data-legend-baseline="650" data-legend-width="93">
+            <rect x="379" y="641" width="16" height="10" rx="2.5" class="c-security" stroke-width="1"/>
+            <text x="401" y="650" class="t-muted" font-size="10" font-weight="500">Security</text>
           </g>
-          <g data-legend-semantic-kind="security" data-legend-x="475" data-legend-baseline="1929" data-legend-width="93">
-            <rect x="475" y="1920" width="16" height="10" rx="2.5" class="c-security" stroke-width="1"/>
-            <text x="497" y="1929" class="t-muted" font-size="10" font-weight="500">Security</text>
-          </g>
-          <g data-legend-semantic-kind="external" data-legend-x="590" data-legend-baseline="1929" data-legend-width="93">
-            <rect x="590" y="1920" width="16" height="10" rx="2.5" class="c-external" stroke-width="1"/>
-            <text x="612" y="1929" class="t-muted" font-size="10" font-weight="500">External</text>
+          <g data-legend-semantic-kind="external" data-legend-x="494" data-legend-baseline="650" data-legend-width="93">
+            <rect x="494" y="641" width="16" height="10" rx="2.5" class="c-external" stroke-width="1"/>
+            <text x="516" y="650" class="t-muted" font-size="10" font-weight="500">External</text>
           </g>
         </g>
-      <text x="16" y="1972" style="white-space: pre; font-size: 13px; fill: var(--text);">1. ui — Feature pages — claims-frontend/src/app/features: login, claims list (dashboard), claim-new (Signal Forms), claim-detail, forbidden; shell/app-shell w</text><text x="16" y="1991" style="white-space: pre; font-size: 13px; fill: var(--text);">ith the user menu. The whole UI is in Spanish (e.g. 'Reclamos', 'Nuevo reclamo', 'Iniciar sesión', 'Acceso denegado'). Role-aware: the 'Nuevo reclamo' button </text><text x="16" y="2010" style="white-space: pre; font-size: 13px; fill: var(--text);">and menu entry are hidden unless AuthService.canCreateClaims(). Styled with Tailwind utility classes and Angular Material components, dark/light theme.</text><text x="16" y="2037" style="white-space: pre; font-size: 13px; fill: var(--text);">2. labels — Spanish labels — core/labels.es.ts keeps every Spanish display string that depends on API codes: ROLE_LABELS (Administrador, Analista, Visor), STA</text><text x="16" y="2056" style="white-space: pre; font-size: 13px; fill: var(--text);">TUS_LABELS (Recibido, Procesando, Clasificado, Requiere revisión, Fallido), claim type, tier (Estándar, Premium, Empresarial), priority (Crítica, Alta, Media,</text><text x="16" y="2075" style="white-space: pre; font-size: 13px; fill: var(--text);"> Baja) and severity labels, page titles and the ERRORS messages. core/labels.pipes.ts exposes them to templates; unknown codes fall back to the raw value, so </text><text x="16" y="2094" style="white-space: pre; font-size: 13px; fill: var(--text);">the API contract stays English. core/http-error.ts maps HTTP failures to those messages. app.config.ts provides LOCALE_ID 'es' (dates such as '29 dic 2026, 18</text><text x="16" y="2113" style="white-space: pre; font-size: 13px; fill: var(--text);">:46') and SpanishPaginatorIntl (core/paginator-intl.es.ts: 'Elementos por página:').</text><text x="16" y="2140" style="white-space: pre; font-size: 13px; fill: var(--text);">3. guards — Route guards — claims-frontend/src/app/core/auth/auth.guard.ts wired in app.routes.ts: authenticatedGuard (to /login?returnUrl=), guestGuard (logi</text><text x="16" y="2159" style="white-space: pre; font-size: 13px; fill: var(--text);">n only when signed out), roleGuard(ADMIN, ANALYST) on /claims/new (else /forbidden).</text><text x="16" y="2186" style="white-space: pre; font-size: 13px; fill: var(--text);">4. auth — AuthService — core/auth/auth.service.ts: login() posts /api/auth/login, stores {token, expiresAt, user} under sessionStorage key claims.session (sig</text><text x="16" y="2205" style="white-space: pre; font-size: 13px; fill: var(--text);">nals: token, user, isAuthenticated, canCreateClaims); logout() and expire() clear it.</text><text x="16" y="2232" style="white-space: pre; font-size: 13px; fill: var(--text);">5. intc — authInterceptor — core/auth/auth.interceptor.ts: adds Authorization: Bearer &lt;token&gt; to /api/ requests except /api/auth/login; on a 401 it calls Auth</text><text x="16" y="2251" style="white-space: pre; font-size: 13px; fill: var(--text);">Service.expire() which clears the session and redirects to /login?sessionExpired=1, where the login page shows 'Tu sesión expiró. Inicia sesión de nuevo.'.</text><text x="16" y="2278" style="white-space: pre; font-size: 13px; fill: var(--text);">6. api — ClaimsApi — claims-frontend/src/app/claims-api.ts: submit(), list(page,size) and get(id) against /api/claims. The dev server proxies /api to API_URL </text><text x="16" y="2297" style="white-space: pre; font-size: 13px; fill: var(--text);">(default http://localhost:8080) via claims-frontend/proxy.conf.js.</text><text x="16" y="2324" style="white-space: pre; font-size: 13px; fill: var(--text);">7. ctrl — ClaimController — claims-orchestrator/.../api/ClaimController.java: POST /api/claims (201, createdBy = authenticated username), GET /api/claims (pag</text><text x="16" y="2343" style="white-space: pre; font-size: 13px; fill: var(--text);">ed, newest first) and GET /api/claims/{id}. ClaimProcessingException maps to HTTP 502 (the UI replaces the API error body with its own Spanish message: 'El re</text><text x="16" y="2362" style="white-space: pre; font-size: 13px; fill: var(--text);">clamo se guardó pero no pudo procesarse (servicio de dominio no disponible).').</text><text x="16" y="2389" style="white-space: pre; font-size: 13px; fill: var(--text);">8. svc — ClaimService — claims-orchestrator/.../ClaimService.java: saves the claim, sets PROCESSING, runs ClaimGraph, saves the classification, ends CLASSIFIE</text><text x="16" y="2408" style="white-space: pre; font-size: 13px; fill: var(--text);">D / NEEDS_REVIEW, or FAILED on error. Deliberately not transactional as a whole.</text><text x="16" y="2435" style="white-space: pre; font-size: 13px; fill: var(--text);">9. graph — ClaimGraph — claims-orchestrator/.../graph/ClaimGraph.java and ClaimState.java (LangGraph4j). Depends only on the ports and PriorityPolicy, never o</text><text x="16" y="2454" style="white-space: pre; font-size: 13px; fill: var(--text);">n concrete adapters.</text><text x="16" y="2481" style="white-space: pre; font-size: 13px; fill: var(--text);">10. policy — PriorityPolicy — claims-orchestrator/.../assess/PriorityPolicy.java: pure rule component that turns base priority, customer tier and active incid</text><text x="16" y="2500" style="white-space: pre; font-size: 13px; fill: var(--text);">ents into the final priority. Applied rules are returned as Spanish text, e.g. 'cliente ENTERPRISE: escalado un nivel', 'cliente PREMIUM: nunca por debajo de </text><text x="16" y="2519" style="white-space: pre; font-size: 13px; fill: var(--text);">P2'.</text><text x="16" y="2546" style="white-space: pre; font-size: 13px; fill: var(--text);">11. ports — Ports — claims-orchestrator/.../port/DomainCatalog.java and ClaimAssessor.java: interfaces owned by the core. Adapters implement them; arrows poin</text><text x="16" y="2565" style="white-space: pre; font-size: 13px; fill: var(--text);">t at the port (dependency inversion).</text><text x="16" y="2592" style="white-space: pre; font-size: 13px; fill: var(--text);">12. mcpcat — McpDomainCatalog — claims-orchestrator/.../mcp/McpDomainCatalog.java implements DomainCatalog with McpSyncClient; active when claims.mcp.enabled=</text><text x="16" y="2611" style="white-space: pre; font-size: 13px; fill: var(--text);">true (default). Connection 'domain' to MCP_SERVER_URL, endpoint /mcp, 20s timeout.</text><text x="16" y="2638" style="white-space: pre; font-size: 13px; fill: var(--text);">13. heur — HeuristicClaimAssessor — claims-orchestrator/.../assess/HeuristicClaimAssessor.java implements ClaimAssessor; selected when claims.assessor=heurist</text><text x="16" y="2657" style="white-space: pre; font-size: 13px; fill: var(--text);">ic or unset. No API key needed. Its justification is Spanish: 'Evaluación heurística: tipo ..., prioridad base ...'.</text><text x="16" y="2684" style="white-space: pre; font-size: 13px; fill: var(--text);">14. llm — LlmClaimAssessor — claims-orchestrator/.../assess/LlmClaimAssessor.java implements ClaimAssessor via Spring AI ChatClient; selected only when claims</text><text x="16" y="2703" style="white-space: pre; font-size: 13px; fill: var(--text);">.assessor=llm. The prompt asks for a Spanish justification (not verified against a real model).</text><text x="16" y="2730" style="white-space: pre; font-size: 13px; fill: var(--text);">15. sec — SecurityConfig — claims-orchestrator/.../security/SecurityConfig.java: stateless, CSRF off. /api/auth/login public; POST /api/claims needs ADMIN or </text><text x="16" y="2749" style="white-space: pre; font-size: 13px; fill: var(--text);">ANALYST; GET /api/claims[/{id}] needs ADMIN, ANALYST or VIEWER; everything else authenticated. oauth2ResourceServer JWT (Nimbus decoder, HS256, secret from JW</text><text x="16" y="2768" style="white-space: pre; font-size: 13px; fill: var(--text);">T_SECRET). 401 -&gt; {error:Unauthorized}, 403 -&gt; {error:Forbidden}.</text><text x="16" y="2795" style="white-space: pre; font-size: 13px; fill: var(--text);">16. authctl — AuthController — security/AuthController.java: login authenticates through AuthenticationManager and issues a JWT (sub = username, roles, displa</text><text x="16" y="2814" style="white-space: pre; font-size: 13px; fill: var(--text);">yName, 8h expiry); bad credentials -&gt; 401 {error:Invalid credentials} (API body stays English; the login form shows 'Usuario o contraseña incorrectos.'). disp</text><text x="16" y="2833" style="white-space: pre; font-size: 13px; fill: var(--text);">layName comes from the seeded user, e.g. 'Usuario Analista'. /me echoes the token claims.</text><text x="16" y="2860" style="white-space: pre; font-size: 13px; fill: var(--text);">17. uds — DatabaseUserDetailsService — security/DatabaseUserDetailsService.java loads a user and ROLE_* authorities from the users and user_roles tables throu</text><text x="16" y="2879" style="white-space: pre; font-size: 13px; fill: var(--text);">gh UserRepository; passwords are verified with BCryptPasswordEncoder.</text><text x="16" y="2906" style="white-space: pre; font-size: 13px; fill: var(--text);">18. repos — Repositories — ClaimRepository, ClassificationRepository (domain/) and UserRepository (security/), Spring Data JPA. Schema is owned by Flyway db/m</text><text x="16" y="2925" style="white-space: pre; font-size: 13px; fill: var(--text);">igration V1 to V5 (ddl-auto: none).</text><text x="16" y="2952" style="white-space: pre; font-size: 13px; fill: var(--text);">19. tools — DomainTools — claims-mcp-server/.../DomainTools.java: @Tool methods getModulesCatalog, findActiveIncidentsByModule, listAvailableActions. Spring A</text><text x="16" y="2971" style="white-space: pre; font-size: 13px; fill: var(--text);">I MCP server, protocol STREAMABLE, type SYNC, port 8081. Module and action descriptions are Spanish.</text><text x="16" y="2998" style="white-space: pre; font-size: 13px; fill: var(--text);">20. data — DomainData — claims-mcp-server/.../DomainData.java: Spring component holding the sample modules, incidents and actions, with Spanish names and desc</text><text x="16" y="3017" style="white-space: pre; font-size: 13px; fill: var(--text);">riptions (e.g. 'Facturación y cobros', 'Autenticación y acceso', 'Reportes', 'API pública'; incident 'Proveedor SSO degradado'). Codes such as BILLING or REFU</text><text x="16" y="3036" style="white-space: pre; font-size: 13px; fill: var(--text);">ND_REQUEST stay English. No external store.</text><text x="16" y="3063" style="white-space: pre; font-size: 13px; fill: var(--text);">21. contract — claims-contract — claims-contract: ModuleInfo, IncidentInfo, ActionInfo, ClaimType, Priority, Severity. Maven dependency of both claims-orchest</text><text x="16" y="3082" style="white-space: pre; font-size: 13px; fill: var(--text);">rator and claims-mcp-server.</text><text x="16" y="3109" style="white-space: pre; font-size: 13px; fill: var(--text);">22. pg — PostgreSQL — docker-compose.yml: postgres:16 on ${POSTGRES_PORT:-5432}, database claims. Flyway: V1__init (claims, claim_classifications), V2__auth_u</text><text x="16" y="3128" style="white-space: pre; font-size: 13px; fill: var(--text);">sers_and_roles (users, user_roles), V3__seed_test_users (admin, analyst, viewer; BCrypt hashes), V4__claims_created_by (claims.created_by), V5__localize_seed_</text><text x="16" y="3147" style="white-space: pre; font-size: 13px; fill: var(--text);">display_names (UPDATEs the seeded display names to 'Usuario Administrador', 'Usuario Analista', 'Usuario Visor').</text><text x="16" y="3174" style="white-space: pre; font-size: 13px; fill: var(--text);">23. openai — OpenAI — Reached only when claims.assessor=llm (model from OPENAI_MODEL, default gpt-4o-mini, key from OPENAI_API_KEY). Not used in the default h</text><text x="16" y="3193" style="white-space: pre; font-size: 13px; fill: var(--text);">euristic mode.</text></svg>
+      </svg>
