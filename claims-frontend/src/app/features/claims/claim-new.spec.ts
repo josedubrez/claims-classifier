@@ -51,7 +51,26 @@ describe('ClaimNewComponent', () => {
     await submit();
 
     http.expectNone('/api/claims');
-    expect(root().querySelectorAll('mat-error').length).toBe(2);
+    const errors = Array.from(root().querySelectorAll('mat-error')).map((e) => e.textContent?.trim());
+    expect(errors).toEqual(['El ID de cliente es obligatorio', 'Describe el reclamo (hasta 4000 caracteres)']);
+  });
+
+  it('offers the customer tiers in Spanish while keeping the API codes as values', () => {
+    const options = Array.from(root().querySelectorAll('#customerTier option')) as HTMLOptionElement[];
+
+    expect(options.map((o) => o.value)).toEqual(['STANDARD', 'PREMIUM', 'ENTERPRISE']);
+    expect(options.map((o) => o.textContent?.trim())).toEqual(['Estándar', 'Premium', 'Empresarial']);
+  });
+
+  it('shows a Spanish 502 message when the claim was stored but not processed', async () => {
+    await fill('customerId', 'c-7');
+    await fill('text', 'Charged twice');
+
+    await submit();
+    http.expectOne('/api/claims').flush({ error: 'Bad gateway' }, { status: 502, statusText: 'Bad Gateway' });
+    await tick();
+
+    expect(root().querySelector('[role="alert"]')?.textContent).toContain('El reclamo se guardó pero no pudo procesarse');
   });
 
   it('posts the claim with parsed metadata and opens the detail view', async () => {
@@ -83,8 +102,8 @@ describe('ClaimNewComponent', () => {
     await tick();
 
     const alert = root().querySelector('[role="alert"]');
-    expect(alert?.textContent).toContain('Access denied');
-    expect(alert?.textContent).toContain('Your role does not allow you to create claims');
+    expect(alert?.textContent).toContain('Acceso denegado');
+    expect(alert?.textContent).toContain('Tu rol no te permite crear reclamos');
     expect(router.url).not.toContain('/claims/');
   });
 });

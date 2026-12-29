@@ -1,10 +1,16 @@
 import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting, TestRequest } from '@angular/common/http/testing';
+import { LOCALE_ID } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { MatPaginatorIntl } from '@angular/material/paginator';
 import { provideRouter } from '@angular/router';
 import { ClaimPage, ClaimSummary } from '../../claims-api';
 import { makeSession, storeSession } from '../../core/auth/testing';
+import { APP_LOCALE, registerSpanishLocale } from '../../core/locale';
+import { SpanishPaginatorIntl } from '../../core/paginator-intl.es';
 import { ClaimsListComponent } from './claims-list';
+
+registerSpanishLocale();
 
 function summary(n: number, overrides: Partial<ClaimSummary> = {}): ClaimSummary {
   return {
@@ -13,7 +19,7 @@ function summary(n: number, overrides: Partial<ClaimSummary> = {}): ClaimSummary
     customerId: 'cust-' + n,
     customerTier: 'PREMIUM',
     moduleCode: 'BILLING',
-    claimType: 'INCORRECT_CHARGE',
+    claimType: 'BILLING',
     priority: 'P1',
     createdAt: '2026-05-01T10:00:00Z',
     createdBy: 'analyst',
@@ -42,7 +48,13 @@ describe('ClaimsListComponent', () => {
     storeSession(makeSession(roles));
     await TestBed.configureTestingModule({
       imports: [ClaimsListComponent],
-      providers: [provideHttpClient(), provideHttpClientTesting(), provideRouter([])],
+      providers: [
+        provideHttpClient(),
+        provideHttpClientTesting(),
+        provideRouter([]),
+        { provide: LOCALE_ID, useValue: APP_LOCALE },
+        { provide: MatPaginatorIntl, useClass: SpanishPaginatorIntl },
+      ],
     }).compileComponents();
     http = TestBed.inject(HttpTestingController);
     fixture = TestBed.createComponent(ClaimsListComponent);
@@ -80,10 +92,16 @@ describe('ClaimsListComponent', () => {
     expect(rows[0].textContent).toContain('cust-1');
     expect(rows[0].textContent).toContain('BILLING');
     expect(rows[0].textContent).toContain('analyst');
-    expect(rows[0].textContent).toContain('Classified');
+    expect(rows[0].textContent).toContain('Clasificado');
+    expect(rows[0].textContent).toContain('Facturación');
+    expect(rows[0].textContent).toContain('Premium');
+    expect(rows[0].textContent).toContain('1 may 2026, ');
+    expect(rows[0].querySelector('app-priority-chip span')?.getAttribute('title')).toBe('Prioridad Alta');
     expect(rows[1].querySelector('app-priority-chip')?.textContent?.trim()).toBe('P0');
-    expect(rows[1].textContent).toContain('Needs review');
+    expect(rows[1].textContent).toContain('Requiere revisión');
     expect(root().querySelector('mat-paginator')).not.toBeNull();
+    expect(root().querySelector('mat-paginator')?.textContent).toContain('Elementos por página');
+    expect(root().querySelector('mat-paginator')?.textContent).toContain('1 – 2 de 2');
   });
 
   it('computes the stat cards from the sample and the total from the API', async () => {
@@ -129,17 +147,17 @@ describe('ClaimsListComponent', () => {
 
     await flush(page([]));
 
-    expect(root().textContent).toContain('No claims yet');
+    expect(root().textContent).toContain('Aún no hay reclamos');
     expect(root().querySelector('a[href="/claims/new"]')).not.toBeNull();
   });
 
-  it('never offers New claim to a VIEWER', async () => {
+  it('never offers a new claim to a VIEWER', async () => {
     await setup(['VIEWER']);
 
     await flush(page([]));
 
     expect(root().querySelector('a[href="/claims/new"]')).toBeNull();
-    expect(root().textContent).not.toContain('New claim');
+    expect(root().textContent).not.toContain('Nuevo reclamo');
   });
 
   it('shows a friendly forbidden message on 403', async () => {
@@ -151,7 +169,7 @@ describe('ClaimsListComponent', () => {
     fixture.detectChanges();
 
     const alert = root().querySelector('[role="alert"]');
-    expect(alert?.textContent).toContain('Access denied');
+    expect(alert?.textContent).toContain('Acceso denegado');
     expect(root().querySelector('table')).toBeNull();
   });
 
@@ -162,9 +180,9 @@ describe('ClaimsListComponent', () => {
     pending(100).flush(page([]));
     await settle();
     fixture.detectChanges();
-    expect(root().querySelector('[role="alert"]')?.textContent).toContain('Unexpected error (500)');
+    expect(root().querySelector('[role="alert"]')?.textContent).toContain('Error inesperado (500)');
 
-    const retry = Array.from(root().querySelectorAll('button')).find((b) => b.textContent?.includes('Try again'))!;
+    const retry = Array.from(root().querySelectorAll('button')).find((b) => b.textContent?.includes('Reintentar'))!;
     retry.click();
     await settle();
 

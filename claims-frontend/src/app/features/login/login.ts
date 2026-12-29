@@ -1,5 +1,4 @@
 import { ChangeDetectionStrategy, Component, inject, signal } from '@angular/core';
-import { HttpErrorResponse } from '@angular/common/http';
 import { form, FormField, required, submit } from '@angular/forms/signals';
 import { MatButtonModule } from '@angular/material/button';
 import { MatFormFieldModule } from '@angular/material/form-field';
@@ -11,6 +10,8 @@ import { firstValueFrom } from 'rxjs';
 import { SEED_USERS, SeedUser } from '../../core/auth/auth.model';
 import { AuthService } from '../../core/auth/auth.service';
 import { describeError } from '../../core/http-error';
+import { BRAND_NAME } from '../../core/labels.es';
+import { RoleDescriptionPipe, RoleLabelPipe } from '../../core/labels.pipes';
 import { BrandMarkComponent } from '../../shared/brand-mark';
 import { StatusBadgeComponent } from '../../shared/status-badge';
 
@@ -25,6 +26,8 @@ import { StatusBadgeComponent } from '../../shared/status-badge';
     MatProgressSpinnerModule,
     BrandMarkComponent,
     StatusBadgeComponent,
+    RoleDescriptionPipe,
+    RoleLabelPipe,
   ],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
@@ -36,10 +39,10 @@ import { StatusBadgeComponent } from '../../shared/status-badge';
         >
           <div class="flex select-none flex-col items-center gap-3">
             <app-brand-mark [size]="56" />
-            <p class="text-lg font-semibold tracking-tight text-ink">Claims Classifier</p>
+            <p class="text-lg font-semibold tracking-tight text-ink">{{ brandName }}</p>
           </div>
 
-          <h1 class="mt-6 text-center text-xl font-semibold text-ink">Sign in to your account</h1>
+          <h1 class="mt-6 text-center text-xl font-semibold text-ink">Inicia sesión en tu cuenta</h1>
 
           @if (sessionExpired()) {
             <div
@@ -47,21 +50,21 @@ import { StatusBadgeComponent } from '../../shared/status-badge';
               role="status"
             >
               <mat-icon class="shrink-0" aria-hidden="true">warning</mat-icon>
-              <span>Your session expired. Please sign in again.</span>
+              <span>Tu sesión expiró. Inicia sesión de nuevo.</span>
             </div>
           }
 
           <form class="mt-5 flex flex-col gap-1" novalidate (submit)="onSubmit($event)">
             <mat-form-field appearance="outline" class="w-full">
-              <mat-label>Username</mat-label>
+              <mat-label>Usuario</mat-label>
               <input matInput id="username" autocomplete="username" autocapitalize="none" [formField]="loginForm.username" />
               @if (loginForm.username().touched() && loginForm.username().invalid()) {
-                <mat-error>Username is required</mat-error>
+                <mat-error>El usuario es obligatorio</mat-error>
               }
             </mat-form-field>
 
             <mat-form-field appearance="outline" class="w-full">
-              <mat-label>Password</mat-label>
+              <mat-label>Contraseña</mat-label>
               <input
                 matInput
                 id="password"
@@ -74,14 +77,14 @@ import { StatusBadgeComponent } from '../../shared/status-badge';
                 mat-icon-button
                 type="button"
                 class="mr-1"
-                [attr.aria-label]="showPassword() ? 'Hide password' : 'Show password'"
+                [attr.aria-label]="showPassword() ? 'Ocultar contraseña' : 'Mostrar contraseña'"
                 [attr.aria-pressed]="showPassword()"
                 (click)="showPassword.set(!showPassword())"
               >
                 <mat-icon aria-hidden="true">{{ showPassword() ? 'visibility_off' : 'visibility' }}</mat-icon>
               </button>
               @if (loginForm.password().touched() && loginForm.password().invalid()) {
-                <mat-error>Password is required</mat-error>
+                <mat-error>La contraseña es obligatoria</mat-error>
               }
             </mat-form-field>
 
@@ -103,10 +106,10 @@ import { StatusBadgeComponent } from '../../shared/status-badge';
               @if (loading()) {
                 <span class="flex items-center justify-center gap-2">
                   <mat-progress-spinner diameter="18" mode="indeterminate" />
-                  Signing in...
+                  Iniciando sesión...
                 </span>
               } @else {
-                Sign in
+                Iniciar sesión
               }
             </button>
           </form>
@@ -119,7 +122,7 @@ import { StatusBadgeComponent } from '../../shared/status-badge';
         >
           <h2 id="seed-users-title" class="flex items-center gap-2 text-sm font-semibold text-ink">
             <mat-icon class="text-brand-ink" aria-hidden="true">info_outline</mat-icon>
-            Test users (seeded)
+            Usuarios de prueba (precargados)
           </h2>
           <ul class="m-0 mt-3 flex list-none flex-col gap-2 p-0">
             @for (user of seedUsers; track user.username) {
@@ -127,19 +130,19 @@ import { StatusBadgeComponent } from '../../shared/status-badge';
                 <div class="flex min-w-0 flex-1 flex-col">
                   <span class="flex items-center gap-2 text-sm">
                     <code class="font-mono text-ink">{{ user.username }}</code>
-                    <app-status-badge [label]="user.role" tone="brand" />
+                    <app-status-badge [label]="user.role | roleLabel" tone="brand" />
                   </span>
                   <span class="text-xs text-ink-faint">
-                    <code class="font-mono">{{ user.password }}</code> &middot; {{ user.description }}
+                    <code class="font-mono">{{ user.password }}</code> &middot; {{ user.role | roleDescription }}
                   </span>
                 </div>
                 <button
                   mat-stroked-button
                   type="button"
-                  [attr.aria-label]="'Fill in credentials for ' + user.username"
+                  [attr.aria-label]="'Rellenar credenciales de ' + user.username"
                   (click)="fill(user)"
                 >
-                  Use
+                  Usar
                 </button>
               </li>
             }
@@ -154,6 +157,7 @@ export class LoginComponent {
   private readonly router = inject(Router);
   private readonly route = inject(ActivatedRoute);
 
+  protected readonly brandName = BRAND_NAME;
   protected readonly seedUsers = SEED_USERS;
   protected readonly model = signal({ username: '', password: '' });
   protected readonly loginForm = form(this.model, (path) => {
@@ -186,11 +190,7 @@ export class LoginComponent {
         const returnUrl = this.route.snapshot.queryParamMap.get('returnUrl');
         await this.router.navigateByUrl(returnUrl && returnUrl.startsWith('/') ? returnUrl : '/claims');
       } catch (error) {
-        this.errorMessage.set(
-          error instanceof HttpErrorResponse && error.status === 401
-            ? 'Invalid username or password.'
-            : describeError(error, 'sign in').message,
-        );
+        this.errorMessage.set(describeError(error, 'signIn').message);
       } finally {
         this.loading.set(false);
       }

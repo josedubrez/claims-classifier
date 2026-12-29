@@ -23,6 +23,6 @@ describe('App routing', () => {
 
     expect(router.url).toContain('/login');
     expect(router.url).toContain('returnUrl=%2Fclaims');
-    expect((fixture.nativeElement as HTMLElement).querySelector('h1')?.textContent).toContain('Sign in');
+    expect((fixture.nativeElement as HTMLElement).querySelector('h1')?.textContent).toContain('Inicia sesión');
   });
 });

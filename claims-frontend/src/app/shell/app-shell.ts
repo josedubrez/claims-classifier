@@ -85,14 +85,14 @@ import { UserMenuComponent } from '../shared/user-menu';
             </span>
           </a>
           <div class="lg:hidden">
-            <button mat-icon-button type="button" aria-label="Close menu" (click)="closeMenu()">
+            <button mat-icon-button type="button" aria-label="Cerrar menú" (click)="closeMenu()">
               <mat-icon aria-hidden="true">close</mat-icon>
             </button>
           </div>
         </div>
 
-        <nav class="flex-1 overflow-y-auto px-2 py-3" aria-label="Main navigation">
-          <p class="px-3 pb-2 text-xs font-semibold uppercase tracking-wider text-ink-faint">Workspace</p>
+        <nav class="flex-1 overflow-y-auto px-2 py-3" aria-label="Navegación principal">
+          <p class="px-3 pb-2 text-xs font-semibold uppercase tracking-wider text-ink-faint">Área de trabajo</p>
           <ul class="m-0 flex list-none flex-col gap-1 p-0">
             <li>
               <a
@@ -104,7 +104,7 @@ import { UserMenuComponent } from '../shared/user-menu';
                 (click)="closeMenu()"
               >
                 <mat-icon aria-hidden="true">dashboard</mat-icon>
-                <span>Claims</span>
+                <span>Reclamos</span>
               </a>
             </li>
             @if (auth.canCreateClaims()) {
@@ -117,14 +117,14 @@ import { UserMenuComponent } from '../shared/user-menu';
                   (click)="closeMenu()"
                 >
                   <mat-icon aria-hidden="true">add_circle_outline</mat-icon>
-                  <span>New claim</span>
+                  <span>Nuevo reclamo</span>
                 </a>
               </li>
             }
           </ul>
         </nav>
 
-        <p class="border-t border-rule px-4 py-3 text-xs text-ink-faint">Suggestions only. Nothing is executed automatically.</p>
+        <p class="border-t border-rule px-4 py-3 text-xs text-ink-faint">Solo sugerencias. No se ejecuta nada automáticamente.</p>
         <div class="border-t border-rule p-2">
           <app-user-menu />
         </div>
@@ -135,7 +135,7 @@ import { UserMenuComponent } from '../shared/user-menu';
           <button
             mat-icon-button
             type="button"
-            aria-label="Open menu"
+            aria-label="Abrir menú"
             aria-controls="app-sidebar"
             [attr.aria-expanded]="menuOpen()"
             (click)="menuOpen.set(true)"

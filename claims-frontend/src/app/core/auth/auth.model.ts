@@ -28,11 +28,10 @@ export interface SeedUser {
   username: string;
   password: string;
   role: Role;
-  description: string;
 }
 
 export const SEED_USERS: readonly SeedUser[] = [
-  { username: 'admin', password: 'Admin123!', role: 'ADMIN', description: 'Full access' },
-  { username: 'analyst', password: 'Analyst123!', role: 'ANALYST', description: 'Create and read claims' },
-  { username: 'viewer', password: 'Viewer123!', role: 'VIEWER', description: 'Read-only' },
+  { username: 'admin', password: 'Admin123!', role: 'ADMIN' },
+  { username: 'analyst', password: 'Analyst123!', role: 'ANALYST' },
+  { username: 'viewer', password: 'Viewer123!', role: 'VIEWER' },
 ];

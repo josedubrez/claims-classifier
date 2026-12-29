@@ -1,5 +1,6 @@
 import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
 import { ClaimStatus, Priority } from '../claims-api';
+import { priorityLabel, statusLabel } from '../core/labels.es';
 
 export type StatusBadgeTone = 'success' | 'neutral' | 'warning' | 'danger' | 'brand';
 
@@ -26,14 +27,6 @@ export const STATUS_TONES: Record<ClaimStatus, StatusBadgeTone> = {
   FAILED: 'danger',
 };
 
-export const STATUS_LABELS: Record<ClaimStatus, string> = {
-  RECEIVED: 'Received',
-  PROCESSING: 'Processing',
-  CLASSIFIED: 'Classified',
-  NEEDS_REVIEW: 'Needs review',
-  FAILED: 'Failed',
-};
-
 @Component({
   selector: 'app-status-badge',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -56,12 +49,18 @@ export class StatusBadgeComponent {
   template: `<span
     class="inline-flex min-w-9 items-center justify-center rounded-full px-2.5 py-0.5 font-mono text-xs font-medium"
     [class]="toneClasses()"
-    [attr.aria-label]="'Priority ' + (priority() ?? 'not assigned')"
+    [attr.aria-label]="tooltip()"
+    [attr.title]="tooltip()"
     >{{ priority() ?? '&mdash;' }}</span
   >`,
 })
 export class PriorityChipComponent {
   readonly priority = input<Priority | null>(null);
+
+  protected readonly tooltip = computed(() => {
+    const priority = this.priority();
+    return priority ? 'Prioridad ' + priorityLabel(priority) : 'Prioridad sin asignar';
+  });
 
   protected readonly toneClasses = computed(() => {
     const priority = this.priority();
@@ -78,6 +77,6 @@ export class PriorityChipComponent {
 export class ClaimStatusComponent {
   readonly status = input.required<ClaimStatus>();
 
-  protected readonly label = computed(() => STATUS_LABELS[this.status()]);
+  protected readonly label = computed(() => statusLabel(this.status()));
   protected readonly tone = computed(() => STATUS_TONES[this.status()]);
 }

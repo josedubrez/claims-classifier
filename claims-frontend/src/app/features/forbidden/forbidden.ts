@@ -11,10 +11,10 @@ import { StateMessageComponent } from '../../shared/state-message';
     <section class="rounded-card border border-rule bg-card">
       <app-state-message
         kind="error"
-        title="You do not have access to this page"
-        description="Your role does not allow this action. Ask an administrator if you need access."
+        title="No tienes acceso a esta página"
+        description="Tu rol no permite esta acción. Pide acceso a un administrador si lo necesitas."
       >
-        <a mat-flat-button routerLink="/claims" class="mt-3">Back to claims</a>
+        <a mat-flat-button routerLink="/claims" class="mt-3">Volver a reclamos</a>
       </app-state-message>
     </section>
   `,

@@ -1,11 +1,12 @@
 import { Routes } from '@angular/router';
 import { authenticatedGuard, guestGuard, roleGuard } from './core/auth/auth.guard';
+import { PAGE_TITLES, pageTitle } from './core/labels.es';
 
 export const routes: Routes = [
   {
     path: 'login',
     canActivate: [guestGuard],
-    title: 'Sign in - Claims Classifier',
+    title: pageTitle(PAGE_TITLES.login),
     loadComponent: () => import('./features/login/login').then((m) => m.LoginComponent),
   },
   {
@@ -16,23 +17,23 @@ export const routes: Routes = [
       { path: '', pathMatch: 'full', redirectTo: 'claims' },
       {
         path: 'claims',
-        title: 'Claims - Claims Classifier',
+        title: pageTitle(PAGE_TITLES.claims),
         loadComponent: () => import('./features/claims/claims-list').then((m) => m.ClaimsListComponent),
       },
       {
         path: 'claims/new',
         canActivate: [roleGuard('ADMIN', 'ANALYST')],
-        title: 'New claim - Claims Classifier',
+        title: pageTitle(PAGE_TITLES.newClaim),
         loadComponent: () => import('./features/claims/claim-new').then((m) => m.ClaimNewComponent),
       },
       {
         path: 'claims/:id',
-        title: 'Claim details - Claims Classifier',
+        title: pageTitle(PAGE_TITLES.claimDetail),
         loadComponent: () => import('./features/claims/claim-detail').then((m) => m.ClaimDetailComponent),
       },
       {
         path: 'forbidden',
-        title: 'Access denied - Claims Classifier',
+        title: pageTitle(PAGE_TITLES.forbidden),
         loadComponent: () => import('./features/forbidden/forbidden').then((m) => m.ForbiddenComponent),
       },
     ],

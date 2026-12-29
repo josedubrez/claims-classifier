@@ -24,7 +24,7 @@ const DURATIONS: Record<NotificationKind, number> = { success: 3000, warning: 50
     <div class="notify-body" [attr.role]="data.kind === 'error' ? 'alert' : 'status'">
       <mat-icon class="notify-icon" aria-hidden="true">{{ icon }}</mat-icon>
       <span class="notify-message">{{ data.message }}</span>
-      <button type="button" class="notify-close" aria-label="Dismiss" (click)="ref.dismiss()">
+      <button type="button" class="notify-close" aria-label="Cerrar" (click)="ref.dismiss()">
         <mat-icon aria-hidden="true">close</mat-icon>
       </button>
     </div>

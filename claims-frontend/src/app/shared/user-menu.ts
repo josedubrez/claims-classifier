@@ -3,6 +3,7 @@ import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import { MatMenuModule } from '@angular/material/menu';
 import { AuthService } from '../core/auth/auth.service';
+import { roleLabel } from '../core/labels.es';
 import { ThemeService } from '../core/theme.service';
 
 @Component({
@@ -38,7 +39,7 @@ import { ThemeService } from '../core/theme.service';
       type="button"
       class="user-trigger"
       [matMenuTriggerFor]="menu"
-      aria-label="User menu"
+      aria-label="Menú de usuario"
       data-testid="user-menu-trigger"
     >
       <span
@@ -57,7 +58,7 @@ import { ThemeService } from '../core/theme.service';
     <mat-menu #menu="matMenu" yPosition="above" xPosition="before">
       <button mat-menu-item type="button" (click)="theme.toggle()">
         <mat-icon aria-hidden="true">{{ isDark() ? 'light_mode' : 'dark_mode' }}</mat-icon>
-        <span>{{ isDark() ? 'Switch to light mode' : 'Switch to dark mode' }}</span>
+        <span>{{ isDark() ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro' }}</span>
       </button>
       <button
         mat-menu-item
@@ -66,7 +67,7 @@ import { ThemeService } from '../core/theme.service';
         (click)="logout()"
       >
         <mat-icon aria-hidden="true">logout</mat-icon>
-        <span>Sign out</span>
+        <span>Cerrar sesión</span>
       </button>
     </mat-menu>
   `,
@@ -77,7 +78,7 @@ export class UserMenuComponent {
 
   protected readonly displayName = computed(() => this.auth.user()?.displayName ?? '');
   protected readonly username = computed(() => this.auth.user()?.username ?? '');
-  protected readonly role = computed(() => this.auth.user()?.roles[0] ?? '');
+  protected readonly role = computed(() => roleLabel(this.auth.user()?.roles[0]));
   protected readonly isDark = computed(() => this.theme.theme() === 'dark');
   protected readonly initials = computed(() =>
     this.displayName()

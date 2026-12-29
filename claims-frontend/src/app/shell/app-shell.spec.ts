@@ -27,11 +27,13 @@ describe('AppShellComponent', () => {
     const el = await render(['ANALYST']);
 
     expect(el.querySelector('[data-testid="display-name"]')?.textContent).toContain('Ada Admin');
-    expect(el.querySelector('app-user-menu')?.textContent).toContain('ANALYST');
+    expect(el.querySelector('nav')?.getAttribute('aria-label')).toBe('Navegación principal');
+    expect(el.querySelector('nav a[href="/claims"]')?.textContent).toContain('Reclamos');
+    expect(el.querySelector('app-user-menu')?.textContent).toContain('Analista');
     expect(el.querySelector('app-brand-mark')).not.toBeNull();
   });
 
-  it('offers New claim to ADMIN and ANALYST', async () => {
+  it('offers the new claim link to ADMIN and ANALYST', async () => {
     for (const role of ['ADMIN', 'ANALYST'] as const) {
       TestBed.resetTestingModule();
       const el = await render([role]);
@@ -39,7 +41,7 @@ describe('AppShellComponent', () => {
     }
   });
 
-  it('hides New claim from VIEWER', async () => {
+  it('hides the new claim link from VIEWER', async () => {
     const el = await render(['VIEWER']);
 
     expect(el.querySelector('nav a[href="/claims/new"]')).toBeNull();
@@ -64,11 +66,11 @@ describe('AppShellComponent', () => {
     const name = menu.querySelector('[data-testid="display-name"]') as HTMLElement;
     const role = menu.querySelector('[data-testid="user-role"]') as HTMLElement;
     expect(name.textContent).toContain('Ada Admin');
-    expect(role.textContent?.trim()).toBe('ANALYST');
+    expect(role.textContent?.trim()).toBe('Analista');
     expect(name.parentElement).toBe(role.parentElement);
     expect(name.compareDocumentPosition(role) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     expect(menu.querySelector('[data-testid="username"]')?.textContent).toContain('admin');
-    expect(aside.textContent).toContain('Suggestions only. Nothing is executed automatically.');
+    expect(aside.textContent).toContain('Solo sugerencias. No se ejecuta nada automáticamente.');
   });
 
   it('opens the user menu, toggles the theme entry and signs out', async () => {
@@ -87,9 +89,9 @@ describe('AppShellComponent', () => {
     expect(trigger.getAttribute('aria-expanded')).toBe('true');
     const items = Array.from(document.querySelectorAll('[role="menuitem"]'));
     expect(items.map((i) => i.textContent?.trim())).toEqual(
-      expect.arrayContaining([expect.stringContaining('mode'), expect.stringContaining('Sign out')]),
+      expect.arrayContaining([expect.stringContaining('modo'), expect.stringContaining('Cerrar sesión')]),
     );
-    (items.find((i) => i.textContent?.includes('Sign out')) as HTMLElement).click();
+    (items.find((i) => i.textContent?.includes('Cerrar sesión')) as HTMLElement).click();
     expect(logout).toHaveBeenCalledTimes(1);
     logout.mockRestore();
   });

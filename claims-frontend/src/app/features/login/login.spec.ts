@@ -57,11 +57,16 @@ describe('LoginComponent', () => {
     expect(rows.length).toBe(3);
     expect(rows[0]).toContain('admin');
     expect(rows[0]).toContain('Admin123!');
-    expect(rows[0]).toContain('ADMIN');
+    expect(rows[0]).toContain('Administrador');
+    expect(rows[0]).toContain('Acceso total');
     expect(rows[1]).toContain('analyst');
     expect(rows[1]).toContain('Analyst123!');
+    expect(rows[1]).toContain('Analista');
+    expect(rows[1]).toContain('Crear y consultar reclamos');
     expect(rows[2]).toContain('viewer');
     expect(rows[2]).toContain('Viewer123!');
+    expect(rows[2]).toContain('Visor');
+    expect(rows[2]).toContain('Solo lectura');
   });
 
   it('fills the form from a hint row', async () => {
@@ -107,7 +112,7 @@ describe('LoginComponent', () => {
     const button = root().querySelector('button[type="submit"]') as HTMLButtonElement;
 
     expect(button.disabled).toBe(true);
-    expect(button.textContent).toContain('Signing in');
+    expect(button.textContent).toContain('Iniciando sesión');
     http.expectOne('/api/auth/login');
   });
 
@@ -121,7 +126,7 @@ describe('LoginComponent', () => {
     fixture.detectChanges();
 
     const alert = root().querySelector('[role="alert"]');
-    expect(alert?.textContent).toContain('Invalid username or password.');
+    expect(alert?.textContent).toContain('Usuario o contraseña incorrectos.');
     expect(TestBed.inject(AuthService).isAuthenticated()).toBe(false);
     expect((root().querySelector('button[type="submit"]') as HTMLButtonElement).disabled).toBe(false);
     expect(router.url).not.toContain('/claims');
@@ -130,6 +135,6 @@ describe('LoginComponent', () => {
   it('labels both fields', () => {
     const labels = Array.from(root().querySelectorAll('mat-label')).map((l) => l.textContent?.trim());
 
-    expect(labels).toEqual(['Username', 'Password']);
+    expect(labels).toEqual(['Usuario', 'Contraseña']);
   });
 });

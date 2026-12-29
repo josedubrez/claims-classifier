@@ -1,4 +1,5 @@
 import { HttpErrorResponse } from '@angular/common/http';
+import { ERRORS, ErrorAction } from './labels.es';
 
 export interface FriendlyError {
   status: number;
@@ -7,39 +8,25 @@ export interface FriendlyError {
   message: string;
 }
 
-export function describeError(error: unknown, action: string): FriendlyError {
+/** Maps an HTTP failure to a Spanish message. The API error body is never shown. */
+export function describeError(error: unknown, action: ErrorAction): FriendlyError {
   const status = error instanceof HttpErrorResponse ? error.status : -1;
+  if (status === 401) {
+    return action === 'signIn'
+      ? { status, forbidden: false, title: ERRORS.invalidCredentialsTitle, message: ERRORS.invalidCredentialsMessage }
+      : { status, forbidden: false, title: ERRORS.sessionExpiredTitle, message: ERRORS.sessionExpiredMessage };
+  }
   if (status === 403) {
-    return {
-      status,
-      forbidden: true,
-      title: 'Access denied',
-      message: 'Your role does not allow you to ' + action + '. Ask an administrator for access.',
-    };
+    return { status, forbidden: true, title: ERRORS.forbiddenTitle, message: ERRORS.forbiddenMessage(action) };
   }
   if (status === 404) {
-    return { status, forbidden: false, title: 'Not found', message: 'We could not find what you were looking for.' };
+    return { status, forbidden: false, title: ERRORS.notFoundTitle, message: ERRORS.notFoundMessage };
   }
   if (status === 502) {
-    return {
-      status,
-      forbidden: false,
-      title: 'Domain service unavailable',
-      message: 'The claim was stored but could not be processed (domain service unavailable).',
-    };
+    return { status, forbidden: false, title: ERRORS.badGatewayTitle, message: ERRORS.badGatewayMessage };
   }
   if (status === 0) {
-    return {
-      status,
-      forbidden: false,
-      title: 'Cannot reach the server',
-      message: 'The orchestrator is not reachable. Check that the backend is running.',
-    };
+    return { status, forbidden: false, title: ERRORS.networkTitle, message: ERRORS.networkMessage };
   }
-  return {
-    status,
-    forbidden: false,
-    title: 'Something went wrong',
-    message: status > 0 ? 'Unexpected error (' + status + ').' : 'Unexpected error.',
-  };
+  return { status, forbidden: false, title: ERRORS.genericTitle, message: ERRORS.genericMessage(status) };
 }

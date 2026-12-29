@@ -10,6 +10,7 @@ import { firstValueFrom } from 'rxjs';
 import { describeError, FriendlyError } from '../../core/http-error';
 import { NotificationService } from '../../core/notification.service';
 import { ClaimsApi, CustomerTier, parseMetadata } from '../../claims-api';
+import { TIER_LABELS } from '../../core/labels.es';
 import { PageHeaderComponent } from '../../shared/page-header';
 
 @Component({
@@ -26,10 +27,10 @@ import { PageHeaderComponent } from '../../shared/page-header';
   ],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
-    <app-page-header title="New claim" subtitle="Describe the customer claim and it will be classified automatically">
+    <app-page-header title="Nuevo reclamo" subtitle="Describe el reclamo del cliente y se clasificará automáticamente">
       <a actions mat-stroked-button routerLink="/claims">
         <mat-icon aria-hidden="true">arrow_back</mat-icon>
-        Back to claims
+        Volver a reclamos
       </a>
     </app-page-header>
 
@@ -37,36 +38,36 @@ import { PageHeaderComponent } from '../../shared/page-header';
       <form class="flex flex-col gap-1" novalidate (submit)="onSubmit($event)">
         <div class="grid gap-x-4 sm:grid-cols-2">
           <mat-form-field appearance="outline">
-            <mat-label>Customer id</mat-label>
+            <mat-label>ID de cliente</mat-label>
             <input matInput id="customerId" autocomplete="off" [formField]="claimForm.customerId" />
             @if (claimForm.customerId().touched() && claimForm.customerId().invalid()) {
-              <mat-error>Customer id is required</mat-error>
+              <mat-error>El ID de cliente es obligatorio</mat-error>
             }
           </mat-form-field>
 
           <mat-form-field appearance="outline">
-            <mat-label>Customer tier</mat-label>
+            <mat-label>Nivel del cliente</mat-label>
             <select matNativeControl id="customerTier" [formField]="claimForm.customerTier">
-              <option value="STANDARD">Standard</option>
-              <option value="PREMIUM">Premium</option>
-              <option value="ENTERPRISE">Enterprise</option>
+              @for (tier of tiers; track tier.code) {
+                <option [value]="tier.code">{{ tier.label }}</option>
+              }
             </select>
           </mat-form-field>
         </div>
 
         <mat-form-field appearance="outline">
-          <mat-label>Claim</mat-label>
+          <mat-label>Reclamo</mat-label>
           <textarea matInput id="text" rows="6" [formField]="claimForm.text"></textarea>
           <mat-hint align="end">{{ model().text.length }} / 4000</mat-hint>
           @if (claimForm.text().touched() && claimForm.text().invalid()) {
-            <mat-error>Describe the claim (up to 4000 characters)</mat-error>
+            <mat-error>Describe el reclamo (hasta 4000 caracteres)</mat-error>
           }
         </mat-form-field>
 
         <mat-form-field appearance="outline">
-          <mat-label>Metadata (optional)</mat-label>
+          <mat-label>Metadatos (opcional)</mat-label>
           <textarea matInput id="metadata" rows="3" [formField]="claimForm.metadata"></textarea>
-          <mat-hint>One key=value per line, e.g. invoiceId=F-9</mat-hint>
+          <mat-hint>Un par clave=valor por línea, p. ej. invoiceId=F-9</mat-hint>
         </mat-form-field>
 
         <div aria-live="assertive">
@@ -79,15 +80,15 @@ import { PageHeaderComponent } from '../../shared/page-header';
         </div>
 
         <div class="mt-4 flex flex-wrap justify-end gap-2">
-          <a mat-stroked-button routerLink="/claims">Cancel</a>
+          <a mat-stroked-button routerLink="/claims">Cancelar</a>
           <button mat-flat-button type="submit" [disabled]="loading()">
             @if (loading()) {
               <span class="flex items-center justify-center gap-2">
                 <mat-progress-spinner diameter="18" mode="indeterminate" />
-                Classifying...
+                Clasificando...
               </span>
             } @else {
-              Submit claim
+              Enviar reclamo
             }
           </button>
         </div>
@@ -100,6 +101,11 @@ export class ClaimNewComponent {
   private readonly router = inject(Router);
   private readonly notifications = inject(NotificationService);
 
+  protected readonly tiers = (Object.keys(TIER_LABELS) as CustomerTier[]).map((code) => ({
+    code,
+    label: TIER_LABELS[code],
+  }));
+
   protected readonly model = signal({
     customerId: '',
     customerTier: 'STANDARD',
@@ -108,8 +114,8 @@ export class ClaimNewComponent {
   });
 
   protected readonly claimForm = form(this.model, (path) => {
-    required(path.customerId, { message: 'Customer id is required' });
-    required(path.text, { message: 'Describe the claim' });
+    required(path.customerId, { message: 'El ID de cliente es obligatorio' });
+    required(path.text, { message: 'Describe el reclamo' });
     maxLength(path.text, 4000);
   });
 
@@ -134,10 +140,10 @@ export class ClaimNewComponent {
             metadata: parseMetadata(value.metadata),
           }),
         );
-        this.notifications.success('Claim classified');
+        this.notifications.success('Reclamo clasificado');
         await this.router.navigate(['/claims', claim.id]);
       } catch (e) {
-        const friendly = describeError(e, 'create claims');
+        const friendly = describeError(e, 'createClaims');
         this.error.set(friendly);
         this.notifications.error(friendly.message);
       } finally {
