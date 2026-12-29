@@ -89,10 +89,11 @@ public class ClaimService {
         });
     }
 
-    /** Newest-first page of claim summaries. Size is clamped to 1..100, page to >= 0. */
+    /** Newest-first page of claim summaries. Size is clamped to 1..100, page to 0..(Integer.MAX_VALUE / size - 1). */
     public ClaimPage list(int page, int size) {
         int safeSize = Math.max(1, Math.min(size, 100));
-        Page<ClaimEntity> result = claims.findAll(PageRequest.of(Math.max(0, page), safeSize,
+        int safePage = Math.max(0, Math.min(page, Integer.MAX_VALUE / safeSize - 1));
+        Page<ClaimEntity> result = claims.findAll(PageRequest.of(safePage, safeSize,
                 Sort.by(Sort.Direction.DESC, "createdAt").and(Sort.by(Sort.Direction.DESC, "id"))));
         Map<UUID, ClassificationEntity> byClaim = classifications
                 .findByClaimIdIn(result.getContent().stream().map(ClaimEntity::getId).toList()).stream()

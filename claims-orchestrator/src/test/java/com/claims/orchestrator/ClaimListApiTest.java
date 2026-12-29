@@ -95,4 +95,12 @@ class ClaimListApiTest {
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.items.length()").value(0));
     }
+
+    @Test
+    void hugePageNumberIsClampedInsteadOfFailing() throws Exception {
+        String viewer = TestAuth.bearer(mvc, "viewer", "Viewer123!");
+        mvc.perform(get("/api/claims?page=2147483647&size=10").header("Authorization", viewer))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.items.length()").value(0));
+    }
 }
