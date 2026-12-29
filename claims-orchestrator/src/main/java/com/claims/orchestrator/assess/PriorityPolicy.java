@@ -21,16 +21,16 @@ public class PriorityPolicy {
         if (incidents.stream().anyMatch(i -> i.severity() == Severity.CRITICAL)) {
             Priority floor = Priority.mostUrgent(result, Priority.P1);
             if (floor != result) {
-                rules.add("critical active incident on the module: at least P1");
+                rules.add("incidente crítico activo en el módulo: mínimo P1");
                 result = floor;
             }
         }
         if (tier == CustomerTier.ENTERPRISE && result != Priority.P0) {
             result = result.escalate();
-            rules.add("ENTERPRISE customer: escalated one level");
+            rules.add("cliente ENTERPRISE: escalado un nivel");
         } else if (tier == CustomerTier.PREMIUM && result == Priority.P3) {
             result = Priority.P2;
-            rules.add("PREMIUM customer: never below P2");
+            rules.add("cliente PREMIUM: nunca por debajo de P2");
         }
         return new Decision(result, List.copyOf(rules));
     }

@@ -36,4 +36,17 @@ class DomainToolsTest {
                 .map(ActionInfo::actionCode).toList();
         assertThat(codes).containsExactlyInAnyOrder("OPEN_INCIDENT_TICKET", "ESCALATE_ONCALL", "LINK_TO_INCIDENT");
     }
+
+    @Test
+    void userVisibleTextIsSpanishWhileCodesAndKeywordsStayStable() {
+        assertThat(tools.getModulesCatalog()).extracting("name").containsExactly(
+                "Facturación y cobros", "Autenticación y acceso", "Reportes", "API pública");
+        assertThat(tools.getModulesCatalog()).filteredOn(m -> m.code().equals("BILLING"))
+                .allMatch(m -> m.keywords().containsAll(java.util.List.of("invoice", "factura", "refund")));
+        assertThat(tools.findActiveIncidentsByModule("API")).extracting("title")
+                .containsExactly("Tasa elevada de errores 5xx en el gateway");
+        assertThat(tools.listAvailableActions("BILLING", "P2", "BILLING")).extracting(ActionInfo::description)
+                .containsExactlyInAnyOrder("Crear una solicitud de reembolso para el cliente",
+                        "Reenviar una factura por correo electrónico");
+    }
 }

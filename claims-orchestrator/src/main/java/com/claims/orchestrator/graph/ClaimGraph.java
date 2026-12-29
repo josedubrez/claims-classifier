@@ -86,7 +86,7 @@ public class ClaimGraph {
         var decision = policy.apply(assessment.priority(), state.tier(), state.incidents());
         String justification = assessment.justification();
         if (!decision.appliedRules().isEmpty()) {
-            justification += " Rules applied: " + String.join("; ", decision.appliedRules()) + ".";
+            justification += " Reglas aplicadas: " + String.join("; ", decision.appliedRules()) + ".";
         }
         Map<String, Object> update = new HashMap<>();
         update.put(ClaimState.TYPE, assessment.type());

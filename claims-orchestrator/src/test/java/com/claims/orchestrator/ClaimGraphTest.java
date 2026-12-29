@@ -50,7 +50,8 @@ class ClaimGraphTest {
 
         assertThat(s.incidents()).hasSize(1);
         assertThat(s.priority()).contains(Priority.P1);
-        assertThat(s.justification()).contains("critical active incident");
+        assertThat(s.justification()).contains("incidente crítico activo")
+                .contains("Evaluación heurística").contains("Reglas aplicadas:");
     }
 
     @Test

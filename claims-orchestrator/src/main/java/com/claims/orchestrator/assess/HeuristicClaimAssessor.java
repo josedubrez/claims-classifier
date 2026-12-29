@@ -50,8 +50,8 @@ public class HeuristicClaimAssessor implements ClaimAssessor {
             type = ClaimType.TECHNICAL_FAULT;
         }
         Priority priority = feature ? Priority.P3 : urgent ? Priority.P1 : Priority.P2;
-        return new Assessment(type, priority, "Heuristic assessment: type " + type + ", base priority " + priority
-                + (urgent ? " (urgent wording detected)" : ""));
+        return new Assessment(type, priority, "Evaluación heurística: tipo " + type + ", prioridad base " + priority
+                + (urgent ? " (se detectó lenguaje urgente)" : ""));
     }
 
     private record Score(String code, long hits) {
