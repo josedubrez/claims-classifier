@@ -2,7 +2,7 @@
   "schema_version": 1,
   "diagram_type": "architecture",
   "meta": {
-    "title": "claims-classifier: component architecture (with JWT auth)",
+    "title": "Component architecture",
     "locale": "en",
     "output": "docs/diagrams/component-architecture/component-architecture.html",
     "quality_profile": "showcase"

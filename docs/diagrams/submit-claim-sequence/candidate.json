@@ -2,7 +2,7 @@
   "schema_version": 1,
   "diagram_type": "sequence",
   "meta": {
-    "title": "Submit Claim: POST /api/claims (authenticated happy path)",
+    "title": "Submit claim",
     "locale": "en",
     "output": "docs/diagrams/submit-claim-sequence/submit-claim-sequence.html",
     "quality_profile": "showcase",

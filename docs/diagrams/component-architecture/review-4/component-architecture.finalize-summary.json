@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "architecture",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\repos\\claims-classifier\\docs\\diagrams\\component-architecture\\candidate.json",
+    "sha256": "bdcb3151d21924c2bb6f74230cf7748f1f071a305bd65491ee9dd7d2942f9094",
+    "bytes": 15449
+  },
+  "artifact": {
+    "path": "C:\\repos\\claims-classifier\\docs\\diagrams\\component-architecture\\component-architecture.html",
+    "sha256": "4614ed993b1ecd999ca10840a58354394d47ad463cec4e240b207a1c45c6b60f",
+    "bytes": 1289251
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\repos\\claims-classifier\\docs\\diagrams\\component-architecture\\review-4\\component-architecture.finalize.json",
+    "summaryReceipt": "C:\\repos\\claims-classifier\\docs\\diagrams\\component-architecture\\review-4\\component-architecture.finalize-summary.json",
+    "browserCheckReceipt": "C:\\repos\\claims-classifier\\docs\\diagrams\\component-architecture\\review-4\\component-architecture.browser-check.json"
+  },
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.4.0",
+    "availableVersion": "3.5.0",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.5.0",
+    "severity": "normal",
+    "summary": "Ships Macro-Grid & Workflow craft, zero-dep MCP server, browser core, PR Artifacts V1, one-screen Viewer with direct HTML save, and Node Inspector.",
+    "checkedAt": "2026-12-29T19:20:20.199Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.4.0 → 3.5.0. A previous check at 2026-12-29T19:20:20.199Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.5.0. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:beaf5f36a6d929fcc8bde223c71ead1480236e4d7345e633d905bf366fa7d1cc"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 115626,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  },
+  "visualReviewRecommendation": {
+    "action": "inspect-route-readability",
+    "signals": {
+      "routesOverSuggestedBends": 4,
+      "routesOverSuggestedStretch": 20
+    },
+    "reason": "Automated gates passed, but crossings or detours still need perceptual review before claiming visual quality.",
+    "affectedRoutes": {
+      "crossings": [],
+      "detours": [
+        {
+          "relationship": {
+            "id": "c1",
+            "from": "ui",
+            "to": "api",
+            "label": "submit / list / get",
+            "collectionIndex": 0,
+            "artifactIndex": 1
+          },
+          "bends": 2,
+          "stretch": 2.057,
+          "directCorridorBlockers": [
+            {
+              "id": "labels",
+              "label": "Spanish labels",
+              "box": [
+                783,
+                432,
+                216,
+                73
+              ]
+            }
+          ]
+        },
+        {
+          "relationship": {
+            "id": "l1",
+            "from": "ui",
+            "to": "labels",
+            "label": "pipes: role, status, tier, priority",
+            "collectionIndex": 1,
+            "artifactIndex": 2
+          },
+          "bends": 3,
+          "stretch": 3.222
+        },
+        {
+          "relationship": {
+            "id": "l2",
+            "from": "api",
+            "to": "labels",
+            "label": "http-error: Spanish messages",
+            "collectionIndex": 2,
+            "artifactIndex": 3
+          },
+          "bends": 4,
+          "stretch": 3.861
+        },
+        {
+          "relationship": {
+            "id": "a1",
+            "from": "ui",
+            "to": "guards",
+            "label": "route canActivate",
+            "collectionIndex": 3,
+            "artifactIndex": 4
+          },
+          "bends": 3,
+          "stretch": 4.238
+        },
+        {
+          "relationship": {
+            "id": "a2",
+            "from": "guards",
+            "to": "auth",
+            "label": "roles / session",
+            "collectionIndex": 4,
+            "artifactIndex": 5
+          },
+          "bends": 2,
+          "stretch": 6.195
+        },
+        {
+          "relationship": {
+            "id": "a3",
+            "from": "ui",
+            "to": "auth",
+            "label": "login(), logout()",
+            "collectionIndex": 5,
+            "artifactIndex": 6
+          },
+          "bends": 2,
+          "stretch": 2.737,
+          "directCorridorBlockers": [
+            {
+              "id": "guards",
+              "label": "Route guards",
+              "box": [
+                783,
+                798.5,
+                216,
+                73
+              ]
+            }
+          ]
+        },
+        {
+          "relationship": {
+            "id": "a4",
+            "from": "api",
+            "to": "intc",
+            "label": "HttpClient request",
+            "collectionIndex": 6,
+            "artifactIndex": 7
+          },
+          "bends": 3,
+          "stretch": 1.62,
+          "directCorridorBlockers": [
+            {
+              "id": "ui",
+              "label": "Feature pages",
+              "box": [
+                783,
+                644,
+                216,
+                73
+              ]
+            },
+            {
+              "id": "labels",
+              "label": "Spanish labels",
+              "box": [
+                783,
+                432,
+                216,
+                73
+              ]
+            },
+            {
+              "id": "guards",
+              "label": "Route guards",
+              "box": [
+                783,
+                798.5,
+                216,
+                73
+              ]
+            },
+            {
+              "id": "auth",
+              "label": "AuthService",
+              "box": [
+                783,
+                921,
+                216,
+                66
+              ]
+            }
+          ]
+        },
+        {
+          "relationship": {
+            "id": "a5",
+            "from": "intc",
+            "to": "auth",
+            "label": "token(), expire() on 401",
+            "collectionIndex": 7,
+            "artifactIndex": 8
+          },
+          "bends": 2,
+          "stretch": 5.933
+        }
+      ],
+      "truncated": true
+    },
+    "hints": [
+      "ui → labels needs 3 bends. If the detour is confusing, move node ui or labels to align their centers on one row or column.",
+      "api → labels needs 4 bends. If the detour is confusing, move node api or labels to align their centers on one row or column.",
+      "ui → guards needs 3 bends. If the detour is confusing, move node ui or guards to align their centers on one row or column.",
+      "guards → auth needs 2 bends. If the detour is confusing, move node guards or auth to align their centers on one row or column.",
+      "intc → auth needs 2 bends. If the detour is confusing, move node intc or auth to align their centers on one row or column.",
+      "sec → ctrl needs 2 bends. If the detour is confusing, move node sec or ctrl to align their centers on one row or column.",
+      "uds → repos needs 2 bends. If the detour is confusing, move node uds or repos to align their centers on one row or column.",
+      "svc → graph needs 2 bends. If the detour is confusing, move node svc or graph to align their centers on one row or column."
+    ],
+    "repair": "Trace each path to its arrowhead at desktop size. Keep clear paths and user-fixed geometry. Only if a path is hard to follow in an editable draft, try one placement repair from references/architecture-layout-repair.md and rerun finalize."
+  }
+}

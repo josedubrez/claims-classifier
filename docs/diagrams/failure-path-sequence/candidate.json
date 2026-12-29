@@ -2,7 +2,7 @@
   "schema_version": 1,
   "diagram_type": "sequence",
   "meta": {
-    "title": "Failure paths: 401 / 403 at the gate, 502 on processing error",
+    "title": "Claim processing failure",
     "locale": "en",
     "output": "docs/diagrams/failure-path-sequence/failure-path-sequence.html",
     "quality_profile": "showcase",

@@ -107,28 +107,28 @@ cd claims-frontend && npm test            # Angular unit tests (ng test)
 
 Interactive versions (open the HTML files in a browser):
 
-- [Component architecture: modules, auth, ports/adapters and external systems (architecture)](docs/diagrams/component-architecture/component-architecture.html)
-- [Login and JWT authorization flow (sequence)](docs/diagrams/login-auth-sequence/login-auth-sequence.html)
-- [Submit claim: authenticated POST /api/claims happy path (sequence)](docs/diagrams/submit-claim-sequence/submit-claim-sequence.html)
-- [ClaimGraph LangGraph4j workflow and PriorityPolicy rules](docs/diagrams/claim-graph-workflow/claim-graph-workflow.html)
-- [Failure paths: 401/403 at the gate and processing error returns 502 (sequence)](docs/diagrams/failure-path-sequence/failure-path-sequence.html)
+- [Component architecture](docs/diagrams/component-architecture/component-architecture.html)
+- [Login and authorization](docs/diagrams/login-auth-sequence/login-auth-sequence.html)
+- [Submit claim](docs/diagrams/submit-claim-sequence/submit-claim-sequence.html)
+- [Claim graph](docs/diagrams/claim-graph-workflow/claim-graph-workflow.html)
+- [Claim processing failure](docs/diagrams/failure-path-sequence/failure-path-sequence.html)
 
 ### Component architecture
 
 ![Component architecture: Angular frontend (feature pages, route guards, AuthService, auth interceptor, ClaimsApi) to the orchestrator (SecurityConfig JWT filter chain, AuthController, DatabaseUserDetailsService, ClaimController, ClaimService, ClaimGraph, ports with MCP/heuristic/LLM adapters, repositories), the MCP server, the Spanish label maps (labels.es.ts, pipes, es locale, Spanish paginator), PostgreSQL with Flyway V1-V5 and the optional OpenAI call](docs/diagrams/component-architecture/component-architecture.svg)
 
-### Login and JWT authorization
+### Login and authorization
 
 ![Sequence of the login: Login form to AuthService, POST /api/auth/login, AuthenticationManager with BCrypt and DatabaseUserDetailsService against Postgres, JWT issued and stored in sessionStorage, then the interceptor adds the Bearer token; a 401 clears the session and redirects to /login ("Tu sesión expiró. Inicia sesión de nuevo."), a 403 shows the forbidden message ("Acceso denegado")](docs/diagrams/login-auth-sequence/login-auth-sequence.svg)
 
-### Submit claim: happy path
+### Submit claim
 
 ![Sequence of the authenticated POST /api/claims: Bearer JWT validated and role ANALYST/ADMIN checked by the JWT filter chain before ClaimController, then ClaimService, ClaimGraph, the MCP server and PriorityPolicy until the claim is CLASSIFIED (shown as "Clasificado") with createdBy from the token and a Spanish justification](docs/diagrams/submit-claim-sequence/submit-claim-sequence.svg)
 
-### ClaimGraph workflow
+### Claim graph
 
 ![LangGraph4j flow: detectModule, fetchIncidents, classify with PriorityPolicy, suggestActions; no module ends as NEEDS_REVIEW](docs/diagrams/claim-graph-workflow/claim-graph-workflow.svg)
 
-### Failure paths
+### Claim processing failure
 
 ![Sequence of the failure paths: 401 for a missing or expired token and 403 for a VIEWER stop at the JWT filter chain; when the MCP server or assessor throws the claim is marked FAILED, HTTP 502 is returned and the UI shows "El reclamo se guardó pero no pudo procesarse (servicio de dominio no disponible)."](docs/diagrams/failure-path-sequence/failure-path-sequence.svg)

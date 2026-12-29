@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "receiptId": "1343901a-85d2-4d4d-b043-ce01d2e6e50c",
+  "receiptId": "4203017b-8026-4f2c-a69e-f3353d48df5c",
   "status": "current",
   "command": "deliver",
   "type": "workflow",
   "input": "C:\\repos\\claims-classifier\\docs\\diagrams\\claim-graph-workflow\\candidate.json",
   "output": "C:\\repos\\claims-classifier\\docs\\diagrams\\claim-graph-workflow\\claim-graph-workflow.html",
   "specification": {
-    "sha256": "715e89cb10e2670c799440668ac47f9d5ded7bbf40969d41ee0c430155281e22",
-    "bytes": 4048
+    "sha256": "f7802680700721240c0686bda809eef600a04fab96b9db4c373b0d8918d5f16d",
+    "bytes": 4014
   },
   "artifact": {
-    "sha256": "e7b5883a9c0aa0e5da65c1902a9f89d6f015524e9163ab0336789fe0fcc1ba31",
-    "bytes": 1224559
+    "sha256": "687f3539778b4f4993c5ffb040436323a61e6b414e362b10714d8720701b364e",
+    "bytes": 1224457
   }
 }

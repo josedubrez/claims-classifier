@@ -2,7 +2,7 @@
   "schema_version": 2,
   "diagram_type": "workflow",
   "meta": {
-    "title": "ClaimGraph: LangGraph4j claim processing flow",
+    "title": "Claim graph",
     "locale": "en",
     "output": "docs/diagrams/claim-graph-workflow/claim-graph-workflow.html",
     "quality_profile": "showcase"
