@@ -14,6 +14,14 @@ import com.claims.orchestrator.graph.ClaimState;
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.claims.orchestrator.api.ClaimPage;
+import com.claims.orchestrator.api.ClaimSummary;
+import java.util.Map;
+import java.util.function.Function;
+import java.util.stream.Collectors;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Sort;
 import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
@@ -43,9 +51,9 @@ public class ClaimService {
         this.mapper = mapper;
     }
 
-    public ClaimResponse submit(CreateClaimRequest request) {
+    public ClaimResponse submit(CreateClaimRequest request, String createdBy) {
         ClaimEntity claim = claims.save(new ClaimEntity(request.customerId(), request.tierOrDefault(),
-                request.text(), toJson(request.metadataOrEmpty())));
+                request.text(), toJson(request.metadataOrEmpty()), createdBy));
         claim.changeStatus(ClaimStatus.PROCESSING);
         claims.save(claim);
         try {
@@ -76,8 +84,26 @@ public class ClaimService {
                     cl.map(x -> this.<IncidentInfo>fromJson(x.getActiveIncidentsJson(),
                             new TypeReference<>() { })).orElse(List.of()),
                     cl.map(x -> this.<ActionSuggestion>fromJson(x.getSuggestedActionsJson(),
-                            new TypeReference<>() { })).orElse(List.of()));
+                            new TypeReference<>() { })).orElse(List.of()),
+                    c.getCreatedAt(), c.getCreatedBy());
         });
+    }
+
+    /** Newest-first page of claim summaries. Size is clamped to 1..100, page to >= 0. */
+    public ClaimPage list(int page, int size) {
+        int safeSize = Math.max(1, Math.min(size, 100));
+        Page<ClaimEntity> result = claims.findAll(PageRequest.of(Math.max(0, page), safeSize,
+                Sort.by(Sort.Direction.DESC, "createdAt").and(Sort.by(Sort.Direction.DESC, "id"))));
+        Map<UUID, ClassificationEntity> byClaim = classifications
+                .findByClaimIdIn(result.getContent().stream().map(ClaimEntity::getId).toList()).stream()
+                .collect(Collectors.toMap(ClassificationEntity::getClaimId, Function.identity()));
+        List<ClaimSummary> items = result.getContent().stream().map(c -> {
+            ClassificationEntity cl = byClaim.get(c.getId());
+            return new ClaimSummary(c.getId(), c.getStatus(), c.getCustomerId(), c.getCustomerTier(),
+                    cl == null ? null : cl.getModuleCode(), cl == null ? null : cl.getClaimType(),
+                    cl == null ? null : cl.getPriority(), c.getCreatedAt(), c.getCreatedBy());
+        }).toList();
+        return new ClaimPage(items, result.getNumber(), safeSize, result.getTotalElements());
     }
 
     private String toJson(Object value) {

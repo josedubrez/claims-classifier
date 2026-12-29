@@ -31,11 +31,15 @@ public class ClaimEntity {
     private Instant createdAt;
     @Column(name = "updated_at", nullable = false)
     private Instant updatedAt;
+    @Column(name = "created_by")
+    private String createdBy;
 
     protected ClaimEntity() {
     }
 
-    public ClaimEntity(String customerId, CustomerTier customerTier, String text, String metadataJson) {
+    public ClaimEntity(String customerId, CustomerTier customerTier, String text, String metadataJson,
+                       String createdBy) {
+        this.createdBy = createdBy;
         this.id = UUID.randomUUID();
         this.customerId = customerId;
         this.customerTier = customerTier;
@@ -59,4 +63,5 @@ public class ClaimEntity {
     public ClaimStatus getStatus() { return status; }
     public Instant getCreatedAt() { return createdAt; }
     public Instant getUpdatedAt() { return updatedAt; }
+    public String getCreatedBy() { return createdBy; }
 }

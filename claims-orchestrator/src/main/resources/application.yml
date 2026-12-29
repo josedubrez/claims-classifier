@@ -1,5 +1,5 @@
 server:
-  port: 8080
+  port: ${SERVER_PORT:8080}
 spring:
   application:
     name: claims-orchestrator
@@ -29,6 +29,11 @@ spring:
               endpoint: /mcp
 
 claims:
+  security:
+    jwt:
+      # HS256 secret, >= 32 bytes. The default below is a PUBLIC dev-only value: always set JWT_SECRET elsewhere.
+      secret: ${JWT_SECRET:dev-only-insecure-jwt-secret-change-me-0123456789}
+      expiry: 8h
   # heuristic = keyword based, no API key needed (default for local dev); llm = Spring AI ChatClient
   assessor: ${CLAIMS_ASSESSOR:heuristic}
   mcp:

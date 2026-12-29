@@ -5,6 +5,8 @@ import jakarta.validation.Valid;
 import java.net.URI;
 import java.util.Map;
 import java.util.UUID;
+import org.springframework.security.core.Authentication;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.ExceptionHandler;
@@ -26,9 +28,15 @@ public class ClaimController {
     }
 
     @PostMapping
-    public ResponseEntity<ClaimResponse> create(@Valid @RequestBody CreateClaimRequest request) {
-        ClaimResponse response = service.submit(request);
+    public ResponseEntity<ClaimResponse> create(@Valid @RequestBody CreateClaimRequest request,
+                                                Authentication authentication) {
+        ClaimResponse response = service.submit(request, authentication.getName());
         return ResponseEntity.created(URI.create("/api/claims/" + response.id())).body(response);
+    }
+
+    @GetMapping
+    public ClaimPage list(@RequestParam(defaultValue = "0") int page, @RequestParam(defaultValue = "10") int size) {
+        return service.list(page, size);
     }
 
     @GetMapping("/{id}")

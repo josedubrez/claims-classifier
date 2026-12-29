@@ -41,9 +41,14 @@ class ClaimApiTest {
     @Autowired
     FakeDomainCatalog catalog;
 
+    String analyst;
+    String viewer;
+
     @BeforeEach
-    void reset() {
+    void reset() throws Exception {
         catalog.failing = false;
+        analyst = TestAuth.bearer(mvc, "analyst", "Analyst123!");
+        viewer = TestAuth.bearer(mvc, "viewer", "Viewer123!");
     }
 
     @Test
@@ -52,7 +57,7 @@ class ClaimApiTest {
                 {"customerId":"c-1","customerTier":"ENTERPRISE",
                  "text":"I need a refund for my invoice","metadata":{"invoiceId":"F-9"}}""";
 
-        String location = mvc.perform(post("/api/claims").contentType(MediaType.APPLICATION_JSON).content(body))
+        String location = mvc.perform(post("/api/claims").header("Authorization", analyst).contentType(MediaType.APPLICATION_JSON).content(body))
                 .andExpect(status().isCreated())
                 .andExpect(jsonPath("$.status").value("CLASSIFIED"))
                 .andExpect(jsonPath("$.moduleCode").value("BILLING"))
@@ -63,7 +68,7 @@ class ClaimApiTest {
                 .andExpect(jsonPath("$.availableActions[0].missingParams").isEmpty())
                 .andReturn().getResponse().getHeader("Location");
 
-        mvc.perform(get(location))
+        mvc.perform(get(location).header("Authorization", viewer))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.priority").value("P1"))
                 .andExpect(jsonPath("$.availableActions.length()").value(1));
@@ -71,7 +76,7 @@ class ClaimApiTest {
 
     @Test
     void claimWithoutKnownModuleNeedsReview() throws Exception {
-        mvc.perform(post("/api/claims").contentType(MediaType.APPLICATION_JSON)
+        mvc.perform(post("/api/claims").header("Authorization", analyst).contentType(MediaType.APPLICATION_JSON)
                         .content("{\"customerId\":\"c-2\",\"text\":\"hello there\"}"))
                 .andExpect(status().isCreated())
                 .andExpect(jsonPath("$.status").value("NEEDS_REVIEW"))
@@ -81,20 +86,20 @@ class ClaimApiTest {
 
     @Test
     void blankTextIsRejected() throws Exception {
-        mvc.perform(post("/api/claims").contentType(MediaType.APPLICATION_JSON)
+        mvc.perform(post("/api/claims").header("Authorization", analyst).contentType(MediaType.APPLICATION_JSON)
                         .content("{\"customerId\":\"c-3\",\"text\":\" \"}"))
                 .andExpect(status().isBadRequest());
     }
 
     @Test
     void unknownClaimIs404() throws Exception {
-        mvc.perform(get("/api/claims/00000000-0000-0000-0000-000000000000")).andExpect(status().isNotFound());
+        mvc.perform(get("/api/claims/00000000-0000-0000-0000-000000000000").header("Authorization", viewer)).andExpect(status().isNotFound());
     }
 
     @Test
     void domainFailureKeepsTheClaimAsFailedAndReturns502() throws Exception {
         catalog.failing = true;
-        mvc.perform(post("/api/claims").contentType(MediaType.APPLICATION_JSON)
+        mvc.perform(post("/api/claims").header("Authorization", analyst).contentType(MediaType.APPLICATION_JSON)
                         .content("{\"customerId\":\"c-4\",\"text\":\"refund invoice\"}"))
                 .andExpect(status().isBadGateway())
                 .andExpect(jsonPath("$.status").value("FAILED"))

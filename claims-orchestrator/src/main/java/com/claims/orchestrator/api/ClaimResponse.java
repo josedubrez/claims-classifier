@@ -6,6 +6,7 @@ import com.claims.contract.Priority;
 import com.claims.orchestrator.domain.ActionSuggestion;
 import com.claims.orchestrator.domain.ClaimStatus;
 import com.claims.orchestrator.domain.CustomerTier;
+import java.time.Instant;
 import java.util.List;
 import java.util.UUID;
 
@@ -21,5 +22,7 @@ public record ClaimResponse(
         Priority priority,
         String justification,
         List<IncidentInfo> activeIncidents,
-        List<ActionSuggestion> availableActions) {
+        List<ActionSuggestion> availableActions,
+        Instant createdAt,
+        String createdBy) {
 }
