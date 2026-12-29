@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "sequence",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\repos\\claims-classifier\\docs\\diagrams\\failure-path-sequence\\candidate.json",
+    "sha256": "2473ad3fdd096deb649b7918a86bb0cd45def3e0f134ee1051a12a6641a6e815",
+    "bytes": 5995
+  },
+  "artifact": {
+    "path": "C:\\repos\\claims-classifier\\docs\\diagrams\\failure-path-sequence\\failure-path-sequence.html",
+    "sha256": "4881ccdeb0562ceb9f0fbe09159be3e1a028d547283e506063cbd511fbb1e5cf",
+    "bytes": 1221897
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\repos\\claims-classifier\\docs\\diagrams\\failure-path-sequence\\review-2\\failure-path-sequence.finalize.json",
+    "summaryReceipt": "C:\\repos\\claims-classifier\\docs\\diagrams\\failure-path-sequence\\review-2\\failure-path-sequence.finalize-summary.json",
+    "browserCheckReceipt": "C:\\repos\\claims-classifier\\docs\\diagrams\\failure-path-sequence\\review-2\\failure-path-sequence.browser-check.json"
+  },
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.4.0",
+    "availableVersion": "3.5.0",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.5.0",
+    "severity": "normal",
+    "summary": "Ships Macro-Grid & Workflow craft, zero-dep MCP server, browser core, PR Artifacts V1, one-screen Viewer with direct HTML save, and Node Inspector.",
+    "checkedAt": "2026-12-29T19:20:20.199Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.4.0 → 3.5.0. A previous check at 2026-12-29T19:20:20.199Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.5.0. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:beaf5f36a6d929fcc8bde223c71ead1480236e4d7345e633d905bf366fa7d1cc"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 8908,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

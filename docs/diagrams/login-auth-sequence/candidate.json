@@ -1,0 +1,334 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "Login and JWT authorization flow",
+    "locale": "en",
+    "output": "docs/diagrams/login-auth-sequence/login-auth-sequence.html",
+    "quality_profile": "showcase",
+    "column_fit": "spread"
+  },
+  "participants": [
+    {
+      "id": "ui",
+      "type": "frontend",
+      "label": "Login form",
+      "sublabel": "LoginComponent",
+      "detail": "claims-frontend/src/app/features/login/login.ts: username and password fields; calls AuthService.login() and navigates to returnUrl (default /claims)."
+    },
+    {
+      "id": "auth",
+      "type": "security",
+      "label": "AuthService",
+      "sublabel": "sessionStorage",
+      "detail": "core/auth/auth.service.ts: stores {token, expiresAt, user} under sessionStorage key claims.session; clear(), logout() and expire() remove it."
+    },
+    {
+      "id": "int",
+      "type": "security",
+      "label": "authInterceptor",
+      "sublabel": "HttpInterceptorFn",
+      "detail": "core/auth/auth.interceptor.ts: adds Authorization: Bearer <token> to /api/ requests except /api/auth/login; reacts to 401."
+    },
+    {
+      "id": "sec",
+      "type": "security",
+      "label": "SecurityConfig",
+      "sublabel": "JWT filter chain",
+      "detail": "claims-orchestrator/.../security/SecurityConfig.java: stateless oauth2 resource server with an HS256 JwtDecoder; role rules per endpoint; JSON 401 and 403 handlers."
+    },
+    {
+      "id": "ctl",
+      "type": "backend",
+      "label": "AuthController",
+      "sublabel": "POST /api/auth/login",
+      "detail": "security/AuthController.java: public endpoint (permitAll); builds the JWT with JwtEncoder."
+    },
+    {
+      "id": "am",
+      "type": "security",
+      "label": "AuthManager",
+      "sublabel": "BCrypt check",
+      "detail": "SecurityConfig.authenticationManager(): ProviderManager over DaoAuthenticationProvider with BCryptPasswordEncoder."
+    },
+    {
+      "id": "uds",
+      "type": "backend",
+      "label": "UserDetails",
+      "sublabel": "DB-backed service",
+      "detail": "security/DatabaseUserDetailsService.java: loadUserByUsername() returns the user with ROLE_* authorities."
+    },
+    {
+      "id": "pg",
+      "type": "database",
+      "label": "Postgres",
+      "sublabel": "users, user_roles",
+      "detail": "Tables from Flyway V2__auth_users_and_roles; seed users from V3__seed_test_users (BCrypt hashes)."
+    }
+  ],
+  "segments": [
+    {
+      "from": 150,
+      "to": 222,
+      "label": "Submit"
+    },
+    {
+      "from": 228,
+      "to": 412,
+      "label": "Authenticate"
+    },
+    {
+      "from": 420,
+      "to": 556,
+      "label": "Issue JWT"
+    },
+    {
+      "from": 586,
+      "to": 688,
+      "label": "Authorized call"
+    },
+    {
+      "from": 704,
+      "to": 812,
+      "label": "401 expired"
+    },
+    {
+      "from": 830,
+      "to": 908,
+      "label": "403 forbidden"
+    }
+  ],
+  "messages": [
+    {
+      "id": "l1",
+      "from": "ui",
+      "to": "auth",
+      "y": 170,
+      "label": "login({username, password})",
+      "variant": "default"
+    },
+    {
+      "id": "l2",
+      "from": "auth",
+      "to": "ctl",
+      "y": 204,
+      "label": "POST /api/auth/login",
+      "variant": "emphasis",
+      "detail": "Body {username, password}. The interceptor does not add a token to this URL."
+    },
+    {
+      "id": "l3",
+      "from": "ctl",
+      "to": "am",
+      "y": 240,
+      "label": "authenticate(username, password)",
+      "variant": "security"
+    },
+    {
+      "id": "l4",
+      "from": "am",
+      "to": "uds",
+      "y": 270,
+      "label": "loadUserByUsername",
+      "variant": "default"
+    },
+    {
+      "id": "l5",
+      "from": "uds",
+      "to": "pg",
+      "y": 300,
+      "label": "select user + roles",
+      "variant": "default"
+    },
+    {
+      "id": "l6",
+      "from": "pg",
+      "to": "uds",
+      "y": 330,
+      "label": "password_hash, roles",
+      "variant": "return"
+    },
+    {
+      "id": "l7",
+      "from": "uds",
+      "to": "am",
+      "y": 360,
+      "label": "UserDetails (ROLE_*)",
+      "variant": "return"
+    },
+    {
+      "id": "l8",
+      "from": "am",
+      "to": "ctl",
+      "y": 392,
+      "label": "BCrypt matches",
+      "variant": "return",
+      "detail": "A wrong password or unknown user raises AuthenticationException."
+    },
+    {
+      "id": "l9",
+      "from": "ctl",
+      "to": "auth",
+      "y": 436,
+      "label": "alt: bad credentials, 401",
+      "variant": "security",
+      "detail": "Body {error:\"Invalid credentials\"}; the login form shows an error and no session is stored."
+    },
+    {
+      "id": "l10",
+      "from": "ctl",
+      "to": "auth",
+      "y": 488,
+      "label": "200 {token, Bearer, expiresAt, user}",
+      "variant": "emphasis",
+      "note": "JWT HS256, 8h; claims sub, roles, displayName",
+      "detail": "JwtEncoder signs with the secret from JWT_SECRET; expiry from claims.security.jwt.expiry (8h)."
+    },
+    {
+      "id": "l11",
+      "from": "auth",
+      "to": "ui",
+      "y": 548,
+      "label": "session stored, navigate",
+      "variant": "return",
+      "note": "sessionStorage claims.session"
+    },
+    {
+      "id": "l12",
+      "from": "ui",
+      "to": "int",
+      "y": 608,
+      "label": "HttpClient /api/claims",
+      "variant": "default"
+    },
+    {
+      "id": "l13",
+      "from": "int",
+      "to": "sec",
+      "y": 638,
+      "label": "GET /api/claims + Bearer JWT",
+      "variant": "emphasis",
+      "detail": "JwtDecoder checks signature and exp; roles claim becomes ROLE_ADMIN / ROLE_ANALYST / ROLE_VIEWER."
+    },
+    {
+      "id": "l14",
+      "from": "sec",
+      "to": "int",
+      "y": 672,
+      "label": "200 JSON (role allowed)",
+      "variant": "return"
+    },
+    {
+      "id": "l15",
+      "from": "sec",
+      "to": "int",
+      "y": 722,
+      "label": "alt: 401 invalid or expired JWT",
+      "variant": "security",
+      "detail": "Body {error:\"Unauthorized\"}."
+    },
+    {
+      "id": "l16",
+      "from": "int",
+      "to": "auth",
+      "y": 756,
+      "label": "expire(returnUrl)",
+      "variant": "security",
+      "detail": "Clears sessionStorage and the session signal."
+    },
+    {
+      "id": "l17",
+      "from": "auth",
+      "to": "ui",
+      "y": 792,
+      "label": "redirect /login?sessionExpired=1",
+      "variant": "return"
+    },
+    {
+      "id": "l18",
+      "from": "sec",
+      "to": "int",
+      "y": 848,
+      "label": "alt: 403 role not allowed",
+      "variant": "security",
+      "detail": "Body {error:\"Forbidden\"}, e.g. a VIEWER calling POST /api/claims."
+    },
+    {
+      "id": "l19",
+      "from": "int",
+      "to": "ui",
+      "y": 884,
+      "label": "forbidden message shown",
+      "variant": "return",
+      "detail": "The session is kept. Direct navigation to /claims/new is stopped earlier by roleGuard, which redirects to /forbidden."
+    }
+  ],
+  "activations": [
+    {
+      "participant": "ui",
+      "from": 170,
+      "to": 552,
+      "type": "frontend"
+    },
+    {
+      "participant": "auth",
+      "from": 170,
+      "to": 552,
+      "type": "security"
+    },
+    {
+      "participant": "ctl",
+      "from": 204,
+      "to": 492,
+      "type": "backend"
+    },
+    {
+      "participant": "am",
+      "from": 240,
+      "to": 396,
+      "type": "security"
+    },
+    {
+      "participant": "uds",
+      "from": 270,
+      "to": 364,
+      "type": "backend"
+    },
+    {
+      "participant": "pg",
+      "from": 300,
+      "to": 334,
+      "type": "database"
+    },
+    {
+      "participant": "int",
+      "from": 638,
+      "to": 888,
+      "type": "security"
+    },
+    {
+      "participant": "sec",
+      "from": 638,
+      "to": 852,
+      "type": "security"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Token lifecycle",
+      "items": [
+        "HS256 JWT, 8h expiry, kept in sessionStorage (cleared when the tab closes).",
+        "Stateless server: no session or refresh token."
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "401 vs 403",
+      "items": [
+        "401: missing, invalid or expired token; the UI signs the user out.",
+        "403: valid token, role not allowed; the user stays signed in."
+      ]
+    }
+  ]
+}

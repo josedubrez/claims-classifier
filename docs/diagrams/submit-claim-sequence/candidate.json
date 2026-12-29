@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "Submit Claim: POST /api/claims (authenticated happy path)",
+    "locale": "en",
+    "output": "docs/diagrams/submit-claim-sequence/submit-claim-sequence.html",
+    "quality_profile": "showcase",
+    "column_fit": "spread"
+  },
+  "participants": [
+    {
+      "id": "ui",
+      "type": "frontend",
+      "label": "Angular UI",
+      "sublabel": "claims-api.ts",
+      "detail": "ClaimsApi.submit() posts the CreateClaimRequest to /api/claims; authInterceptor (claims-frontend/src/app/core/auth/auth.interceptor.ts) adds Authorization: Bearer <token> from AuthService.token() to every /api/ call except login."
+    },
+    {
+      "id": "sec",
+      "type": "security",
+      "label": "JWT filter",
+      "sublabel": "SecurityConfig",
+      "detail": "claims-orchestrator/.../security/SecurityConfig.java: stateless oauth2 resource server (HS256 JwtDecoder). POST /api/claims requires ROLE_ADMIN or ROLE_ANALYST (roles claim mapped with prefix ROLE_). Missing/invalid/expired token -> 401 {error:Unauthorized}; wrong role -> 403 {error:Forbidden}."
+    },
+    {
+      "id": "ctl",
+      "type": "backend",
+      "label": "ClaimController",
+      "sublabel": "REST entry point",
+      "detail": "ClaimController.create() in claims-orchestrator/.../api/ClaimController.java"
+    },
+    {
+      "id": "svc",
+      "type": "backend",
+      "label": "ClaimService",
+      "sublabel": "orchestrates",
+      "detail": "ClaimService.submit() is deliberately not transactional as a whole."
+    },
+    {
+      "id": "pg",
+      "type": "database",
+      "label": "Postgres",
+      "sublabel": "claims store"
+    },
+    {
+      "id": "graph",
+      "type": "messagebus",
+      "label": "ClaimGraph",
+      "sublabel": "LangGraph4j",
+      "detail": "ClaimGraph.run() invokes the compiled graph and returns the final ClaimState."
+    },
+    {
+      "id": "assessor",
+      "type": "external",
+      "label": "ClaimAssessor",
+      "sublabel": "heuristic | LLM",
+      "detail": "HeuristicClaimAssessor when claims.assessor=heuristic (default); LlmClaimAssessor when claims.assessor=llm."
+    },
+    {
+      "id": "mcp",
+      "type": "cloud",
+      "label": "MCP Server",
+      "sublabel": "DomainTools",
+      "detail": "Called through McpDomainCatalog (Spring AI MCP client); read-only tools."
+    },
+    {
+      "id": "policy",
+      "type": "security",
+      "label": "PriorityPolicy",
+      "sublabel": "business rules",
+      "detail": "Deterministic rules applied on top of the assessor's base priority."
+    }
+  ],
+  "segments": [
+    {
+      "from": 150,
+      "to": 386,
+      "label": "Authenticate + persist"
+    },
+    {
+      "from": 396,
+      "to": 536,
+      "label": "detectModule"
+    },
+    {
+      "from": 546,
+      "to": 646,
+      "label": "fetchIncidents"
+    },
+    {
+      "from": 656,
+      "to": 764,
+      "label": "classify"
+    },
+    {
+      "from": 776,
+      "to": 896,
+      "label": "suggestActions"
+    },
+    {
+      "from": 906,
+      "to": 1016,
+      "label": "Persist + respond"
+    }
+  ],
+  "messages": [
+    {
+      "id": "m1",
+      "from": "ui",
+      "to": "sec",
+      "y": 170,
+      "label": "POST /api/claims + Bearer JWT",
+      "variant": "emphasis",
+      "detail": "Body: customerId, customerTier, text, metadata. Header: Authorization: Bearer <JWT> added by authInterceptor."
+    },
+    {
+      "id": "m1b",
+      "from": "sec",
+      "to": "ctl",
+      "y": 214,
+      "label": "JWT valid, role ANALYST/ADMIN",
+      "variant": "security",
+      "detail": "JwtDecoder checks the HS256 signature and exp; roles claim becomes ROLE_ANALYST / ROLE_ADMIN. A VIEWER token stops here with 403 (see failure-path-sequence)."
+    },
+    {
+      "id": "m2",
+      "from": "ctl",
+      "to": "svc",
+      "y": 254,
+      "label": "submit(request, username)",
+      "variant": "default",
+      "detail": "ClaimController.create(request, Authentication): the username is authentication.getName(), i.e. the JWT subject; stored as claims.created_by (Flyway V4)."
+    },
+    {
+      "id": "m3",
+      "from": "svc",
+      "to": "pg",
+      "y": 288,
+      "label": "save claim (RECEIVED, created_by)",
+      "variant": "default"
+    },
+    {
+      "id": "m4",
+      "from": "svc",
+      "to": "pg",
+      "y": 324,
+      "label": "status PROCESSING, save",
+      "variant": "default"
+    },
+    {
+      "id": "m5",
+      "from": "svc",
+      "to": "graph",
+      "y": 360,
+      "label": "run(text, tier, metadata)",
+      "variant": "emphasis"
+    },
+    {
+      "id": "m6",
+      "from": "graph",
+      "to": "mcp",
+      "y": 416,
+      "label": "getModulesCatalog",
+      "variant": "default",
+      "detail": "McpDomainCatalog.modules() via MCP tool call."
+    },
+    {
+      "id": "m7",
+      "from": "mcp",
+      "to": "graph",
+      "y": 448,
+      "label": "List<ModuleInfo>",
+      "variant": "return"
+    },
+    {
+      "id": "m8",
+      "from": "graph",
+      "to": "assessor",
+      "y": 480,
+      "label": "detectModule(text, modules)",
+      "variant": "default",
+      "detail": "Heuristic: keyword hit count per module. LLM: structured ModuleChoice from the catalog."
+    },
+    {
+      "id": "m9",
+      "from": "assessor",
+      "to": "graph",
+      "y": 512,
+      "label": "module code (found)",
+      "variant": "return",
+      "detail": "If no module is found the graph skips fetchIncidents (see claim-graph-workflow)."
+    },
+    {
+      "id": "m10",
+      "from": "graph",
+      "to": "mcp",
+      "y": 566,
+      "label": "findActiveIncidentsByModule",
+      "variant": "default",
+      "detail": "Args: moduleCode."
+    },
+    {
+      "id": "m11",
+      "from": "mcp",
+      "to": "graph",
+      "y": 604,
+      "label": "active incidents",
+      "variant": "return"
+    },
+    {
+      "id": "m12",
+      "from": "graph",
+      "to": "assessor",
+      "y": 676,
+      "label": "assess(text, module, incidents)",
+      "variant": "default"
+    },
+    {
+      "id": "m13",
+      "from": "assessor",
+      "to": "graph",
+      "y": 706,
+      "label": "type + base priority",
+      "variant": "return"
+    },
+    {
+      "id": "m14",
+      "from": "graph",
+      "to": "policy",
+      "y": 738,
+      "label": "apply(priority, tier, incidents)",
+      "variant": "security"
+    },
+    {
+      "id": "m15",
+      "from": "policy",
+      "to": "graph",
+      "y": 768,
+      "label": "final priority + rules",
+      "variant": "return"
+    },
+    {
+      "id": "m16",
+      "from": "graph",
+      "to": "mcp",
+      "y": 822,
+      "label": "listAvailableActions",
+      "variant": "default",
+      "detail": "Args: moduleCode, priority, claimType. Actions are only listed, never executed."
+    },
+    {
+      "id": "m17",
+      "from": "mcp",
+      "to": "graph",
+      "y": 856,
+      "label": "List<ActionInfo>",
+      "variant": "return",
+      "note": "missingParams = requiredParams absent or blank in claim metadata"
+    },
+    {
+      "id": "m18",
+      "from": "graph",
+      "to": "svc",
+      "y": 922,
+      "label": "final ClaimState",
+      "variant": "return"
+    },
+    {
+      "id": "m19",
+      "from": "svc",
+      "to": "pg",
+      "y": 952,
+      "label": "save classification",
+      "variant": "default"
+    },
+    {
+      "id": "m20",
+      "from": "svc",
+      "to": "pg",
+      "y": 982,
+      "label": "status CLASSIFIED, save",
+      "variant": "emphasis",
+      "detail": "CLASSIFIED when a module was detected; otherwise NEEDS_REVIEW."
+    },
+    {
+      "id": "m21",
+      "from": "svc",
+      "to": "ctl",
+      "y": 1012,
+      "label": "ClaimResponse",
+      "variant": "return"
+    },
+    {
+      "id": "m22",
+      "from": "ctl",
+      "to": "ui",
+      "y": 1042,
+      "label": "201 Created + body",
+      "variant": "return",
+      "detail": "ClaimResponse now includes createdAt and createdBy."
+    }
+  ],
+  "activations": [
+    {
+      "participant": "ui",
+      "from": 170,
+      "to": 1046,
+      "type": "frontend"
+    },
+    {
+      "participant": "sec",
+      "from": 170,
+      "to": 1046,
+      "type": "security"
+    },
+    {
+      "participant": "ctl",
+      "from": 214,
+      "to": 1046,
+      "type": "backend"
+    },
+    {
+      "participant": "svc",
+      "from": 256,
+      "to": 1016,
+      "type": "backend"
+    },
+    {
+      "participant": "graph",
+      "from": 360,
+      "to": 926,
+      "type": "messagebus"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "emerald",
+      "title": "Not one transaction",
+      "items": [
+        "Each save commits on its own, so the claim persists even if the graph fails."
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "Happy path assumption",
+      "items": [
+        "A module is detected. With no module, steps fetchIncidents and suggestActions are skipped and status is NEEDS_REVIEW."
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "Who is allowed",
+      "items": [
+        "Only ADMIN and ANALYST reach ClaimController.create().",
+        "createdBy comes from the token, never from the request body."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "Failure paths: 401 / 403 at the gate, 502 on processing error",
+    "locale": "en",
+    "output": "docs/diagrams/failure-path-sequence/failure-path-sequence.html",
+    "quality_profile": "showcase",
+    "column_fit": "spread"
+  },
+  "participants": [
+    {
+      "id": "ui",
+      "type": "frontend",
+      "label": "Angular UI",
+      "sublabel": "claim-new.ts"
+    },
+    {
+      "id": "sec",
+      "type": "security",
+      "label": "JWT filter",
+      "sublabel": "SecurityConfig",
+      "detail": "claims-orchestrator/.../security/SecurityConfig.java: AuthenticationEntryPoint writes 401 {error:Unauthorized}; AccessDeniedHandler writes 403 {error:Forbidden}."
+    },
+    {
+      "id": "ctl",
+      "type": "backend",
+      "label": "ClaimController",
+      "sublabel": "REST entry point"
+    },
+    {
+      "id": "svc",
+      "type": "backend",
+      "label": "ClaimService",
+      "sublabel": "orchestrates"
+    },
+    {
+      "id": "pg",
+      "type": "database",
+      "label": "Postgres",
+      "sublabel": "claims store"
+    },
+    {
+      "id": "graph",
+      "type": "messagebus",
+      "label": "ClaimGraph",
+      "sublabel": "LangGraph4j"
+    },
+    {
+      "id": "dep",
+      "type": "cloud",
+      "label": "MCP / Assessor",
+      "sublabel": "remote dependency",
+      "detail": "Either an MCP domain call (McpDomainCatalog) or the ClaimAssessor (e.g. the LLM) throws inside a graph node."
+    }
+  ],
+  "segments": [
+    {
+      "from": 150,
+      "to": 336,
+      "label": "Auth gate (401/403 end here)"
+    },
+    {
+      "from": 346,
+      "to": 480,
+      "label": "Stored"
+    },
+    {
+      "from": 490,
+      "to": 600,
+      "label": "Failure inside graph"
+    },
+    {
+      "from": 610,
+      "to": 770,
+      "label": "FAILED + 502"
+    },
+    {
+      "from": 780,
+      "to": 850,
+      "label": "UI message"
+    }
+  ],
+  "messages": [
+    {
+      "id": "f0",
+      "from": "ui",
+      "to": "sec",
+      "y": 170,
+      "label": "POST /api/claims + Bearer JWT",
+      "variant": "emphasis"
+    },
+    {
+      "id": "f0a",
+      "from": "sec",
+      "to": "ui",
+      "y": 204,
+      "label": "alt: 401 missing/expired JWT",
+      "variant": "security",
+      "detail": "Body {error:\"Unauthorized\"}. authInterceptor sees 401, clears the session and redirects to /login?sessionExpired=1.",
+      "note": "Request ends here: no claim is stored"
+    },
+    {
+      "id": "f0b",
+      "from": "sec",
+      "to": "ui",
+      "y": 268,
+      "label": "alt: 403 role VIEWER",
+      "variant": "security",
+      "detail": "Body {error:\"Forbidden\"}. The UI normally hides New claim and guards /claims/new (roleGuard), so this only happens on a direct API call; the form would show the forbidden message."
+    },
+    {
+      "id": "f0c",
+      "from": "sec",
+      "to": "ctl",
+      "y": 326,
+      "label": "JWT ok, ADMIN/ANALYST",
+      "variant": "security"
+    },
+    {
+      "id": "f2",
+      "from": "ctl",
+      "to": "svc",
+      "y": 380,
+      "label": "submit(request)",
+      "variant": "default"
+    },
+    {
+      "id": "f3",
+      "from": "svc",
+      "to": "pg",
+      "y": 412,
+      "label": "save RECEIVED, then PROCESSING",
+      "variant": "default",
+      "detail": "The claim is committed before the graph runs; submit() is not transactional as a whole."
+    },
+    {
+      "id": "f4",
+      "from": "svc",
+      "to": "graph",
+      "y": 450,
+      "label": "run(...)",
+      "variant": "default"
+    },
+    {
+      "id": "f5",
+      "from": "graph",
+      "to": "dep",
+      "y": 510,
+      "label": "MCP call or assess()",
+      "variant": "default"
+    },
+    {
+      "id": "f6",
+      "from": "dep",
+      "to": "graph",
+      "y": 542,
+      "label": "throws exception",
+      "variant": "security",
+      "detail": "E.g. MCP tool isError raises IllegalStateException; an incomplete LLM result also raises IllegalStateException."
+    },
+    {
+      "id": "f7",
+      "from": "graph",
+      "to": "svc",
+      "y": 576,
+      "label": "RuntimeException",
+      "variant": "security"
+    },
+    {
+      "id": "f8",
+      "from": "svc",
+      "to": "pg",
+      "y": 630,
+      "label": "status FAILED, save",
+      "variant": "security",
+      "note": "catch (RuntimeException): logs error; claim stays persisted"
+    },
+    {
+      "id": "f9",
+      "from": "svc",
+      "to": "ctl",
+      "y": 710,
+      "label": "ClaimProcessingException",
+      "variant": "security",
+      "detail": "Message: Claim <id> was stored but could not be processed."
+    },
+    {
+      "id": "f10",
+      "from": "ctl",
+      "to": "ui",
+      "y": 748,
+      "label": "502 {claimId, status, error}",
+      "variant": "security",
+      "note": "UI shows: stored but could not be processed",
+      "detail": "@ExceptionHandler maps to HttpStatus.BAD_GATEWAY; body status is FAILED."
+    }
+  ],
+  "activations": [
+    {
+      "participant": "sec",
+      "from": 170,
+      "to": 330,
+      "type": "security"
+    },
+    {
+      "participant": "ctl",
+      "from": 326,
+      "to": 752,
+      "type": "backend"
+    },
+    {
+      "participant": "svc",
+      "from": 380,
+      "to": 714,
+      "type": "backend"
+    },
+    {
+      "participant": "graph",
+      "from": 450,
+      "to": 580,
+      "type": "messagebus"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "rose",
+      "title": "Auth errors (401 / 403)",
+      "items": [
+        "401: no, invalid or expired token; the UI clears the session and redirects to /login.",
+        "403: authenticated but not ADMIN/ANALYST; the UI shows an access-denied message."
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "UI message on 502",
+      "items": [
+        "The UI shows: stored but could not be processed (domain service unavailable)."
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Claim survives",
+      "items": [
+        "Status FAILED is saved; no classification row is written."
+      ]
+    }
+  ]
+}

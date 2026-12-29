@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "fail",
+  "type": "sequence",
+  "quality": "showcase",
+  "startedAt": "2026-12-29T20:48:57.069Z",
+  "specification": {
+    "path": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\candidate.json",
+    "sha256": "cdd23afdbfc257a2dd86cc986a3533832cc4b9ee1371271b76eb6f9ac1d8ca9d",
+    "bytes": 9096
+  },
+  "artifact": {
+    "path": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\submit-claim-sequence.html",
+    "sha256": "87c5119f9f6ec3ac6ae64a31e2b3d249aaf4227f2058ebe93193d4ca614e3417",
+    "bytes": 1224603
+  },
+  "stages": {
+    "validate": {
+      "status": "fail",
+      "exitCode": 1,
+      "durationMs": null,
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\jldub\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "deliver",
+        "sequence",
+        "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\candidate.json",
+        "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\submit-claim-sequence.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": false,
+        "command": "deliver",
+        "receiptId": "844a6775-43fd-47d3-bfca-a5852ab907cc",
+        "stage": "render",
+        "type": "sequence",
+        "input": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\candidate.json",
+        "output": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\submit-claim-sequence.html",
+        "error": "Sequence layout validation failed:\n- Sublabel \"AuthInterceptor + ClaimsApi\" needs ~114px at the 7px minimum that stays readable on this 1085px canvas, but participant \"ui\" provides 78px — shorten the sublabel (participant boxes are 86px: the automatic 1085px canvas cannot widen further without its 7px sublabels falling below the desktop reading minimum, so keep meta.viewBox omitted).\n- Label \"SecurityConfig\" (~95px) is wider than component \"sec\" — shorten it to at most 13 text units (CJK counts 2; participant boxes are 86px: the automatic 1085px canvas cannot widen further without its 7px sublabels falling below the desktop reading minimum, so keep meta.viewBox omitted).\n- Label \"ClaimController\" (~102px) is wider than component \"ctl\" — shorten it to at most 13 text units (CJK counts 2; participant boxes are 86px: the automatic 1085px canvas cannot widen further without its 7px sublabels falling below the desktop reading minimum, so keep meta.viewBox omitted).\n- Label \"PriorityPolicy\" (~95px) is wider than component \"policy\" — shorten it to at most 13 text units (CJK counts 2; participant boxes are 86px: the automatic 1085px canvas cannot widen further without its 7px sublabels falling below the desktop reading minimum, so keep meta.viewBox omitted).",
+        "diagnostics": [
+          {
+            "code": "sequence/participant-sublabel-overflow",
+            "severity": "error",
+            "message": "Sublabel \"AuthInterceptor + ClaimsApi\" needs ~114px at the 7px minimum that stays readable on this 1085px canvas, but participant \"ui\" provides 78px — shorten the sublabel (participant boxes are 86px: the automatic 1085px canvas cannot widen further without its 7px sublabels falling below the desktop reading minimum, so keep meta.viewBox omitted).",
+            "subject": {
+              "diagramType": "sequence",
+              "nodeId": "ui",
+              "path": "/participants/0/sublabel"
+            },
+            "evidence": {
+              "viewBoxWidth": 1085,
+              "participantWidth": 86,
+              "text": "AuthInterceptor + ClaimsApi",
+              "requiredWidth": 113.39999999999999,
+              "availableWidth": 78,
+              "minimumFontPx": 7,
+              "verifiedRepair": {
+                "kind": "optional-card-backed-sublabel",
+                "scope": "complete-sequence-compile",
+                "changes": [
+                  {
+                    "op": "remove",
+                    "path": "/participants/0/sublabel"
+                  },
+                  {
+                    "op": "add",
+                    "path": "/cards/3",
+                    "value": {
+                      "dot": "slate",
+                      "title": "Angular UI",
+                      "items": [
+                        "AuthInterceptor + ClaimsApi"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            "supportedFixes": [
+              "If readers may find the full participant detail in cards below the diagram, apply these edits together: remove /participants/0/sublabel, add {\"dot\":\"slate\",\"title\":\"Angular UI\",\"items\":[\"AuthInterceptor + ClaimsApi\"]} at /cards/3.",
+              "shorten the participant sublabel while preserving its role or protocol; move supplementary detail into a card"
+            ]
+          },
+          {
+            "code": "sequence/participant-label-overflow",
+            "severity": "error",
+            "message": "Label \"SecurityConfig\" (~95px) is wider than component \"sec\" — shorten it to at most 13 text units (CJK counts 2; participant boxes are 86px: the automatic 1085px canvas cannot widen further without its 7px sublabels falling below the desktop reading minimum, so keep meta.viewBox omitted).",
+            "subject": {
+              "diagramType": "sequence",
+              "nodeId": "sec",
+              "path": "/participants/1/label"
+            },
+            "evidence": {
+              "viewBoxWidth": 1085,
+              "participantWidth": 86,
+              "text": "SecurityConfig",
+              "requiredWidth": 95.2,
+              "availableWidth": 92
+            },
+            "supportedFixes": [
+              "shorten the participant label while preserving its role"
+            ]
+          },
+          {
+            "code": "sequence/participant-label-overflow",
+            "severity": "error",
+            "message": "Label \"ClaimController\" (~102px) is wider than component \"ctl\" — shorten it to at most 13 text units (CJK counts 2; participant boxes are 86px: the automatic 1085px canvas cannot widen further without its 7px sublabels falling below the desktop reading minimum, so keep meta.viewBox omitted).",
+            "subject": {
+              "diagramType": "sequence",
+              "nodeId": "ctl",
+              "path": "/participants/2/label"
+            },
+            "evidence": {
+              "viewBoxWidth": 1085,
+              "participantWidth": 86,
+              "text": "ClaimController",
+              "requiredWidth": 102,
+              "availableWidth": 92
+            },
+            "supportedFixes": [
+              "shorten the participant label while preserving its role"
+            ]
+          },
+          {
+            "code": "sequence/participant-label-overflow",
+            "severity": "error",
+            "message": "Label \"PriorityPolicy\" (~95px) is wider than component \"policy\" — shorten it to at most 13 text units (CJK counts 2; participant boxes are 86px: the automatic 1085px canvas cannot widen further without its 7px sublabels falling below the desktop reading minimum, so keep meta.viewBox omitted).",
+            "subject": {
+              "diagramType": "sequence",
+              "nodeId": "policy",
+              "path": "/participants/8/label"
+            },
+            "evidence": {
+              "viewBoxWidth": 1085,
+              "participantWidth": 86,
+              "text": "PriorityPolicy",
+              "requiredWidth": 95.2,
+              "availableWidth": 92
+            },
+            "supportedFixes": [
+              "shorten the participant label while preserving its role"
+            ]
+          }
+        ],
+        "provenance": "failed",
+        "update": {
+          "status": "unavailable",
+          "installedVersion": null,
+          "availableVersion": null,
+          "releaseNotes": null,
+          "checkedAt": null,
+          "source": null,
+          "noticeRequired": false,
+          "noticeText": null,
+          "reason": "disabled"
+        }
+      },
+      "execution": "embedded-in-deliver"
+    },
+    "deliver": {
+      "status": "not-run",
+      "execution": "blocked-by-validate"
+    }
+  },
+  "browserCheck": {
+    "requested": true,
+    "ran": false
+  },
+  "diagnostics": [
+    {
+      "code": "sequence/participant-sublabel-overflow",
+      "severity": "error",
+      "message": "Sublabel \"AuthInterceptor + ClaimsApi\" needs ~114px at the 7px minimum that stays readable on this 1085px canvas, but participant \"ui\" provides 78px — shorten the sublabel (participant boxes are 86px: the automatic 1085px canvas cannot widen further without its 7px sublabels falling below the desktop reading minimum, so keep meta.viewBox omitted).",
+      "subject": {
+        "diagramType": "sequence",
+        "nodeId": "ui",
+        "path": "/participants/0/sublabel"
+      },
+      "evidence": {
+        "viewBoxWidth": 1085,
+        "participantWidth": 86,
+        "text": "AuthInterceptor + ClaimsApi",
+        "requiredWidth": 113.39999999999999,
+        "availableWidth": 78,
+        "minimumFontPx": 7,
+        "verifiedRepair": {
+          "kind": "optional-card-backed-sublabel",
+          "scope": "complete-sequence-compile",
+          "changes": [
+            {
+              "op": "remove",
+              "path": "/participants/0/sublabel"
+            },
+            {
+              "op": "add",
+              "path": "/cards/3",
+              "value": {
+                "dot": "slate",
+                "title": "Angular UI",
+                "items": [
+                  "AuthInterceptor + ClaimsApi"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "supportedFixes": [
+        "If readers may find the full participant detail in cards below the diagram, apply these edits together: remove /participants/0/sublabel, add {\"dot\":\"slate\",\"title\":\"Angular UI\",\"items\":[\"AuthInterceptor + ClaimsApi\"]} at /cards/3.",
+        "shorten the participant sublabel while preserving its role or protocol; move supplementary detail into a card"
+      ]
+    },
+    {
+      "code": "sequence/participant-label-overflow",
+      "severity": "error",
+      "message": "Label \"SecurityConfig\" (~95px) is wider than component \"sec\" — shorten it to at most 13 text units (CJK counts 2; participant boxes are 86px: the automatic 1085px canvas cannot widen further without its 7px sublabels falling below the desktop reading minimum, so keep meta.viewBox omitted).",
+      "subject": {
+        "diagramType": "sequence",
+        "nodeId": "sec",
+        "path": "/participants/1/label"
+      },
+      "evidence": {
+        "viewBoxWidth": 1085,
+        "participantWidth": 86,
+        "text": "SecurityConfig",
+        "requiredWidth": 95.2,
+        "availableWidth": 92
+      },
+      "supportedFixes": [
+        "shorten the participant label while preserving its role"
+      ]
+    },
+    {
+      "code": "sequence/participant-label-overflow",
+      "severity": "error",
+      "message": "Label \"ClaimController\" (~102px) is wider than component \"ctl\" — shorten it to at most 13 text units (CJK counts 2; participant boxes are 86px: the automatic 1085px canvas cannot widen further without its 7px sublabels falling below the desktop reading minimum, so keep meta.viewBox omitted).",
+      "subject": {
+        "diagramType": "sequence",
+        "nodeId": "ctl",
+        "path": "/participants/2/label"
+      },
+      "evidence": {
+        "viewBoxWidth": 1085,
+        "participantWidth": 86,
+        "text": "ClaimController",
+        "requiredWidth": 102,
+        "availableWidth": 92
+      },
+      "supportedFixes": [
+        "shorten the participant label while preserving its role"
+      ]
+    },
+    {
+      "code": "sequence/participant-label-overflow",
+      "severity": "error",
+      "message": "Label \"PriorityPolicy\" (~95px) is wider than component \"policy\" — shorten it to at most 13 text units (CJK counts 2; participant boxes are 86px: the automatic 1085px canvas cannot widen further without its 7px sublabels falling below the desktop reading minimum, so keep meta.viewBox omitted).",
+      "subject": {
+        "diagramType": "sequence",
+        "nodeId": "policy",
+        "path": "/participants/8/label"
+      },
+      "evidence": {
+        "viewBoxWidth": 1085,
+        "participantWidth": 86,
+        "text": "PriorityPolicy",
+        "requiredWidth": 95.2,
+        "availableWidth": 92
+      },
+      "supportedFixes": [
+        "shorten the participant label while preserving its role"
+      ]
+    }
+  ],
+  "evidence": {
+    "receipt": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\submit-claim-sequence.finalize.json",
+    "summaryReceipt": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\submit-claim-sequence.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "failedStage": "validate",
+  "finishedAt": "2026-12-29T20:48:58.832Z",
+  "durationMs": 1763,
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.4.0",
+    "availableVersion": "3.5.0",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.5.0",
+    "severity": "normal",
+    "summary": "Ships Macro-Grid & Workflow craft, zero-dep MCP server, browser core, PR Artifacts V1, one-screen Viewer with direct HTML save, and Node Inspector.",
+    "checkedAt": "2026-12-29T19:20:20.199Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.4.0 → 3.5.0. A previous check at 2026-12-29T19:20:20.199Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.5.0. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:beaf5f36a6d929fcc8bde223c71ead1480236e4d7345e633d905bf366fa7d1cc"
+  }
+}

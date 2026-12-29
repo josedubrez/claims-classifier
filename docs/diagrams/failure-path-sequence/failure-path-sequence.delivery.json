@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "b660d248-fc99-40f5-86c0-fceed6fd06b9",
+  "status": "current",
+  "command": "deliver",
+  "type": "sequence",
+  "input": "C:\\repos\\claims-classifier\\docs\\diagrams\\failure-path-sequence\\candidate.json",
+  "output": "C:\\repos\\claims-classifier\\docs\\diagrams\\failure-path-sequence\\failure-path-sequence.html",
+  "specification": {
+    "sha256": "2473ad3fdd096deb649b7918a86bb0cd45def3e0f134ee1051a12a6641a6e815",
+    "bytes": 5995
+  },
+  "artifact": {
+    "sha256": "4881ccdeb0562ceb9f0fbe09159be3e1a028d547283e506063cbd511fbb1e5cf",
+    "bytes": 1221897
+  }
+}

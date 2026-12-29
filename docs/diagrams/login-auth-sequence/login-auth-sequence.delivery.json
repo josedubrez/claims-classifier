@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "5427fa0b-2eca-4989-9e56-e2aed2ba83cd",
+  "status": "current",
+  "command": "deliver",
+  "type": "sequence",
+  "input": "C:\\repos\\claims-classifier\\docs\\diagrams\\login-auth-sequence\\candidate.json",
+  "output": "C:\\repos\\claims-classifier\\docs\\diagrams\\login-auth-sequence\\login-auth-sequence.html",
+  "specification": {
+    "sha256": "494db8f022bd8a3aebce77df94de9de8e219bfd2e2217ec66050aebccf5ca2e6",
+    "bytes": 8245
+  },
+  "artifact": {
+    "sha256": "7fb934e2a0bf328a283c0e1395550d3b052507e7818a65ac30174b8635386797",
+    "bytes": 1231469
+  }
+}
