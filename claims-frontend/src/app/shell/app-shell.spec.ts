@@ -69,7 +69,7 @@ describe('AppShellComponent', () => {
     expect(role.textContent?.trim()).toBe('Analista');
     expect(name.parentElement).toBe(role.parentElement);
     expect(name.compareDocumentPosition(role) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
-    expect(menu.querySelector('[data-testid="username"]')?.textContent).toContain('admin');
+    expect(menu.querySelector('[data-testid="username"]')).toBeNull();
     expect(aside.textContent).toContain('Solo sugerencias. No se ejecuta nada automáticamente.');
   });
 

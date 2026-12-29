@@ -50,7 +50,6 @@ import { ThemeService } from '../core/theme.service';
       <span class="flex min-w-0 flex-1 flex-col text-left leading-tight">
         <span class="truncate text-sm font-semibold text-ink" data-testid="display-name">{{ displayName() }}</span>
         <span class="truncate text-xs font-medium text-brand-strong" data-testid="user-role">{{ role() }}</span>
-        <span class="truncate text-xs text-ink-faint" data-testid="username">{{ username() }}</span>
       </span>
       <mat-icon class="flex-none text-ink-faint" aria-hidden="true">unfold_more</mat-icon>
     </button>
@@ -77,7 +76,6 @@ export class UserMenuComponent {
   protected readonly theme = inject(ThemeService);
 
   protected readonly displayName = computed(() => this.auth.user()?.displayName ?? '');
-  protected readonly username = computed(() => this.auth.user()?.username ?? '');
   protected readonly role = computed(() => roleLabel(this.auth.user()?.roles[0]));
   protected readonly isDark = computed(() => this.theme.theme() === 'dark');
   protected readonly initials = computed(() =>
