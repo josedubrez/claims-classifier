@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "fail",
+  "type": "sequence",
+  "quality": "showcase",
+  "startedAt": "2026-12-29T22:04:22.682Z",
+  "specification": {
+    "path": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\candidate.json",
+    "sha256": "39659fce7aaac02b156761fb9223f91e8b915fd49f49589b16b20a695dd79592",
+    "bytes": 10196
+  },
+  "artifact": {
+    "path": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\submit-claim-sequence.html",
+    "sha256": "80a080e81224efd5d1912ddbf88e3ccaecdc43aabd04dc10da654f9849838f44",
+    "bytes": 1236298
+  },
+  "stages": {
+    "validate": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": null,
+      "execution": "embedded-in-deliver",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\jldub\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "deliver",
+        "sequence",
+        "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\candidate.json",
+        "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\submit-claim-sequence.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": true,
+        "command": "validate",
+        "specification": {
+          "sha256": "39659fce7aaac02b156761fb9223f91e8b915fd49f49589b16b20a695dd79592",
+          "bytes": 10196
+        },
+        "validation": {
+          "checksPassed": 9,
+          "checkCount": 9,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        }
+      }
+    },
+    "deliver": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 2329,
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\jldub\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "deliver",
+        "sequence",
+        "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\candidate.json",
+        "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\submit-claim-sequence.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "receiptId": "d7b57d4b-c3a8-4308-a294-372959aa00e1",
+        "ok": true,
+        "command": "deliver",
+        "type": "sequence",
+        "input": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\candidate.json",
+        "output": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\submit-claim-sequence.html",
+        "specification": {
+          "sha256": "39659fce7aaac02b156761fb9223f91e8b915fd49f49589b16b20a695dd79592",
+          "bytes": 10196
+        },
+        "artifact": {
+          "sha256": "80a080e81224efd5d1912ddbf88e3ccaecdc43aabd04dc10da654f9849838f44",
+          "bytes": 1236298
+        },
+        "validation": {
+          "checksPassed": 9,
+          "checkCount": 9,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        },
+        "updateNotice": {
+          "embedded": true,
+          "installedVersion": "3.4.0",
+          "availableVersion": "3.5.0"
+        },
+        "update": {
+          "status": "unavailable",
+          "installedVersion": null,
+          "availableVersion": null,
+          "releaseNotes": null,
+          "checkedAt": null,
+          "source": null,
+          "noticeRequired": false,
+          "noticeText": null,
+          "reason": "disabled"
+        }
+      }
+    },
+    "check": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 579,
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\jldub\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "check",
+        "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\submit-claim-sequence.html",
+        "--require-provenance"
+      ],
+      "receipt": {
+        "ok": true,
+        "file": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\submit-claim-sequence.html",
+        "artifact": {
+          "sha256": "80a080e81224efd5d1912ddbf88e3ccaecdc43aabd04dc10da654f9849838f44",
+          "bytes": 1236298
+        },
+        "checks": [
+          {
+            "name": "single_svg",
+            "ok": true,
+            "details": [
+              "found 1 <svg> block(s)"
+            ]
+          },
+          {
+            "name": "finite_svg",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "orthogonal_arrows",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "label_route_clearance",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "relationship_crossings",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "relationship_corridors",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "container_border_runs",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "route_rhythm",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "legend_clearance",
+            "ok": true,
+            "details": []
+          }
+        ],
+        "composition": {
+          "schemaVersion": 1,
+          "profile": "showcase",
+          "status": "pass",
+          "summary": {
+            "errors": 0,
+            "warnings": 0
+          },
+          "metrics": {
+            "properCrossings": 0,
+            "resolvedCrossovers": 0,
+            "ambiguousCorridors": 0,
+            "arrowheadCollisions": 0,
+            "containerBorderRuns": 0,
+            "labelRouteClearanceIssues": 0,
+            "labelCanvasOverflowIssues": 0,
+            "minLabelRouteClearance": 10,
+            "desktopReadabilityIssues": 0,
+            "viewportHeightIssues": 0,
+            "minProjectedNodeTextPx": 6,
+            "maxBends": 0,
+            "routesOverSuggestedBends": 0,
+            "maxStretch": 1,
+            "routesOverSuggestedStretch": 0,
+            "minSegmentPx": 98,
+            "minInteriorSegmentPx": null,
+            "shortSegmentCount": 0,
+            "shortEndpointSegmentCount": 0,
+            "shortInteriorSegmentCount": 0,
+            "microSegmentCount": 0
+          },
+          "suggestedLimits": {
+            "bendsPerRelationship": 2,
+            "stretch": 1.35,
+            "segmentPx": 16,
+            "microSegmentPx": 8
+          },
+          "routeReview": {
+            "crossings": [],
+            "detours": []
+          },
+          "leadingSpace": {
+            "measured": false,
+            "reviewSuggested": false
+          },
+          "sequenceColumnSpace": {
+            "measured": true,
+            "columnFit": "spread",
+            "participantCount": 9,
+            "occupiedRight": 1045,
+            "viewBoxLeft": 0,
+            "canvasWidth": 1085,
+            "emptyRightPx": 40,
+            "emptyRightRatio": 0.037,
+            "typicalParticipantWidth": 96,
+            "reviewSuggested": false
+          },
+          "sequenceNoteBorders": [
+            {
+              "code": "sequence/note-segment-border",
+              "reviewSuggested": true,
+              "message": "Note on message \"List&lt;ActionInfo&gt;\" ends at y=898, crossing its segment bottom y=896. Set /segments/4/to to 902 to keep the full note inside.",
+              "subject": {
+                "diagramType": "sequence",
+                "path": "/messages/17/note"
+              },
+              "evidence": {
+                "note": {
+                  "x": 680,
+                  "y": 867,
+                  "width": 82.45999999999992,
+                  "height": 30.75
+                },
+                "lines": 3,
+                "messageY": 856,
+                "segment": {
+                  "path": "/segments/4/to",
+                  "from": 776,
+                  "to": 896
+                },
+                "requiredTo": 902
+              },
+              "supportedFixes": [
+                "set /segments/4/to to 902"
+              ]
+            }
+          ],
+          "desktopReadability": {
+            "budgetBasis": "legacy-930",
+            "readerContract": "declared-wide-v1",
+            "availableDiagramWidth": 930,
+            "actualBudgetPx": 930,
+            "limit": "legacy",
+            "requestedTargetPx": 10,
+            "requestedTargetMet": false,
+            "hardFloorPx": 6,
+            "hardFloorMet": true,
+            "minimumOwner": {
+              "kind": "edge",
+              "id": "m17",
+              "from": "mcp",
+              "to": "graph"
+            },
+            "minimumSourceTextPx": 7,
+            "minimumProjectedTextPx": 6,
+            "semanticTextCount": 42
+          },
+          "issues": []
+        },
+        "provenance": "current",
+        "deliveryReceiptId": "d7b57d4b-c3a8-4308-a294-372959aa00e1"
+      }
+    },
+    "browser-check": {
+      "status": "fail",
+      "exitCode": 1,
+      "durationMs": 148,
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\jldub\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "browser-check",
+        "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\submit-claim-sequence.html",
+        "--json",
+        "--require-provenance",
+        "--out-dir",
+        "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\review-3"
+      ],
+      "execution": "in-process",
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": false,
+        "command": "browser-check",
+        "evidenceKind": "automated-browser",
+        "status": "fail",
+        "visualReview": "not-requested",
+        "provenance": "current",
+        "deliveryReceiptId": "d7b57d4b-c3a8-4308-a294-372959aa00e1",
+        "artifact": {
+          "path": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\submit-claim-sequence.html",
+          "sha256": "80a080e81224efd5d1912ddbf88e3ccaecdc43aabd04dc10da654f9849838f44",
+          "bytes": 1236298
+        },
+        "state": {
+          "detail": "read",
+          "motion": "still"
+        },
+        "chrome": {
+          "status": "not-checked",
+          "executable": null
+        },
+        "diagnostics": [
+          {
+            "code": "viewer/evidence-path-conflict",
+            "severity": "error",
+            "message": "browser-check will not replace the existing unowned evidence path \"C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\review-3\\submit-claim-sequence.browser-check.json\".",
+            "subject": {
+              "artifact": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\submit-claim-sequence.html",
+              "evidencePath": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\review-3\\submit-claim-sequence.browser-check.json"
+            },
+            "evidence": {
+              "reason": {
+                "code": "ownership-artifact-mismatch"
+              }
+            },
+            "supportedFixes": [
+              "move the conflicting file aside, or choose a separate --out-dir, then rerun browser-check"
+            ]
+          }
+        ],
+        "containment": {
+          "status": "fail",
+          "policy": "fit-or-reader-declared-readable-vertical-scroll",
+          "viewports": []
+        },
+        "themeStates": {
+          "status": "fail",
+          "viewports": []
+        },
+        "readability": {
+          "status": "fail",
+          "minimumProjectedNodeTextPx": 6,
+          "viewports": []
+        },
+        "viewerChrome": {
+          "status": "fail",
+          "viewports": []
+        },
+        "captures": {
+          "status": "not-requested",
+          "screenshots": [],
+          "contactSheet": null
+        },
+        "sidecars": {
+          "directory": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\review-3",
+          "receipt": "submit-claim-sequence.browser-check.json",
+          "files": []
+        },
+        "error": "browser-check will not replace the existing unowned evidence path \"C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\review-3\\submit-claim-sequence.browser-check.json\"."
+      }
+    }
+  },
+  "browserCheck": {
+    "requested": true,
+    "ran": false
+  },
+  "diagnostics": [
+    {
+      "code": "viewer/evidence-path-conflict",
+      "severity": "error",
+      "message": "browser-check will not replace the existing unowned evidence path \"C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\review-3\\submit-claim-sequence.browser-check.json\".",
+      "subject": {
+        "artifact": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\submit-claim-sequence.html",
+        "evidencePath": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\review-3\\submit-claim-sequence.browser-check.json"
+      },
+      "evidence": {
+        "reason": {
+          "code": "ownership-artifact-mismatch"
+        }
+      },
+      "supportedFixes": [
+        "move the conflicting file aside, or choose a separate --out-dir, then rerun browser-check"
+      ]
+    }
+  ],
+  "evidence": {
+    "receipt": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\review-3\\submit-claim-sequence.finalize.json",
+    "summaryReceipt": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\review-3\\submit-claim-sequence.finalize-summary.json",
+    "browserCheckReceipt": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\review-3\\submit-claim-sequence.browser-check.json"
+  },
+  "visualReview": "not-requested",
+  "failedStage": "browser-check",
+  "finishedAt": "2026-12-29T22:04:27.828Z",
+  "durationMs": 5145,
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.4.0",
+    "availableVersion": "3.5.0",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.5.0",
+    "severity": "normal",
+    "summary": "Ships Macro-Grid & Workflow craft, zero-dep MCP server, browser core, PR Artifacts V1, one-screen Viewer with direct HTML save, and Node Inspector.",
+    "checkedAt": "2026-12-29T19:20:20.199Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.4.0 → 3.5.0. A previous check at 2026-12-29T19:20:20.199Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.5.0. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:beaf5f36a6d929fcc8bde223c71ead1480236e4d7345e633d905bf366fa7d1cc"
+  }
+}

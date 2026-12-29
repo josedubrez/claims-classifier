@@ -72,13 +72,8 @@
     },
     {
       "from": 610,
-      "to": 770,
-      "label": "FAILED + 502"
-    },
-    {
-      "from": 780,
       "to": 850,
-      "label": "UI message"
+      "label": "FAILED + 502, UI message"
     }
   ],
   "messages": [
@@ -97,7 +92,7 @@
       "y": 204,
       "label": "alt: 401 missing/expired JWT",
       "variant": "security",
-      "detail": "Body {error:\"Unauthorized\"}. authInterceptor sees 401, clears the session and redirects to /login?sessionExpired=1.",
+      "detail": "Body {error:\"Unauthorized\"}. authInterceptor sees 401, clears the session and redirects to /login?sessionExpired=1, where the user reads 'Tu sesión expiró. Inicia sesión de nuevo.' (a 401 on the sign-in call itself shows 'Usuario o contraseña incorrectos.').",
       "note": "Request ends here: no claim is stored"
     },
     {
@@ -107,7 +102,7 @@
       "y": 268,
       "label": "alt: 403 role VIEWER",
       "variant": "security",
-      "detail": "Body {error:\"Forbidden\"}. The UI normally hides New claim and guards /claims/new (roleGuard), so this only happens on a direct API call; the form would show the forbidden message."
+      "detail": "Body {error:\"Forbidden\"}. The UI normally hides New claim and guards /claims/new (roleGuard), so this only happens on a direct API call; the form would show 'Acceso denegado. Tu rol no te permite crear reclamos. Pide acceso a un administrador.'. Opening /claims/new directly as VIEWER is stopped earlier by roleGuard: /forbidden shows 'No tienes acceso a esta página'."
     },
     {
       "id": "f0c",
@@ -192,8 +187,8 @@
       "y": 748,
       "label": "502 {claimId, status, error}",
       "variant": "security",
-      "note": "UI shows: stored but could not be processed",
-      "detail": "@ExceptionHandler maps to HttpStatus.BAD_GATEWAY; body status is FAILED."
+      "note": "UI: Servicio de dominio no disponible",
+      "detail": "@ExceptionHandler maps to HttpStatus.BAD_GATEWAY; body status is FAILED. The UI ignores the English API body and shows its own message: 'Servicio de dominio no disponible. El reclamo se guardó pero no pudo procesarse (servicio de dominio no disponible).'"
     }
   ],
   "activations": [
@@ -227,15 +222,15 @@
       "dot": "rose",
       "title": "Auth errors (401 / 403)",
       "items": [
-        "401: no, invalid or expired token; the UI clears the session and redirects to /login.",
-        "403: authenticated but not ADMIN/ANALYST; the UI shows an access-denied message."
+        "401: no, invalid or expired token; the UI clears the session and redirects to /login ('Tu sesión expiró. Inicia sesión de nuevo.').",
+        "403: authenticated but not ADMIN/ANALYST; the UI shows 'Acceso denegado' (Tu rol no te permite crear reclamos)."
       ]
     },
     {
       "dot": "rose",
       "title": "UI message on 502",
       "items": [
-        "The UI shows: stored but could not be processed (domain service unavailable)."
+        "The UI shows: 'El reclamo se guardó pero no pudo procesarse (servicio de dominio no disponible).'"
       ]
     },
     {

@@ -14,7 +14,7 @@
       "type": "frontend",
       "label": "Login form",
       "sublabel": "LoginComponent",
-      "detail": "claims-frontend/src/app/features/login/login.ts: username and password fields; calls AuthService.login() and navigates to returnUrl (default /claims)."
+      "detail": "claims-frontend/src/app/features/login/login.ts: username and password fields (labels 'Usuario' and 'Contraseña', validation 'El usuario es obligatorio' / 'La contraseña es obligatoria'); calls AuthService.login() and navigates to returnUrl (default /claims). Shows the seeded test users with Spanish role labels (Administrador, Analista, Visor)."
     },
     {
       "id": "auth",
@@ -63,7 +63,7 @@
       "type": "database",
       "label": "Postgres",
       "sublabel": "users, user_roles",
-      "detail": "Tables from Flyway V2__auth_users_and_roles; seed users from V3__seed_test_users (BCrypt hashes)."
+      "detail": "Tables from Flyway V2__auth_users_and_roles; seed users from V3__seed_test_users (BCrypt hashes); V5__localize_seed_display_names sets display_name to 'Usuario Administrador', 'Usuario Analista', 'Usuario Visor'."
     }
   ],
   "segments": [
@@ -172,7 +172,7 @@
       "y": 436,
       "label": "alt: bad credentials, 401",
       "variant": "security",
-      "detail": "Body {error:\"Invalid credentials\"}; the login form shows an error and no session is stored."
+      "detail": "Body {error:\"Invalid credentials\"} (stays English on the wire). The login form ignores it and shows 'Usuario o contraseña incorrectos.'; no session is stored."
     },
     {
       "id": "l10",
@@ -182,7 +182,7 @@
       "label": "200 {token, Bearer, expiresAt, user}",
       "variant": "emphasis",
       "note": "JWT HS256, 8h; claims sub, roles, displayName",
-      "detail": "JwtEncoder signs with the secret from JWT_SECRET; expiry from claims.security.jwt.expiry (8h)."
+      "detail": "JwtEncoder signs with the secret from JWT_SECRET; expiry from claims.security.jwt.expiry (8h). displayName comes from the users table, e.g. 'Usuario Analista' after V5; the sidebar shows it with the Spanish role label ('Analista')."
     },
     {
       "id": "l11",
@@ -242,7 +242,9 @@
       "to": "ui",
       "y": 792,
       "label": "redirect /login?sessionExpired=1",
-      "variant": "return"
+      "variant": "return",
+      "note": "Tu sesión expiró. Inicia sesión de nuevo.",
+      "detail": "The login page shows the banner 'Tu sesión expiró. Inicia sesión de nuevo.'"
     },
     {
       "id": "l18",
@@ -260,7 +262,7 @@
       "y": 884,
       "label": "forbidden message shown",
       "variant": "return",
-      "detail": "The session is kept. Direct navigation to /claims/new is stopped earlier by roleGuard, which redirects to /forbidden."
+      "detail": "The session is kept. The form shows 'Acceso denegado. Tu rol no te permite crear reclamos. Pide acceso a un administrador.' Direct navigation to /claims/new is stopped earlier by roleGuard, which redirects to /forbidden ('No tienes acceso a esta página')."
     }
   ],
   "activations": [
@@ -326,8 +328,8 @@
       "dot": "rose",
       "title": "401 vs 403",
       "items": [
-        "401: missing, invalid or expired token; the UI signs the user out.",
-        "403: valid token, role not allowed; the user stays signed in."
+        "401: missing, invalid or expired token; the UI signs the user out ('Tu sesión expiró...').",
+        "403: valid token, role not allowed; the user stays signed in ('Acceso denegado')."
       ]
     }
   ]

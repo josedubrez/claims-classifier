@@ -100,7 +100,7 @@
     },
     {
       "from": 906,
-      "to": 1016,
+      "to": 1060,
       "label": "Persist + respond"
     }
   ],
@@ -109,7 +109,7 @@
       "id": "m1",
       "from": "ui",
       "to": "sec",
-      "y": 170,
+      "y": 194,
       "label": "POST /api/claims + Bearer JWT",
       "variant": "emphasis",
       "detail": "Body: customerId, customerTier, text, metadata. Header: Authorization: Bearer <JWT> added by authInterceptor."
@@ -118,7 +118,7 @@
       "id": "m1b",
       "from": "sec",
       "to": "ctl",
-      "y": 214,
+      "y": 230,
       "label": "JWT valid, role ANALYST/ADMIN",
       "variant": "security",
       "detail": "JwtDecoder checks the HS256 signature and exp; roles claim becomes ROLE_ANALYST / ROLE_ADMIN. A VIEWER token stops here with 403 (see failure-path-sequence)."
@@ -127,7 +127,7 @@
       "id": "m2",
       "from": "ctl",
       "to": "svc",
-      "y": 254,
+      "y": 264,
       "label": "submit(request, username)",
       "variant": "default",
       "detail": "ClaimController.create(request, Authentication): the username is authentication.getName(), i.e. the JWT subject; stored as claims.created_by (Flyway V4)."
@@ -136,7 +136,7 @@
       "id": "m3",
       "from": "svc",
       "to": "pg",
-      "y": 288,
+      "y": 294,
       "label": "save claim (RECEIVED, created_by)",
       "variant": "default"
     },
@@ -163,7 +163,7 @@
       "y": 416,
       "label": "getModulesCatalog",
       "variant": "default",
-      "detail": "McpDomainCatalog.modules() via MCP tool call."
+      "detail": "McpDomainCatalog.modules() via MCP tool call. Module names and descriptions come from DomainData in Spanish: 'Facturación y cobros', 'Autenticación y acceso', 'Reportes', 'API pública' (codes BILLING, AUTH, REPORTS, API stay English)."
     },
     {
       "id": "m7",
@@ -222,7 +222,8 @@
       "to": "graph",
       "y": 706,
       "label": "type + base priority",
-      "variant": "return"
+      "variant": "return",
+      "detail": "Heuristic justification (Spanish): 'Evaluación heurística: tipo TECHNICAL_FAULT, prioridad base P1 (se detectó lenguaje urgente)'. The LLM assessor is asked for a Spanish justification (unverified)."
     },
     {
       "id": "m14",
@@ -238,7 +239,8 @@
       "to": "graph",
       "y": 768,
       "label": "final priority + rules",
-      "variant": "return"
+      "variant": "return",
+      "detail": "ClaimGraph appends the applied rules to the justification as ' Reglas aplicadas: <rule>; <rule>.' Rule texts: 'incidente crítico activo en el módulo: mínimo P1', 'cliente ENTERPRISE: escalado un nivel', 'cliente PREMIUM: nunca por debajo de P2'."
     },
     {
       "id": "m16",
@@ -247,7 +249,7 @@
       "y": 822,
       "label": "listAvailableActions",
       "variant": "default",
-      "detail": "Args: moduleCode, priority, claimType. Actions are only listed, never executed."
+      "detail": "Args: moduleCode, priority, claimType. Actions are only listed, never executed. Descriptions are Spanish, e.g. 'Crear una solicitud de reembolso para el cliente', 'Avisar al ingeniero de guardia'."
     },
     {
       "id": "m17",
@@ -256,7 +258,8 @@
       "y": 856,
       "label": "List<ActionInfo>",
       "variant": "return",
-      "note": "missingParams = requiredParams absent or blank in claim metadata"
+      "note": "missingParams: required but absent in metadata",
+      "detail": "missingParams = requiredParams absent or blank in claim metadata; the claim detail page shows them as 'Faltan: invoiceId'."
     },
     {
       "id": "m18",
@@ -281,7 +284,7 @@
       "y": 982,
       "label": "status CLASSIFIED, save",
       "variant": "emphasis",
-      "detail": "CLASSIFIED when a module was detected; otherwise NEEDS_REVIEW."
+      "detail": "CLASSIFIED when a module was detected; otherwise NEEDS_REVIEW. The UI shows these as 'Clasificado' and 'Requiere revisión'."
     },
     {
       "id": "m21",
@@ -298,31 +301,31 @@
       "y": 1042,
       "label": "201 Created + body",
       "variant": "return",
-      "detail": "ClaimResponse now includes createdAt and createdBy."
+      "detail": "ClaimResponse now includes createdAt and createdBy. The UI shows the stored Spanish justification, status and module/action names on the claim detail page."
     }
   ],
   "activations": [
     {
       "participant": "ui",
-      "from": 170,
+      "from": 190,
       "to": 1046,
       "type": "frontend"
     },
     {
       "participant": "sec",
-      "from": 170,
+      "from": 190,
       "to": 1046,
       "type": "security"
     },
     {
       "participant": "ctl",
-      "from": 214,
+      "from": 226,
       "to": 1046,
       "type": "backend"
     },
     {
       "participant": "svc",
-      "from": 256,
+      "from": 260,
       "to": 1016,
       "type": "backend"
     },
@@ -345,7 +348,7 @@
       "dot": "amber",
       "title": "Happy path assumption",
       "items": [
-        "A module is detected. With no module, steps fetchIncidents and suggestActions are skipped and status is NEEDS_REVIEW."
+        "A module is detected. With no module, steps fetchIncidents and suggestActions are skipped and status is NEEDS_REVIEW (shown as 'Requiere revisión')."
       ]
     },
     {

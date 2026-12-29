@@ -18,9 +18,9 @@
     {"id": "start", "lane": "graph", "type": "external", "label": "START", "sublabel": "text, tier, metadata"},
     {"id": "detect", "lane": "graph", "type": "backend", "label": "detectModule", "sublabel": "catalog + assessor", "detail": "catalog.modules() (MCP getModulesCatalog) then assessor.detectModule(text, modules). Empty result leaves moduleCode unset. ClaimGraph.detectModule."},
     {"id": "fetch", "lane": "graph", "type": "cloud", "label": "fetchIncidents", "sublabel": "MCP active incidents", "detail": "catalog.activeIncidents(moduleCode) via MCP findActiveIncidentsByModule. Only reached when a module was found."},
-    {"id": "classify", "lane": "graph", "type": "backend", "label": "classify", "sublabel": "assess + PriorityPolicy", "detail": "assessor.assess gives type and base priority; PriorityPolicy.apply(base, tier, incidents) gives the final priority; applied rules are appended to the justification. Runs with or without a module."},
+    {"id": "classify", "lane": "graph", "type": "backend", "label": "classify", "sublabel": "assess + PriorityPolicy", "detail": "assessor.assess gives type and base priority; PriorityPolicy.apply(base, tier, incidents) gives the final priority; applied rules are appended to the justification as ' Reglas aplicadas: <rule>; <rule>.' (Spanish; the heuristic base text is 'Evaluación heurística: tipo ..., prioridad base ...'). Runs with or without a module."},
     {"id": "suggest", "lane": "graph", "type": "cloud", "label": "suggestActions", "sublabel": "listAvailableActions", "detail": "catalog.availableActions(module, priority, type) via MCP; each ActionInfo becomes an ActionSuggestion with missingParams from claim metadata. Suggested only, never executed."},
-    {"id": "policy", "lane": "policy", "type": "security", "label": "PriorityPolicy", "sublabel": "3 rules, in order", "detail": "1) Any CRITICAL active incident: priority at least P1. 2) ENTERPRISE (and not P0): escalate one level. 3) PREMIUM and P3: raised to P2 (never below P2). ENTERPRISE and PREMIUM are mutually exclusive (else-if)."},
+    {"id": "policy", "lane": "policy", "type": "security", "label": "PriorityPolicy", "sublabel": "3 rules, in order", "detail": "1) Any CRITICAL active incident: priority at least P1. 2) ENTERPRISE (and not P0): escalate one level. 3) PREMIUM and P3: raised to P2 (never below P2). ENTERPRISE and PREMIUM are mutually exclusive (else-if). Rule texts as shown to users: 'incidente crítico activo en el módulo: mínimo P1', 'cliente ENTERPRISE: escalado un nivel', 'cliente PREMIUM: nunca por debajo de P2'."},
     {"id": "classified", "lane": "out", "type": "backend", "label": "CLASSIFIED", "sublabel": "module present", "detail": "ClaimService persists the classification, then sets status CLASSIFIED."},
     {"id": "review", "lane": "out", "type": "security", "label": "NEEDS_REVIEW", "sublabel": "no module", "detail": "Classification is still saved (module null, no incidents, no actions); ClaimService sets status NEEDS_REVIEW."}
   ],
@@ -35,7 +35,7 @@
     {"id": "e8", "from": "classify", "to": "policy", "label": "apply rules", "variant": "dashed"}
   ],
   "cards": [
-    {"dot": "violet", "title": "PriorityPolicy rules", "items": ["Critical incident on module: at least P1", "ENTERPRISE: escalate one level (not from P0)", "PREMIUM: P3 becomes P2"]},
+    {"dot": "violet", "title": "PriorityPolicy rules", "items": ["incidente crítico activo en el módulo: mínimo P1", "cliente ENTERPRISE: escalado un nivel", "cliente PREMIUM: nunca por debajo de P2"]},
     {"dot": "amber", "title": "Failures", "items": ["Any exception in a node aborts the graph; see failure-path-sequence."]}
   ]
 }

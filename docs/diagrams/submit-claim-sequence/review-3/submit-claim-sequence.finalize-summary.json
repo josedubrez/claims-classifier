@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "fail",
+  "type": "sequence",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\candidate.json",
+    "sha256": "39659fce7aaac02b156761fb9223f91e8b915fd49f49589b16b20a695dd79592",
+    "bytes": 10196
+  },
+  "artifact": {
+    "path": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\submit-claim-sequence.html",
+    "sha256": "80a080e81224efd5d1912ddbf88e3ccaecdc43aabd04dc10da654f9849838f44",
+    "bytes": 1236298
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "fail"
+  },
+  "failedStage": "browser-check",
+  "diagnostics": [
+    {
+      "code": "viewer/evidence-path-conflict",
+      "severity": "error",
+      "message": "browser-check will not replace the existing unowned evidence path \"C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\review-3\\submit-claim-sequence.browser-check.json\".",
+      "subject": {
+        "artifact": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\submit-claim-sequence.html",
+        "evidencePath": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\review-3\\submit-claim-sequence.browser-check.json"
+      },
+      "evidence": {
+        "reason": {
+          "code": "ownership-artifact-mismatch"
+        }
+      },
+      "supportedFixes": [
+        "move the conflicting file aside, or choose a separate --out-dir, then rerun browser-check"
+      ]
+    }
+  ],
+  "diagnosticSummary": {
+    "total": 1,
+    "shown": 1,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\review-3\\submit-claim-sequence.finalize.json",
+    "summaryReceipt": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\review-3\\submit-claim-sequence.finalize-summary.json",
+    "browserCheckReceipt": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\review-3\\submit-claim-sequence.browser-check.json"
+  },
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.4.0",
+    "availableVersion": "3.5.0",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.5.0",
+    "severity": "normal",
+    "summary": "Ships Macro-Grid & Workflow craft, zero-dep MCP server, browser core, PR Artifacts V1, one-screen Viewer with direct HTML save, and Node Inspector.",
+    "checkedAt": "2026-12-29T19:20:20.199Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.4.0 → 3.5.0. A previous check at 2026-12-29T19:20:20.199Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.5.0. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:beaf5f36a6d929fcc8bde223c71ead1480236e4d7345e633d905bf366fa7d1cc"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 5145,
+  "browserCheck": {
+    "requested": true,
+    "ran": false
+  }
+}

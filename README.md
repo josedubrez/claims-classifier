@@ -2,15 +2,17 @@
 
 Claims intake and classification (Phase 1: classify and suggest actions, nothing is executed). Sign-in with JWT, role-based access and a Tailwind + Angular Material UI.
 
+The UI and the backend text shown to users are in Spanish (es locale); code, API contract (enum codes, error bodies), logs and this documentation stay in English. Role, status, tier and priority labels are mapped in one place, `claims-frontend/src/app/core/labels.es.ts`. There is no locale switching yet (see BACKLOG B25).
+
 ## Screenshots
 
-Dark theme (a light theme is available from the user menu: [dashboard in light theme](docs/screenshots/06-dashboard-light.png)).
+Spanish UI, dark theme (a light theme is available from the user menu: [dashboard in light theme](docs/screenshots/06-dashboard-light.png)). Screenshots were taken against the real stack (PostgreSQL, MCP server, orchestrator, Angular dev server) with four sample claims.
 
 | | |
 | --- | --- |
-| ![Sign in page with the seeded test users](docs/screenshots/01-login.png) **Sign in** | ![Claims dashboard with priority counters, status summary and the claims table](docs/screenshots/02-dashboard.png) **Dashboard** (analyst) |
-| ![New claim form](docs/screenshots/03-new-claim.png) **New claim** (ADMIN / ANALYST) | ![Claim detail with classification, active incidents and suggested actions](docs/screenshots/04-claim-detail.png) **Claim detail** with suggested actions |
-| ![Dashboard as viewer: no New claim button and no New claim menu entry](docs/screenshots/05-viewer-dashboard.png) **Viewer**: read-only, no New claim | |
+| ![Sign in page in Spanish ("Inicia sesión en tu cuenta") with the seeded test users and their role labels](docs/screenshots/01-login.png) **Sign in** ("Iniciar sesión") | ![Claims dashboard ("Reclamos") with priority counters, status summary and the claims table; sidebar user "Usuario Analista", role "Analista"](docs/screenshots/02-dashboard.png) **Dashboard** (analyst) |
+| ![New claim form ("Nuevo reclamo") with customer ID, tier, claim text and metadata](docs/screenshots/03-new-claim.png) **New claim** (ADMIN / ANALYST) | ![Claim detail ("Detalle del reclamo") with classification, Spanish justification and applied rules, active incidents and suggested actions](docs/screenshots/04-claim-detail.png) **Claim detail** with suggested actions |
+| ![Dashboard as viewer ("Usuario Visor", role "Visor"): no "Nuevo reclamo" button and no menu entry](docs/screenshots/05-viewer-dashboard.png) **Viewer**: read-only, no New claim | ![Access denied page for a viewer opening /claims/new ("No tienes acceso a esta página")](docs/screenshots/07-viewer-forbidden.png) **Viewer** opening `/claims/new`: forbidden page |
 
 ## Modules and ports
 
@@ -64,7 +66,7 @@ These accounts exist only for local development and demos. Never keep them, or t
 | `analyst` | `Analyst123!` | ANALYST |
 | `viewer` | `Viewer123!` | VIEWER |
 
-The login page lists them for convenience in development.
+The login page lists them for convenience in development. Their display names are in Spanish (migration V5): `Usuario Administrador`, `Usuario Analista`, `Usuario Visor`; the UI shows roles as Administrador, Analista and Visor.
 
 ### Roles
 
@@ -86,12 +88,13 @@ The login page lists them for convenience in development.
 
 ### Database migrations (Flyway)
 
-Applied automatically by the orchestrator in `claims-orchestrator/src/main/resources/db/migration`; verified on PostgreSQL 16 (V2 to V4 applied on top of an existing V1 database).
+Applied automatically by the orchestrator in `claims-orchestrator/src/main/resources/db/migration`; verified on PostgreSQL 16 (V2 to V4 applied on top of an existing V1 database; V5 applied on top of an existing V4 database and on an empty one).
 
 - `V1__init.sql`: `claims` and `claim_classifications` tables.
 - `V2__auth_users_and_roles.sql`: `users` and `user_roles` tables (roles ADMIN, ANALYST, VIEWER).
 - `V3__seed_test_users.sql`: the three test users with BCrypt password hashes.
 - `V4__claims_created_by.sql`: nullable `claims.created_by` (claims created before authentication have no creator and show as "unknown").
+- `V5__localize_seed_display_names.sql`: plain `UPDATE`s that set the seeded display names to `Usuario Administrador`, `Usuario Analista` and `Usuario Visor` (idempotent, keyed by username).
 
 ## Tests
 
@@ -112,15 +115,15 @@ Interactive versions (open the HTML files in a browser):
 
 ### Component architecture
 
-![Component architecture: Angular frontend (feature pages, route guards, AuthService, auth interceptor, ClaimsApi) to the orchestrator (SecurityConfig JWT filter chain, AuthController, DatabaseUserDetailsService, ClaimController, ClaimService, ClaimGraph, ports with MCP/heuristic/LLM adapters, repositories), the MCP server, PostgreSQL with Flyway V1-V4 and the optional OpenAI call](docs/diagrams/component-architecture/component-architecture.svg)
+![Component architecture: Angular frontend (feature pages, route guards, AuthService, auth interceptor, ClaimsApi) to the orchestrator (SecurityConfig JWT filter chain, AuthController, DatabaseUserDetailsService, ClaimController, ClaimService, ClaimGraph, ports with MCP/heuristic/LLM adapters, repositories), the MCP server, the Spanish label maps (labels.es.ts, pipes, es locale, Spanish paginator), PostgreSQL with Flyway V1-V5 and the optional OpenAI call](docs/diagrams/component-architecture/component-architecture.svg)
 
 ### Login and JWT authorization
 
-![Sequence of the login: Login form to AuthService, POST /api/auth/login, AuthenticationManager with BCrypt and DatabaseUserDetailsService against Postgres, JWT issued and stored in sessionStorage, then the interceptor adds the Bearer token; a 401 clears the session and redirects to /login, a 403 shows a forbidden message](docs/diagrams/login-auth-sequence/login-auth-sequence.svg)
+![Sequence of the login: Login form to AuthService, POST /api/auth/login, AuthenticationManager with BCrypt and DatabaseUserDetailsService against Postgres, JWT issued and stored in sessionStorage, then the interceptor adds the Bearer token; a 401 clears the session and redirects to /login ("Tu sesión expiró. Inicia sesión de nuevo."), a 403 shows the forbidden message ("Acceso denegado")](docs/diagrams/login-auth-sequence/login-auth-sequence.svg)
 
 ### Submit claim: happy path
 
-![Sequence of the authenticated POST /api/claims: Bearer JWT validated and role ANALYST/ADMIN checked by the JWT filter chain before ClaimController, then ClaimService, ClaimGraph, the MCP server and PriorityPolicy until the claim is CLASSIFIED with createdBy from the token](docs/diagrams/submit-claim-sequence/submit-claim-sequence.svg)
+![Sequence of the authenticated POST /api/claims: Bearer JWT validated and role ANALYST/ADMIN checked by the JWT filter chain before ClaimController, then ClaimService, ClaimGraph, the MCP server and PriorityPolicy until the claim is CLASSIFIED (shown as "Clasificado") with createdBy from the token and a Spanish justification](docs/diagrams/submit-claim-sequence/submit-claim-sequence.svg)
 
 ### ClaimGraph workflow
 
@@ -128,4 +131,4 @@ Interactive versions (open the HTML files in a browser):
 
 ### Failure paths
 
-![Sequence of the failure paths: 401 for a missing or expired token and 403 for a VIEWER stop at the JWT filter chain; when the MCP server or assessor throws the claim is marked FAILED, HTTP 502 is returned and the UI shows the stored-but-not-processed message](docs/diagrams/failure-path-sequence/failure-path-sequence.svg)
+![Sequence of the failure paths: 401 for a missing or expired token and 403 for a VIEWER stop at the JWT filter chain; when the MCP server or assessor throws the claim is marked FAILED, HTTP 502 is returned and the UI shows "El reclamo se guardó pero no pudo procesarse (servicio de dominio no disponible)."](docs/diagrams/failure-path-sequence/failure-path-sequence.svg)

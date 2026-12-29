@@ -16,7 +16,15 @@
       "type": "frontend",
       "label": "Feature pages",
       "sublabel": "Angular Material + Tailwind",
-      "detail": "claims-frontend/src/app/features: login, claims list (dashboard), claim-new (Signal Forms), claim-detail, forbidden; shell/app-shell with the user menu. Role-aware: New claim is hidden unless AuthService.canCreateClaims(). Styled with Tailwind utility classes and Angular Material components, dark/light theme."
+      "detail": "claims-frontend/src/app/features: login, claims list (dashboard), claim-new (Signal Forms), claim-detail, forbidden; shell/app-shell with the user menu. The whole UI is in Spanish (e.g. 'Reclamos', 'Nuevo reclamo', 'Iniciar sesión', 'Acceso denegado'). Role-aware: the 'Nuevo reclamo' button and menu entry are hidden unless AuthService.canCreateClaims(). Styled with Tailwind utility classes and Angular Material components, dark/light theme."
+    },
+    {
+      "id": "labels",
+      "type": "frontend",
+      "label": "Spanish labels",
+      "sublabel": "labels.es.ts, pipes, es locale",
+      "detail": "core/labels.es.ts keeps every Spanish display string that depends on API codes: ROLE_LABELS (Administrador, Analista, Visor), STATUS_LABELS (Recibido, Procesando, Clasificado, Requiere revisión, Fallido), claim type, tier (Estándar, Premium, Empresarial), priority (Crítica, Alta, Media, Baja) and severity labels, page titles and the ERRORS messages. core/labels.pipes.ts exposes them to templates; unknown codes fall back to the raw value, so the API contract stays English. core/http-error.ts maps HTTP failures to those messages. app.config.ts provides LOCALE_ID 'es' (dates such as '29 dic 2026, 18:46') and SpanishPaginatorIntl (core/paginator-intl.es.ts: 'Elementos por página:').",
+      "emphasis": true
     },
     {
       "id": "guards",
@@ -37,7 +45,7 @@
       "type": "security",
       "label": "authInterceptor",
       "sublabel": "Bearer header, 401 handling",
-      "detail": "core/auth/auth.interceptor.ts: adds Authorization: Bearer <token> to /api/ requests except /api/auth/login; on a 401 it calls AuthService.expire() which clears the session and redirects to /login?sessionExpired=1."
+      "detail": "core/auth/auth.interceptor.ts: adds Authorization: Bearer <token> to /api/ requests except /api/auth/login; on a 401 it calls AuthService.expire() which clears the session and redirects to /login?sessionExpired=1, where the login page shows 'Tu sesión expiró. Inicia sesión de nuevo.'."
     },
     {
       "id": "api",
@@ -51,7 +59,7 @@
       "type": "backend",
       "label": "ClaimController",
       "sublabel": "api: REST + DTOs",
-      "detail": "claims-orchestrator/.../api/ClaimController.java: POST /api/claims (201, createdBy = authenticated username), GET /api/claims (paged, newest first) and GET /api/claims/{id}. ClaimProcessingException maps to HTTP 502."
+      "detail": "claims-orchestrator/.../api/ClaimController.java: POST /api/claims (201, createdBy = authenticated username), GET /api/claims (paged, newest first) and GET /api/claims/{id}. ClaimProcessingException maps to HTTP 502 (the UI replaces the API error body with its own Spanish message: 'El reclamo se guardó pero no pudo procesarse (servicio de dominio no disponible).')."
     },
     {
       "id": "svc",
@@ -72,7 +80,7 @@
       "type": "backend",
       "label": "PriorityPolicy",
       "sublabel": "tier / incident rules",
-      "detail": "claims-orchestrator/.../assess/PriorityPolicy.java: pure rule component that turns base priority, customer tier and active incidents into the final priority."
+      "detail": "claims-orchestrator/.../assess/PriorityPolicy.java: pure rule component that turns base priority, customer tier and active incidents into the final priority. Applied rules are returned as Spanish text, e.g. 'cliente ENTERPRISE: escalado un nivel', 'cliente PREMIUM: nunca por debajo de P2'."
     },
     {
       "id": "ports",
@@ -94,14 +102,14 @@
       "type": "backend",
       "label": "HeuristicClaimAssessor",
       "sublabel": "adapter: default, keywords",
-      "detail": "claims-orchestrator/.../assess/HeuristicClaimAssessor.java implements ClaimAssessor; selected when claims.assessor=heuristic or unset. No API key needed."
+      "detail": "claims-orchestrator/.../assess/HeuristicClaimAssessor.java implements ClaimAssessor; selected when claims.assessor=heuristic or unset. No API key needed. Its justification is Spanish: 'Evaluación heurística: tipo ..., prioridad base ...'."
     },
     {
       "id": "llm",
       "type": "backend",
       "label": "LlmClaimAssessor",
       "sublabel": "adapter: ChatClient (optional)",
-      "detail": "claims-orchestrator/.../assess/LlmClaimAssessor.java implements ClaimAssessor via Spring AI ChatClient; selected only when claims.assessor=llm."
+      "detail": "claims-orchestrator/.../assess/LlmClaimAssessor.java implements ClaimAssessor via Spring AI ChatClient; selected only when claims.assessor=llm. The prompt asks for a Spanish justification (not verified against a real model)."
     },
     {
       "id": "sec",
@@ -116,7 +124,7 @@
       "type": "backend",
       "label": "AuthController",
       "sublabel": "POST /login, GET /me",
-      "detail": "security/AuthController.java: login authenticates through AuthenticationManager and issues a JWT (sub = username, roles, displayName, 8h expiry); bad credentials -> 401 {error:Invalid credentials}. /me echoes the token claims."
+      "detail": "security/AuthController.java: login authenticates through AuthenticationManager and issues a JWT (sub = username, roles, displayName, 8h expiry); bad credentials -> 401 {error:Invalid credentials} (API body stays English; the login form shows 'Usuario o contraseña incorrectos.'). displayName comes from the seeded user, e.g. 'Usuario Analista'. /me echoes the token claims."
     },
     {
       "id": "uds",
@@ -130,21 +138,21 @@
       "type": "backend",
       "label": "Repositories",
       "sublabel": "Claim, Classification, User",
-      "detail": "ClaimRepository, ClassificationRepository (domain/) and UserRepository (security/), Spring Data JPA. Schema is owned by Flyway db/migration V1 to V4 (ddl-auto: none)."
+      "detail": "ClaimRepository, ClassificationRepository (domain/) and UserRepository (security/), Spring Data JPA. Schema is owned by Flyway db/migration V1 to V5 (ddl-auto: none)."
     },
     {
       "id": "tools",
       "type": "backend",
       "label": "DomainTools",
       "sublabel": "3 MCP tools at /mcp",
-      "detail": "claims-mcp-server/.../DomainTools.java: @Tool methods getModulesCatalog, findActiveIncidentsByModule, listAvailableActions. Spring AI MCP server, protocol STREAMABLE, type SYNC, port 8081."
+      "detail": "claims-mcp-server/.../DomainTools.java: @Tool methods getModulesCatalog, findActiveIncidentsByModule, listAvailableActions. Spring AI MCP server, protocol STREAMABLE, type SYNC, port 8081. Module and action descriptions are Spanish."
     },
     {
       "id": "data",
       "type": "database",
       "label": "DomainData",
       "sublabel": "in-memory sample data",
-      "detail": "claims-mcp-server/.../DomainData.java: Spring component holding the sample modules, incidents and actions. No external store."
+      "detail": "claims-mcp-server/.../DomainData.java: Spring component holding the sample modules, incidents and actions, with Spanish names and descriptions (e.g. 'Facturación y cobros', 'Autenticación y acceso', 'Reportes', 'API pública'; incident 'Proveedor SSO degradado'). Codes such as BILLING or REFUND_REQUEST stay English. No external store."
     },
     {
       "id": "contract",
@@ -158,7 +166,7 @@
       "type": "database",
       "label": "PostgreSQL",
       "sublabel": "claims, classifications, users, user_roles",
-      "detail": "docker-compose.yml: postgres:16 on ${POSTGRES_PORT:-5432}, database claims. Flyway: V1__init (claims, claim_classifications), V2__auth_users_and_roles (users, user_roles), V3__seed_test_users (admin, analyst, viewer; BCrypt hashes), V4__claims_created_by (claims.created_by)."
+      "detail": "docker-compose.yml: postgres:16 on ${POSTGRES_PORT:-5432}, database claims. Flyway: V1__init (claims, claim_classifications), V2__auth_users_and_roles (users, user_roles), V3__seed_test_users (admin, analyst, viewer; BCrypt hashes), V4__claims_created_by (claims.created_by), V5__localize_seed_display_names (UPDATEs the seeded display names to 'Usuario Administrador', 'Usuario Analista', 'Usuario Visor')."
     },
     {
       "id": "openai",
@@ -174,6 +182,7 @@
       "label": "claims-frontend (Angular + Material + Tailwind)",
       "wraps": [
         "ui",
+        "labels",
         "guards",
         "auth",
         "intc",
@@ -214,6 +223,18 @@
       "to": "api",
       "label": "submit / list / get",
       "variant": "emphasis"
+    },
+    {
+      "id": "l1",
+      "from": "ui",
+      "to": "labels",
+      "label": "pipes: role, status, tier, priority"
+    },
+    {
+      "id": "l2",
+      "from": "api",
+      "to": "labels",
+      "label": "http-error: Spanish messages"
     },
     {
       "id": "a1",
@@ -303,7 +324,7 @@
       "id": "c6",
       "from": "repos",
       "to": "pg",
-      "label": "JDBC + Flyway V1-V4"
+      "label": "JDBC + Flyway V1-V5"
     },
     {
       "id": "c7",
@@ -385,7 +406,16 @@
       "title": "Auth boundary",
       "items": [
         "Every /api call except POST /api/auth/login passes the JWT filter chain first.",
-        "Roles: ADMIN and ANALYST create claims; VIEWER only reads."
+        "Roles: ADMIN and ANALYST create claims; VIEWER only reads.",
+        "The UI shows roles as Administrador, Analista and Visor."
+      ]
+    },
+    {
+      "dot": "violet",
+      "title": "Spanish UI, English API",
+      "items": [
+        "Codes and error bodies stay English; labels.es.ts maps them to Spanish for the user.",
+        "Backend text shown to users (justification, rules, MCP names) is hardcoded Spanish; no i18n framework."
       ]
     },
     {

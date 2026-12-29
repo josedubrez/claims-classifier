@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "receiptId": "86126aa6-cacd-4da0-9686-b4ed279cdd92",
+  "receiptId": "b467b415-db75-4c20-84d3-b4a040b0ab2c",
   "status": "current",
   "command": "deliver",
   "type": "sequence",
   "input": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\candidate.json",
   "output": "C:\\repos\\claims-classifier\\docs\\diagrams\\submit-claim-sequence\\submit-claim-sequence.html",
   "specification": {
-    "sha256": "159dc4949423e61c39c0510c99e9cbec944bfa4e068387589bf6aa15b074245b",
-    "bytes": 9076
+    "sha256": "39659fce7aaac02b156761fb9223f91e8b915fd49f49589b16b20a695dd79592",
+    "bytes": 10196
   },
   "artifact": {
-    "sha256": "bf85262968a52ca1ebc331a90fd4cb2a94181c744273beee0a2f8e14a381392a",
-    "bytes": 1233699
+    "sha256": "80a080e81224efd5d1912ddbf88e3ccaecdc43aabd04dc10da654f9849838f44",
+    "bytes": 1236298
   }
 }
