@@ -2,7 +2,7 @@
 
 Claims intake and classification (Phase 1: classify and suggest actions, nothing is executed). Sign-in with JWT, role-based access and a Tailwind + Angular Material UI.
 
-The UI and the backend text shown to users are in Spanish (es locale); code, API contract (enum codes, error bodies), logs and this documentation stay in English. Role, status, tier and priority labels are mapped in one place, `claims-frontend/src/app/core/labels.es.ts`. There is no locale switching yet (see BACKLOG B25).
+The UI and the backend text shown to users are in Spanish (es locale); code, API contract (enum codes, error bodies), logs and this documentation stay in English. Role, status, tier and priority labels are mapped in one place, `claims-frontend/src/app/core/labels.es.ts`. There is no locale switching yet.
 
 ## Screenshots
 

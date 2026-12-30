@@ -6,3 +6,8 @@ target/
 node_modules/
 dist/
 .angular/
+
+# Local planning notes (not published)
+/odd/
+/requerimiento.md
+/BACKLOG.md
